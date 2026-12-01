@@ -282,6 +282,8 @@ retention.
 
 - **All Chat** and each team's chat side by side, with local times and a **Web**
   tag on lines sent from the browser.
+- Files and GIFs show only as a tag after the text, such as `[GIF]` or
+  `[Attachment]`. The files themselves aren't in the log.
 - Deleted lines stay, marked "deleted by" whoever removed them.
 - Edited lines keep their original text and the last four versions, each with
   when it was written.
