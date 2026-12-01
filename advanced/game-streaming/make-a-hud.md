@@ -78,7 +78,7 @@ my-hud.zip
 └── fonts/MyFont.ttf  your own fonts
 ```
 
-Only `hud.json` and the layouts are needed. The files can also sit inside one top-level folder. Files and folders whose name starts with a dot are left out, and so are `__MACOSX/`, `Thumbs.db` and `desktop.ini`.
+Only `hud.json` and the layouts are needed. The files can also sit inside one top-level folder. Leave `index.html` out: a zip with `hud.json` and no `index.html` is checked as a HUD file whatever `hud.json` says, so a mistake in it is shown. Files and folders whose name starts with a dot are left out, and so are `__MACOSX/`, `Thumbs.db` and `desktop.ini`.
 
 File names are UTF-8, also in a zip made on a Mac. A name in decomposed letters (`é` as an `e` and an accent) is another name than the composed one. The import says so for the files `hud.json` names.
 
@@ -403,7 +403,7 @@ The import checks the whole HUD before it is saved, and lists every problem with
 main.xml:12:9 unknown-name `p` has no `helth`, did you mean `health`?
 ```
 
-On a machine with the game streamer, `5stack-hud validate my-hud.zip` (or a folder) prints the same as JSON, `{ok, kind, variants, pieces, errors: [{file, line, col, code, message}]}`, and exits with 1 when there is a problem.
+On a machine with the game streamer, `5stack-hud validate my-hud.zip` (or a folder) prints the same as JSON, `{ok, kind, variants, pieces, errors: [{file, line, col, code, message}]}`, and exits with 1 when there is a problem. The limit on the HUD's name is the import's alone: `validate` doesn't know it, and the import says so in one sentence, without a file or line.
 
 | Code                                                                                                                                       | Meaning                                                                         |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
