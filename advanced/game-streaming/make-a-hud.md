@@ -78,7 +78,9 @@ my-hud.zip
 └── fonts/MyFont.ttf  your own fonts
 ```
 
-Only `hud.json` and the layouts are needed. The files can also sit inside one top-level folder. `__MACOSX/` and `.DS_Store` entries are skipped.
+Only `hud.json` and the layouts are needed. The files can also sit inside one top-level folder. Files that macOS or Windows add by themselves, such as `__MACOSX/`, `.DS_Store` and `Thumbs.db`, are ignored and don't count.
+
+File names are UTF-8, also in a zip made on a Mac. A name in decomposed letters (`é` as an `e` and an accent) is another name than the composed one. The import says so for the files `hud.json` names.
 
 | Limit                                           |                                                                                        |
 | ----------------------------------------------- | -------------------------------------------------------------------------------------- |
@@ -152,7 +154,7 @@ Every node can also have:
 
 #### img
 
-- `src` is a file in the zip (`img/logo.png`), a `data:` URI, or a picture from the data, such as `left.logo` or `p.photo`. PNG, JPEG, WebP, GIF and SVG work.
+- `src` is a file in the zip (`img/logo.png`), a `data:` URI, or a picture from the data, such as `left.logo` or `p.photo`. PNG, JPEG, WebP, GIF and SVG work. The import doesn't check it: a picture that is missing shows nothing on air.
 - `fit`: `contain` (the default), `cover` or `stretch`. `pos`: `left`, `right`, `top`, `bottom` or `center`, such as `pos="bottom"`.
 - `grayscale`: true or false.
 - `fallback`: text drawn when there is no picture, such as `{{ left.name|initials }}`.
