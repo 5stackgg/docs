@@ -80,14 +80,19 @@ my-hud.zip
 
 Only `hud.json` and the layouts are needed. The files can also sit inside one top-level folder. `__MACOSX/` and `.DS_Store` entries are skipped.
 
-| Limit                                |                                         |
-| ------------------------------------ | --------------------------------------- |
-| Zip                                  | 32 MB                                   |
-| Unpacked                             | 96 MB                                   |
-| Files                                | 300                                     |
-| Nodes written in the layouts         | 2,000 per variant                       |
-| Nodes after `each` has repeated them | 4,000 per frame                         |
-| Nesting                              | 64 deep, a `use` inside a `use` 16 deep |
+| Limit                                           |                                                                                        |
+| ----------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Zip                                             | 32 MB                                                                                  |
+| Unpacked                                        | 96 MB                                                                                  |
+| Files                                           | 300                                                                                    |
+| Nodes written in the layouts                    | 2,000 per variant                                                                      |
+| Nodes once every `use` and `each` is worked out | 4,000 per frame                                                                        |
+| Nesting                                         | 64 deep as written, 200 once every `use` is worked out, a `use` inside a `use` 16 deep |
+| Variants                                        | 8                                                                                      |
+| `shared` files                                  | 16                                                                                     |
+| `hud.json` and the layouts together             | 1 MB                                                                                   |
+| One expression                                  | 1,000 characters written, 10,000 characters of result                                  |
+| Work per frame                                  | 50,000 steps (nodes looked at, `each` rounds and expressions)                          |
 
 Links (symlinks), absolute paths, paths with `..` and paths with `\` are refused. An expression that takes too long to work out is stopped.
 
@@ -248,7 +253,7 @@ Inside a `<text>`, runs of spaces and line breaks become one space, as in HTML. 
 
 ### Translations
 
-`t('key')` and `t('key', {'count': 3})` give the streamer's own words in the HUD language set under **Settings → Application → Broadcast HUDs**, in any of the 18 languages the web app has, with English for anything missing. `{name}` in a message takes `{'name': …}`, and a message written `one | many` picks its form by `count`. Text you write yourself is drawn as you wrote it.
+`t('key')`, `t('key', {'count': 3})` and `t('key', {}, 'shown instead')` give the streamer's own words in the HUD language set under **Settings → Application → Broadcast HUDs**, in any of the 18 languages the web app has, with English for anything missing. `{name}` in a message takes `{'name': …}`, and a message written `one | many` picks its form by `count`. A key with no message draws the third argument; without one it is an error. Text you write yourself is drawn as you wrote it.
 
 ::: details The keys
 | Key | English |
@@ -305,7 +310,26 @@ Inside a `<text>`, runs of spaces and line breaks become one space, as in HTML. 
 | `maps_won` | Maps won |
 | `round_history` | Round history |
 | `k`, `d`, `a`, `adr` | K, D, A, ADR |
+| `tournament.round_labels.round` | Round {number} |
+| `tournament.round_labels.wb_round` | WB Round {number} |
+| `tournament.round_labels.lb_round` | LB Round {number} |
+| `tournament.round_labels.opening_round` | Opening Round |
+| `tournament.round_labels.wb_opening_round` | WB Opening Round |
+| `tournament.round_labels.quarter_finals` | Quarter Finals |
+| `tournament.round_labels.wb_quarter_finals` | WB Quarter Finals |
+| `tournament.round_labels.semi_finals` | Semi Finals |
+| `tournament.round_labels.wb_semi_finals` | WB Semi Finals |
+| `tournament.round_labels.final` | Final |
+| `tournament.round_labels.wb_final` | WB Final |
+| `tournament.round_labels.grand_final` | Grand Final |
+| `tournament.round_labels.lb_final` | LB Final |
 :::
+
+A tournament stage has no words of its own to write: draw it in the HUD's language, with the English name where the language has none, with
+
+```xml
+<text if="match.stage_key or match.stage">{{ t(match.stage_key, match.stage_params, match.stage) }}</text>
+```
 
 ## Pieces
 
@@ -339,7 +363,7 @@ These are the names a HUD can read. The left and right teams are the teams on ea
 | ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `ready`                              | CS2 has sent its first update.                                                                                                                                                                                                                                                                                                |
 | `swapped`                            | The operator swapped the sides.                                                                                                                                                                                                                                                                                               |
-| `match`                              | The series: `id`, `event`, `best_of`, `wins_needed`, `number` (of the map being played), `map_count`, `leader` (`left`, `right` or empty), `leader_name`, `leader_wins`, `other_wins`, `decided`, `maps`                                                                                                                      |
+| `match`                              | The series: `id`, `event`, `stage` (of the tournament, in English), `stage_key` and `stage_params` (the same for `t()`), `best_of`, `wins_needed`, `number` (of the map being played), `map_count`, `leader` (`left`, `right` or empty), `leader_name`, `leader_wins`, `other_wins`, `decided`, `maps`                        |
 | `match.maps`                         | `name`, `label`, `number`, `state` (`finished`, `live`, `upcoming`), `current`, `decider`, `picked_by`, `picked_by_name`, `picked_by_logo`, `winner`, `winner_name`, `left_score`, `right_score`                                                                                                                              |
 | `map`                                | `name`, `label`, `mode`, `phase` (`warmup`, `live`, `intermission`, `gameover`), `overtime`                                                                                                                                                                                                                                   |
 | `round`                              | `number`, `max`, `phase` (`freezetime`, `live`, `over`), `live`, `freezetime`, `over`, `pistol`, `last_of_half`, `frozen` (nobody can move), `halftime`                                                                                                                                                                       |
@@ -387,6 +411,7 @@ On a machine with the game streamer, `5stack-hud validate my-hud.zip` (or a fold
 | `unknown-attribute`, `missing-attribute`, `bad-value`                                                                  | An attribute a node doesn't take, needs, or can't read.                         |
 | `bad-expression`, `unknown-name`, `unknown-filter`                                                                     | An expression that can't be read, or reads a name or filter that doesn't exist. |
 | `unknown-class`, `unknown-def`, `unknown-piece`, `duplicate`                                                           | A style, def or piece that doesn't exist, or two with the same name.            |
+| `too-many-variants`                                                                                                    | More than 8 variants.                                                           |
 | `too-many-nodes`, `too-deep`                                                                                           | A layout over the node limits.                                                  |
 
 ::::

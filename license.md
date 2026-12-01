@@ -77,7 +77,7 @@ DejaVu Sans Mono under its own free license. Streamer images from before the
 5Stack HUD carried JTs Hud Manager, which is GPL; its source for those images
 stays in [game-streamer-gpl](https://github.com/5stackgg/game-streamer-gpl).
 
-The HUD uses two third-party components under their own licenses:
+The HUD uses these third-party components under their own licenses:
 
 - the [Chromium Embedded Framework](https://github.com/chromiumembedded/cef)
   (CEF), under the BSD 3-Clause license, which runs imported web HUDs in a
@@ -86,7 +86,11 @@ The HUD uses two third-party components under their own licenses:
 - [GStreamer](https://gstreamer.freedesktop.org), under the
   [GNU Lesser General Public License v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html),
   which decodes player cameras for the HUD in a separate process that links
-  it dynamically.
+  it dynamically;
+- [libnice](https://libnice.freedesktop.org), under the
+  [GNU Lesser General Public License v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
+  or the [Mozilla Public License 1.1](https://www.mozilla.org/en-US/MPL/1.1/),
+  a system library GStreamer uses in that same process.
 
 The streamer renders highlight intros and outros with
 [Remotion](https://www.remotion.dev). Remotion is free for individuals,

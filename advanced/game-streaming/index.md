@@ -3,10 +3,8 @@
 5Stack renders CS2 on a GPU to [stream live matches](/features/live-streaming),
 play demos back in the browser ([demo playback](/features/demo-playback)), and
 render [highlights](/features/highlights). Live streams and demo playback have
-the 5Stack HUD laid over the game; highlights are recorded straight from the
-game's own picture, without it. The streamer draws the HUD on the GPU itself,
-with no browser and no window, and blends it into the picture before it is
-encoded.
+the 5Stack HUD laid over the game. The streamer draws it on the GPU itself, with
+no browser and no window, and blends it into the picture before it is encoded.
 
 Under **Settings → Application → Broadcast HUDs** you can import other HUDs:
 5Stack HUD files ([Make a HUD](/advanced/game-streaming/make-a-hud)), or web HUDs from JTs Hud
