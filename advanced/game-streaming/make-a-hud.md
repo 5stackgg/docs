@@ -89,6 +89,7 @@ Only `hud.json` and the layouts are needed. The files can also sit inside one to
 | Nodes once every `use` and `each` is worked out | 4,000 per frame                                                                        |
 | Nesting                                         | 64 deep as written, 200 once every `use` is worked out, a `use` inside a `use` 16 deep |
 | Variants                                        | 8                                                                                      |
+| Attributes on a node                            | 128                                                                                    |
 | `shared` files                                  | 16                                                                                     |
 | `hud.json` and the layouts together             | 1 MB                                                                                   |
 | One expression                                  | 1,000 characters written, 10,000 characters of result                                  |
@@ -228,7 +229,7 @@ A `<def>` is a part you write once and use many times. `params` names what it ta
 
 ## Expressions
 
-`{{ }}` goes in text and in any attribute. Expressions are [Jinja](https://jinja.palletsprojects.com/en/stable/templates/#expressions) expressions: names and fields (`left.score`, `colors[p.side]`), numbers and text, `+ - * /`, `~` to join text, comparisons, `and`, `or`, `not`, `x if y else z`, and slices such as `name[:2]`. There are no statements or loops; `each` and `if` do that.
+`{{ }}` goes in text and in any attribute. Expressions are [Jinja](https://jinja.palletsprojects.com/en/stable/templates/#expressions) expressions: names and fields (`left.score`, `colors[p.side]`), numbers and text, `+ - * /`, `~` to join text (`*` multiplies numbers only, so `'x' * 3` is refused), comparisons, `and`, `or`, `not`, `x if y else z`, and slices such as `name[:2]`. There are no statements or loops; `each` and `if` do that.
 
 `if`, `key`, `each`'s `in` and `limit`, and `bar`'s `value`, `max`, `segments` and `seg-gap`, and `radar`'s `dot` and `label-weight` are expressions already, so `if="p.alive"` and `if="{{ p.alive }}"` are the same.
 
@@ -412,6 +413,8 @@ On a machine with the game streamer, `5stack-hud validate my-hud.zip` (or a fold
 | `bad-expression`, `unknown-name`, `unknown-filter`                                                                     | An expression that can't be read, or reads a name or filter that doesn't exist. |
 | `unknown-class`, `unknown-def`, `unknown-piece`, `duplicate`                                                           | A style, def or piece that doesn't exist, or two with the same name.            |
 | `too-many-variants`                                                                                                    | More than 8 variants.                                                           |
+| `too-many-attributes`                                                                                                  | A node with more than 128 attributes.                                           |
+| `internal`                                                                                                             | The HUD could not be checked. The import says no more than that.                |
 | `too-many-nodes`, `too-deep`                                                                                           | A layout over the node limits.                                                  |
 
 ::::
