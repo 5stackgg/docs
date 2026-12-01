@@ -108,8 +108,8 @@ panel, for the **Streamer** role and above. It's laid out like a TV gallery:
   game server.
 - **Spectator grid**: CT/T player slots; click a slot to spectate that player.
 - **Auto-director** toggle for automatic spectator camera work, plus X-ray.
-- **HUD**: pick the [broadcast HUD](#broadcast-huds) for this stream and the
-  language it writes in, hide or show it, **Swap sides (manual override)**, or
+- **HUD**: pick the [broadcast HUD](#broadcast-huds) for this stream, hide or
+  show it, **Swap sides (manual override)**, or
   **Refresh HUD (reload player images)**. It also shows how the HUD is doing: when a custom HUD failed and
   the built-in one took over, it says why, and it says when the HUD is drawn in
   software because the node has no GPU it can use.
@@ -139,8 +139,7 @@ no browser. Admins can add more:
   be made the default or picked for a stream, and the demo controls leave it
   out. Where one already is the default, streams and demo playback draw the
   built-in HUD in its place, and the Control Room says so.
-- **HUD language**: the language the 5Stack HUD's words are in. Streamers can
-  change it for one stream from the Control Room.
+- **HUD language**: the language the 5Stack HUD's words are in, on every stream.
 - **Set HUD page**: link the HUD's page, and its
   preview image becomes the HUD's preview.
 - **Make default** picks the HUD every new stream and demo playback starts
