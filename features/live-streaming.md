@@ -136,10 +136,11 @@ no browser. Admins can add more:
   import says which file, line and column.
 - **Web HUDs** from JTs Hud Manager, Lexogrine and OpenHud aren't supported yet.
   One with `hud.json` at its root or in one top-level folder still imports (up
-  to 64 MB) and stays in the library, marked **Not supported yet**, but it can't
-  be made the default or picked for a stream, and the demo controls leave it
-  out. Where one already is the default, streams and demo playback draw the
-  built-in HUD in its place, and the Control Room says so.
+  to 64 MB, with a name, author and version of up to 100 letters and a
+  description of up to 1,000) and stays in the library, marked **Not supported
+  yet**, but it can't be made the default or picked for a stream, and the demo
+  controls leave it out. Where one already is the default, streams and demo
+  playback draw the built-in HUD in its place, and the Control Room says so.
 - **HUD language**: the language the 5Stack HUD's words are in, on new streams
   and demos.
 - **Set HUD page**: link the HUD's page, and its
