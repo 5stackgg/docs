@@ -125,8 +125,8 @@ the region list holds only LAN regions, with no region veto.
 
 Tune the match to the occasion: **knife round, overtime** (rounds and bomb timer),
 **best-of-X**, **tactical/technical timeouts** per team (`.tac` and `.pause`),
-**Pause at Halftime** for broadcasts, **Ready Settings**, **coaches**, default
-player models, and more.
+**Pause at Halftime** (both teams type `.r` at halftime and before each
+overtime), **Ready Settings**, **coaches**, default player models, and more.
 
 A **Game Mode** loads a custom mode's plugins and console variables on the
 server. Matches with a custom game mode never count toward ELO or the
