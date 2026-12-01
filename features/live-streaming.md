@@ -110,7 +110,9 @@ panel, for the **Streamer** role and above. It's laid out like a TV gallery:
 - **Auto-director** toggle for automatic spectator camera work, plus X-ray.
 - **HUD**: pick the [broadcast HUD](#broadcast-huds) for this stream, hide or
   show it, **Swap sides (manual override)**, or **Refresh HUD (reload player
-  images)**.
+  images)**. It also shows how the HUD is doing: when a custom HUD failed and
+  the built-in one took over, it says why, and it says when the HUD is drawn in
+  software because the node has no GPU it can use.
 - **Player webcams inside the spectator slots**, when the match requires them, so
   the box you read to pick a target is the box you click. See
   [Player Cameras](/features/player-cameras).
@@ -120,18 +122,43 @@ panel, for the **Streamer** role and above. It's laid out like a TV gallery:
 
 Live streams, [demo playback](/features/demo-playback), and
 [highlights](/features/highlights) draw the same broadcast HUD, picked from a
-library under **Settings → Application → Broadcast HUDs**. 5Stack ships the JTs
-Hud in a horizontal and a vertical layout, and admins can add more:
+library under **Settings → Application → Broadcast HUDs**. 5Stack ships its own
+HUD, the **5Stack HUD**, in two layouts: player cards along the bottom, and
+player photos down the sides. The game streamer draws it on the GPU itself, with
+no browser. Admins can add more:
 
-- **Import HUD**: drop in a `.zip` (up to 64 MB) of a JTs Hud Manager or
-  Lexogrine HUD, with `hud.json` at its root or in one top-level folder. Signed
-  bundles are marked as such.
+- **Import HUD**: drop in a `.zip` of either kind. The library marks each HUD
+  as a **5Stack HUD** or a **Web HUD**.
+  - A **5Stack HUD** file you made; see [Make a HUD](/advanced/game-streaming/make-a-hud).
+    If it has a problem, the import says which file, line and column.
+  - A **web HUD** from JTs Hud Manager, Lexogrine or OpenHud (up to 64 MB),
+    with `hud.json` at its root or in one top-level folder. Signed bundles are
+    marked as such. A web HUD runs in a sandboxed browser on the GPU node, only
+    while it is the HUD on screen.
+- **Our pieces on a web HUD**: for each part 5Stack can draw on top of a web
+  HUD, a checkbox turns it on. The player camera is on by default, the rest
+  are off.
+- **HUD language**: the language the 5Stack HUD's words are in.
 - **Set HUD page**: link the HUD's page, for example on cshuds.com, and its
   preview image becomes the HUD's preview.
 - **Make default** picks the HUD every new stream, playback, and highlight
   starts with. Streamers can still switch per stream from the Control Room.
 
-If an imported HUD fails to load, the stream falls back to the built-in one.
+### When a HUD can't draw
+
+- A 5Stack HUD file that leaves out a part, such as the scoreboard, the player
+  cards, the radar or the bomb timer, gets the built-in one in its place. Name
+  the part under `hide` in its `hud.json` to keep it off the screen.
+- A custom HUD that doesn't load within 15 seconds, stays blank for 10 seconds
+  of a live round, crashes or runs out of memory is replaced by the built-in
+  HUD on the next frame, and tried again once. The Control Room says why.
+- If the HUD stops or hangs, the stream keeps going: the HUD clears after 2
+  seconds and comes back with its scores, damage and swapped sides.
+- On a map with no radar image, the radar shows the players' dots only. A
+  missing logo or photo shows initials.
+- On a node with no GPU the HUD can use, it is drawn in software at 10 frames
+  a second, and the Control Room says so.
+- The kill feed is CS2's own.
 
 ## How streams reach viewers
 
