@@ -108,9 +108,9 @@ panel, for the **Streamer** role and above. It's laid out like a TV gallery:
   game server.
 - **Spectator grid**: CT/T player slots; click a slot to spectate that player.
 - **Auto-director** toggle for automatic spectator camera work, plus X-ray.
-- **HUD**: pick the [broadcast HUD](#broadcast-huds) for this stream, hide or
-  show it, **Swap sides (manual override)**, or **Refresh HUD (reload player
-  images)**. It also shows how the HUD is doing: when a custom HUD failed and
+- **HUD**: pick the [broadcast HUD](#broadcast-huds) for this stream and the
+  language it writes in, hide or show it, **Swap sides (manual override)**, or
+  **Refresh HUD (reload player images)**. It also shows how the HUD is doing: when a custom HUD failed and
   the built-in one took over, it says why, and it says when the HUD is drawn in
   software because the node has no GPU it can use.
 - **Player webcams inside the spectator slots**, when the match requires them, so
@@ -120,9 +120,10 @@ panel, for the **Streamer** role and above. It's laid out like a TV gallery:
 
 ## Broadcast HUDs
 
-Live streams, [demo playback](/features/demo-playback), and
-[highlights](/features/highlights) draw the same broadcast HUD, picked from a
-library under **Settings → Application → Broadcast HUDs**. 5Stack ships its own
+Live streams and [demo playback](/features/demo-playback) draw the same
+broadcast HUD, picked from a library under **Settings → Application → Broadcast
+HUDs**. [Highlights](/features/highlights) are recorded from the game's own
+picture, without it. 5Stack ships its own
 HUD, the **5Stack HUD**, in two layouts: player cards along the bottom, and
 player photos down the sides. The game streamer draws it on the GPU itself, with
 no browser. Admins can add more:
@@ -138,11 +139,12 @@ no browser. Admins can add more:
 - **Our pieces on a web HUD**: for each part 5Stack can draw on top of a web
   HUD, a checkbox turns it on. The player camera is on by default, the rest
   are off.
-- **HUD language**: the language the 5Stack HUD's words are in.
+- **HUD language**: the language the 5Stack HUD's words are in. Streamers can
+  change it for one stream from the Control Room or the demo controls.
 - **Set HUD page**: link the HUD's page, for example on cshuds.com, and its
   preview image becomes the HUD's preview.
-- **Make default** picks the HUD every new stream, playback, and highlight
-  starts with. Streamers can still switch per stream from the Control Room.
+- **Make default** picks the HUD every new stream and demo playback starts
+  with. Streamers can still switch per stream from the Control Room.
 
 ### When a HUD can't draw
 

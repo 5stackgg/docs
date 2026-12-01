@@ -71,11 +71,22 @@ of 5Stack, and you may license them however you like.
 The 5Stack HUD is part of the proprietary game streamer. It draws with
 [GPUI](https://github.com/zed-industries/zed) from Zed, under the Apache
 License 2.0, including a changed copy of its `gpui_wgpu` renderer, and every
-library it uses is under a permissive license such as MIT or Apache 2.0, with
+library built into it is under a permissive license such as MIT or Apache 2.0, with
 no GPL. Its fonts, Oxanium and Noto, are under the SIL Open Font License, and
 DejaVu Sans Mono under its own free license. Streamer images from before the
 5Stack HUD carried JTs Hud Manager, which is GPL; its source for those images
 stays in [game-streamer-gpl](https://github.com/5stackgg/game-streamer-gpl).
+
+The HUD uses two third-party components under their own licenses:
+
+- the [Chromium Embedded Framework](https://github.com/chromiumembedded/cef)
+  (CEF), under the BSD 3-Clause license, which runs imported web HUDs in a
+  sandboxed process of its own. Chromium's own third-party licenses are listed
+  at `chrome://credits` in that build;
+- [GStreamer](https://gstreamer.freedesktop.org), under the
+  [GNU Lesser General Public License v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html),
+  which decodes player cameras for the HUD in a separate process that links
+  it dynamically.
 
 The streamer renders highlight intros and outros with
 [Remotion](https://www.remotion.dev). Remotion is free for individuals,
