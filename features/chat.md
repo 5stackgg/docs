@@ -161,8 +161,8 @@ also paste files or drag them onto the conversation.
 
 - Up to **4 files** per message: PNG, JPEG, WebP or GIF images, and MP4, WebM
   or MOV videos.
-- Works in queue, draft, tournament, organizers, team and direct chat. **Match
-  and match team chat stay text-only.**
+- Works in queue, draft, tournament, organizers, team, match, match team and
+  direct chat.
 - Images and GIFs show inline, and videos open in a lightbox.
 
 Administrators set the largest file size and each player's daily upload
@@ -209,8 +209,9 @@ Match chat is relayed in both directions between the web and the match server:
   Organizers and above carry a red `[organizer]` tag.
 - **Your team** messages from the web stay on the web.
 
-In game, a web message is cut to 240 characters. A gagged player's chat is
-blocked in game and isn't relayed.
+In game, a web message is cut to 240 characters. Files and GIFs show as a tag
+after the text, such as `[GIF]` or `[2 attachments]`, never as a link. A gagged
+player's chat is blocked in game and isn't relayed.
 
 ## Moderation
 
