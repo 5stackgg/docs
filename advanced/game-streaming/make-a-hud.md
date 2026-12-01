@@ -99,19 +99,19 @@ Links (symlinks), absolute paths, paths with `..` and paths with `\` are refused
 
 ## hud.json
 
-| Key             |                                                                                                                                                                    |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `format`        | Required, `"5stack-hud"`.                                                                                                                                          |
-| `formatVersion` | Required, `1`.                                                                                                                                                     |
-| `name`          | Required.                                                                                                                                                          |
-| `variants`      | Required. Name to layout file, such as `{ "horizontal": "horizontal.xml" }`. The first is the default.                                                             |
-| `canvas`        | `{ "width": 1920, "height": 1080 }`, the size the layouts are written for. 1 to 8192 each, 1920 × 1080 if left out.                                                |
-| `font`          | The font family text uses unless a node says otherwise.                                                                                                            |
-| `fonts`         | Font files in the zip (`.ttf` or `.otf`) to load. Oxanium, DejaVu Sans Mono and Noto Sans (with its Arabic, Japanese, Korean and Chinese cuts) are always there.   |
-| `text`          | What text looks like where nothing says otherwise: `size` and `weight` (1 to 1000), `line` (times the size), `color`. Without it text is 16 px, weight 400, white. |
-| `colors`        | Named colors, such as `{ "panel": "#0c0f14db" }`. A layout uses them as `$panel`, or `$panel/50` at half its opacity.                                              |
-| `shared`        | Files every variant reads first. They hold only `<style>` and `<def>`.                                                                                             |
-| `hide`          | [Pieces](#pieces) nobody draws, not this HUD and not the streamer.                                                                                                 |
+| Key             |                                                                                                                                                                                 |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `format`        | Required, `"5stack-hud"`.                                                                                                                                                       |
+| `formatVersion` | Required, `1`.                                                                                                                                                                  |
+| `name`          | Required.                                                                                                                                                                       |
+| `variants`      | Required. Name to layout file, such as `{ "horizontal": "horizontal.xml" }`. The first is the default. A name is 1 to 64 letters, digits, `_`, `.` or `-`, and not `.` or `..`. |
+| `canvas`        | `{ "width": 1920, "height": 1080 }`, the size the layouts are written for. 1 to 8192 each, 1920 × 1080 if left out.                                                             |
+| `font`          | The font family text uses unless a node says otherwise.                                                                                                                         |
+| `fonts`         | Font files in the zip (`.ttf` or `.otf`) to load. Oxanium, DejaVu Sans Mono and Noto Sans (with its Arabic, Japanese, Korean and Chinese cuts) are always there.                |
+| `text`          | What text looks like where nothing says otherwise: `size` and `weight` (1 to 1000), `line` (times the size), `color`. Without it text is 16 px, weight 400, white.              |
+| `colors`        | Named colors, such as `{ "panel": "#0c0f14db" }`. A layout uses them as `$panel`, or `$panel/50` at half its opacity.                                                           |
+| `shared`        | Files every variant reads first. They hold only `<style>` and `<def>`.                                                                                                          |
+| `hide`          | [Pieces](#pieces) nobody draws, not this HUD and not the streamer.                                                                                                              |
 
 Any other key is a problem, except `$schema`.
 
@@ -254,7 +254,7 @@ Inside a `<text>`, runs of spaces and line breaks become one space, as in HTML. 
 
 ### Translations
 
-`t('key')`, `t('key', {'count': 3})` and `t('key', {}, 'shown instead')` give the streamer's own words in the HUD language set under **Settings → Application → Broadcast HUDs**, in any of the 18 languages the web app has, with English for anything missing. `{name}` in a message takes `{'name': …}`, and a message written `one | many` picks its form by `count`. A key with no message draws the third argument; without one it is an error. Text you write yourself is drawn as you wrote it.
+`t('key')`, `t('key', {'count': 3})` and `t('key', {}, 'shown instead')` give the streamer's own words in the HUD language set under **Settings → Application → Broadcast HUDs**, in any of the 18 languages the web app has, with English for anything missing. `{name}` in a message takes `{'name': …}`, and a message written `one | many` picks its form by `count`. A key with no message draws the third argument. The import refuses a key no language has, unless it has a third argument. It can't check a key that is worked out, such as `t('round_' ~ n)`: on air, one with no message and no third argument draws nothing. Text you write yourself is drawn as you wrote it.
 
 ::: details The keys
 | Key | English |
@@ -402,19 +402,20 @@ main.xml:12:9 unknown-name `p` has no `helth`, did you mean `health`?
 
 On a machine with the game streamer, `5stack-hud validate my-hud.zip` (or a folder) prints the same as JSON, `{ok, kind, variants, pieces, errors: [{file, line, col, code, message}]}`, and exits with 1 when there is a problem.
 
-| Code                                                                                                                   | Meaning                                                                         |
-| ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| `bad-zip`, `too-large`, `too-many-files`, `symlink`, `bad-path`                                                        | The zip can't be read or breaks a [limit](#the-zip).                            |
-| `missing-file`                                                                                                         | A file named in `hud.json` isn't in the zip.                                    |
-| `bad-json`, `not-a-hud`, `wrong-version`, `unknown-key`, `missing-name`, `missing-variants`, `bad-canvas`, `bad-color` | Something in `hud.json`.                                                        |
-| `bad-xml`, `bad-root`                                                                                                  | A layout isn't XML, or doesn't start with `<hud>`.                              |
-| `unknown-element`, `misplaced`, `stray-text`                                                                           | A node that doesn't exist, or is in the wrong place.                            |
-| `unknown-attribute`, `missing-attribute`, `bad-value`                                                                  | An attribute a node doesn't take, needs, or can't read.                         |
-| `bad-expression`, `unknown-name`, `unknown-filter`                                                                     | An expression that can't be read, or reads a name or filter that doesn't exist. |
-| `unknown-class`, `unknown-def`, `unknown-piece`, `duplicate`                                                           | A style, def or piece that doesn't exist, or two with the same name.            |
-| `too-many-variants`                                                                                                    | More than 8 variants.                                                           |
-| `too-many-attributes`                                                                                                  | A node with more than 128 attributes.                                           |
-| `internal`                                                                                                             | The HUD could not be checked. The import says no more than that.                |
-| `too-many-nodes`, `too-deep`                                                                                           | A layout over the node limits.                                                  |
+| Code                                                                                                                                       | Meaning                                                                         |
+| ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
+| `bad-zip`, `too-large`, `too-many-files`, `symlink`, `bad-path`                                                                            | The zip can't be read or breaks a [limit](#the-zip).                            |
+| `missing-file`                                                                                                                             | A file named in `hud.json` isn't in the zip.                                    |
+| `bad-json`, `not-a-hud`, `wrong-version`, `unknown-key`, `missing-name`, `missing-variants`, `bad-variant-name`, `bad-canvas`, `bad-color` | Something in `hud.json`.                                                        |
+| `bad-xml`, `bad-root`                                                                                                                      | A layout isn't XML, or doesn't start with `<hud>`.                              |
+| `unknown-element`, `misplaced`, `stray-text`                                                                                               | A node that doesn't exist, or is in the wrong place.                            |
+| `unknown-attribute`, `missing-attribute`, `bad-value`                                                                                      | An attribute a node doesn't take, needs, or can't read.                         |
+| `bad-expression`, `unknown-name`, `unknown-filter`                                                                                         | An expression that can't be read, or reads a name or filter that doesn't exist. |
+| `unknown-message`                                                                                                                          | A `t()` key that no language has, with no third argument.                       |
+| `unknown-class`, `unknown-def`, `unknown-piece`, `duplicate`                                                                               | A style, def or piece that doesn't exist, or two with the same name.            |
+| `too-many-variants`                                                                                                                        | More than 8 variants.                                                           |
+| `too-many-attributes`                                                                                                                      | A node with more than 128 attributes.                                           |
+| `internal`                                                                                                                                 | The HUD could not be checked. The import says no more than that.                |
+| `too-many-nodes`, `too-deep`                                                                                                               | A layout over the node limits.                                                  |
 
 ::::

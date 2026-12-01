@@ -141,7 +141,7 @@ no browser. Admins can add more:
   Room and the demo controls say so.
 - **HUD language**: the language the 5Stack HUD's words are in. Streamers can
   change it for one stream from the Control Room or the demo controls.
-- **Set HUD page**: link the HUD's page, for example on cshuds.com, and its
+- **Set HUD page**: link the HUD's page, and its
   preview image becomes the HUD's preview.
 - **Make default** picks the HUD every new stream and demo playback starts
   with. Streamers can still switch per stream from the Control Room.
