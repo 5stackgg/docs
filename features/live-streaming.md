@@ -130,17 +130,15 @@ HUD, the **5Stack HUD**, in two layouts: player cards along the bottom, and
 player photos down the sides. The game streamer draws it on the GPU itself, with
 no browser. Admins can add more:
 
-- **Import HUD**: drop in a `.zip` of either kind. The library marks each HUD
-  as a **5Stack HUD** or a **Web HUD**.
-  - A **5Stack HUD** file you made; see [Make a HUD](/advanced/game-streaming/make-a-hud).
-    If it has a problem, the import says which file, line and column.
-  - A **web HUD** from JTs Hud Manager, Lexogrine or OpenHud (up to 64 MB),
-    with `hud.json` at its root or in one top-level folder. Signed bundles are
-    marked as such. A web HUD runs in a sandboxed browser on the GPU node, only
-    while it is the HUD on screen.
-- **Our pieces on a web HUD**: for each part 5Stack can draw on top of a web
-  HUD, a checkbox turns it on. The player camera is on by default, the rest
-  are off.
+- **Import HUD**: drop in the `.zip` of a **5Stack HUD** file you made; see
+  [Make a HUD](/advanced/game-streaming/make-a-hud). If it has a problem, the
+  import says which file, line and column.
+- **Web HUDs** from JTs Hud Manager, Lexogrine and OpenHud aren't supported yet.
+  One with `hud.json` at its root or in one top-level folder still imports (up
+  to 64 MB) and stays in the library, marked **Not supported yet**, but it can't
+  be made the default or picked for a stream. Where one already is the default,
+  streams and demo playback draw the built-in HUD in its place, and the Control
+  Room and the demo controls say so.
 - **HUD language**: the language the 5Stack HUD's words are in. Streamers can
   change it for one stream from the Control Room or the demo controls.
 - **Set HUD page**: link the HUD's page, for example on cshuds.com, and its
@@ -154,12 +152,9 @@ no browser. Admins can add more:
   cards, the radar or the bomb timer, gets the built-in one in its place. Name
   the part under `hide` in its `hud.json` to keep it off the screen.
 - A custom HUD that fails is replaced by the built-in HUD on the next frame,
-  and tried again once. The Control Room says why.
-  - A **5Stack HUD** file fails when it doesn't load within 15 seconds or can't
-    be read, when drawing it goes wrong, or when a frame takes it too long.
-  - A **web HUD** fails when it draws nothing in its first 15 seconds, stays
-    blank for 10 seconds of a live round, stops responding, crashes or runs out
-    of memory.
+  and tried again once. The Control Room says why. It fails when it doesn't load
+  within 15 seconds or can't be read, when drawing it goes wrong, or when a
+  frame takes it too long.
 - If the HUD stops or hangs, the stream keeps going: the HUD clears after 2
   seconds and comes back with its scores, damage and swapped sides.
 - On a map with no radar image, the radar shows the players' dots only. A

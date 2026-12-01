@@ -6,11 +6,11 @@ render [highlights](/features/highlights). Live streams and demo playback have
 the 5Stack HUD laid over the game. The streamer draws it on the GPU itself, with
 no browser and no window, and blends it into the picture before it is encoded.
 
-Under **Settings → Application → Broadcast HUDs** you can import other HUDs:
-5Stack HUD files ([Make a HUD](/advanced/game-streaming/make-a-hud)), or web HUDs from JTs Hud
-Manager, Lexogrine and OpenHud, which run in a sandboxed browser only while
-they are on screen. See [Broadcast HUDs](/features/live-streaming#broadcast-huds)
-for what happens when one fails.
+Under **Settings → Application → Broadcast HUDs** you can import your own HUDs
+as [5Stack HUD files](/advanced/game-streaming/make-a-hud). Web HUDs from JTs Hud Manager, Lexogrine and
+OpenHud aren't supported yet: streams show the built-in HUD instead. See
+[Broadcast HUDs](/features/live-streaming#broadcast-huds) for what happens when
+one fails.
 
 ## Requirements
 

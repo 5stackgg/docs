@@ -79,10 +79,6 @@ stays in [game-streamer-gpl](https://github.com/5stackgg/game-streamer-gpl).
 
 The HUD uses these third-party components under their own licenses:
 
-- the [Chromium Embedded Framework](https://github.com/chromiumembedded/cef)
-  (CEF), under the BSD 3-Clause license, which runs imported web HUDs in a
-  sandboxed process of its own. Chromium's own third-party licenses are listed
-  at `chrome://credits` in that build;
 - [GStreamer](https://gstreamer.freedesktop.org), under the
   [GNU Lesser General Public License v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html),
   which decodes player cameras for the HUD in a separate process that links
