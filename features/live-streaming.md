@@ -127,9 +127,9 @@ HUDs**. Automatic and queued [highlights](/features/highlights) never have it,
 and a clip you cut during playback doesn't either, except on a node that
 can't capture the game directly and records the screen instead: there, the HUD
 on screen is in the clip. 5Stack ships its own
-HUD, the **5Stack HUD**, in two layouts: player cards along the bottom, and
-player photos down the sides. The game streamer draws it on the GPU itself, with
-no browser. Admins can add more:
+HUD, the **5Stack HUD**, in two layouts: player cards down the sides, which is
+the default, and player cards along the bottom. The game streamer draws it on
+the GPU itself, with no browser. Admins can add more:
 
 - **Import HUD**: drop in the `.zip` of a **5Stack HUD** file you made; see
   [Make a HUD](/advanced/game-streaming/make-a-hud). If it has a problem, the
@@ -161,7 +161,8 @@ no browser. Admins can add more:
 - If the HUD stops or hangs, the stream keeps going: the HUD clears after 2
   seconds and comes back with its scores, damage and swapped sides.
 - On a map with no radar image, the radar shows the players' dots only. A
-  missing logo or photo shows initials.
+  player with no roster photo shows their team's logo, and a missing logo shows
+  initials.
 - On a node with no GPU the HUD can use, it is drawn in software at 10 frames
   a second, and the Control Room says so.
 - The kill feed is CS2's own.
