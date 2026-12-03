@@ -161,8 +161,8 @@ the GPU itself, with no browser. Admins can add more:
 - If the HUD stops or hangs, the stream keeps going: the HUD clears after 2
   seconds and comes back with its scores, damage and swapped sides.
 - On a map with no radar image, the radar shows the players' dots only. A
-  player with no roster photo shows their team's logo, and a missing logo shows
-  initials.
+  player with no roster photo shows their Steam avatar, and one with neither shows
+  their team's logo. A missing logo shows initials.
 - On a node with no GPU the HUD can use, it is drawn in software at 10 frames
   a second, and the Control Room says so.
 - The kill feed is CS2's own.
