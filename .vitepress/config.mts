@@ -405,6 +405,9 @@ export default defineConfig({
             {
               text: "Game Streaming",
               link: "/game-streaming/",
+              items: [
+                { text: "Make a HUD", link: "/game-streaming/make-a-hud" },
+              ],
             },
             {
               text: "Playcast Edge Relay",

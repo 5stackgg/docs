@@ -19,8 +19,8 @@ The open-source parts are:
   the [GNU General Public License v3](https://www.gnu.org/licenses/gpl-3.0.html),
   because CounterStrikeSharp and SwiftlyS2 only let their plugins use the
   GPL or MIT;
-- the game streamer's HUD and Vulkan capture components, which are GPL,
-  with their source in
+- the game streamer's Vulkan capture component, which is GPL, with its
+  source in
   [game-streamer-gpl](https://github.com/5stackgg/game-streamer-gpl);
 - `@5stack/ui`, the
   [example plugin](https://github.com/5stackgg/5stack-example-plugin) and
@@ -67,6 +67,26 @@ Plugins that work with 5Stack only through its plugin interfaces
 of 5Stack, and you may license them however you like.
 
 ## Game Streamer
+
+The 5Stack HUD is part of the proprietary game streamer. It draws with
+[GPUI](https://github.com/zed-industries/zed) from Zed, under the Apache
+License 2.0, including a changed copy of its `gpui_wgpu` renderer, and every
+library built into it is under a permissive license such as MIT or Apache 2.0, with
+no GPL. Its fonts, Oxanium and Noto, are under the SIL Open Font License, and
+DejaVu Sans Mono under its own free license. Streamer images from before the
+5Stack HUD carried JTs Hud Manager, which is GPL; its source for those images
+stays in [game-streamer-gpl](https://github.com/5stackgg/game-streamer-gpl).
+
+The HUD uses these third-party components under their own licenses:
+
+- [GStreamer](https://gstreamer.freedesktop.org), under the
+  [GNU Lesser General Public License v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html),
+  which decodes player cameras for the HUD in a separate process that links
+  it dynamically;
+- [libnice](https://libnice.freedesktop.org), under the
+  [GNU Lesser General Public License v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
+  or the [Mozilla Public License 1.1](https://www.mozilla.org/en-US/MPL/1.1/),
+  a system library GStreamer uses in that same process.
 
 The streamer renders highlight intros and outros with
 [Remotion](https://www.remotion.dev). Remotion is free for individuals,

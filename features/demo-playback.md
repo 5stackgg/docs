@@ -26,7 +26,7 @@ happens.
   spectated player.
 - **Speed**: 0.25× to 4×.
 - **X-ray**: see players through walls (on by default).
-- **HUD**: pick any [broadcast HUD](/features/live-streaming#broadcast-huds) from
+- **HUD**: pick a [broadcast HUD](/features/live-streaming#broadcast-huds) from
   your library, hide it, or swap its sides. **Toggle CS2 demo HUD** opens or
   closes CS2's own demo playback bar.
 - **Auto director**: let the spectator camera follow the action automatically, or
