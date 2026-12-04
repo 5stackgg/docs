@@ -69,9 +69,9 @@ What the page tells you:
   or hasn't reported since it started. Nodes added with the old install script
   get the service with `5stack nodes adopt` on the panel server.
 - A panel can have NVIDIA and AMD GPU nodes together; each node keeps its own
-  brand. Live streams to Twitch and Studio use only the NVIDIA nodes. On an
-  older 5Stack service, the confirm says which brand the panel uses and won't add
-  a card of the other brand until you update it.
+  brand. Live streams to Twitch and Studio use only the NVIDIA nodes. Until the
+  latest 5Stack service and panel release are both installed, the confirm says
+  which brand the panel uses and won't add a card of the other brand.
 - If setting a node up doesn't finish, its row under **Found on your nodes** says
   why, with **Try Again**, and the GPUs list shows **Setup didn't finish**.
 
