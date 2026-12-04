@@ -56,9 +56,17 @@ nodes.
 
 ::: tip NVIDIA and AMD on one panel
 A panel can have NVIDIA and AMD GPU nodes at the same time; each node keeps its
-own brand. Live streams to Twitch and Studio use only the NVIDIA nodes. Until
-the panel's 5Stack service is updated, the GPU Nodes page and `5stack gpu use`
-keep to the brand the panel already uses.
+own brand. Live streams to Twitch and Studio use only the NVIDIA nodes. Mixing
+needs the latest 5Stack service and panel release: until both are installed,
+the GPU Nodes page and `5stack gpu use` keep to the brand the panel already
+uses.
+:::
+
+::: warning Older panel releases
+If the setup script has no **Both NVIDIA and AMD** choice, update the panel
+first. That older script gives every selected node the brand you pick, so
+picking **AMD** on a panel with NVIDIA nodes turns them into AMD nodes with no
+GPU.
 :::
 
 ### Integrated GPUs
