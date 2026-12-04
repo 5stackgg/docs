@@ -51,14 +51,7 @@ node's card under **Found on your nodes**. See
 [Turn it on](/servers/gpu-nodes/#turn-it-on). From the terminal, run
 `sudo 5stack gpu use <node>`, or
 [`sudo 5stack run setup-gpu-nodes`](/servers/gpu-nodes/#run-the-setup-script)
-and pick **AMD**.
-
-::: warning One vendor per panel
-A panel's GPU nodes are all NVIDIA or all AMD. The GPU Nodes page and
-`5stack gpu use` refuse a card of the other brand. The setup script configures
-every GPU node for the vendor you pick: selecting an NVIDIA node while picking
-AMD turns it into an AMD node with no GPU.
-:::
+and pick **AMD** for that node. A panel can mix AMD and NVIDIA nodes.
 
 ### Integrated GPUs
 
