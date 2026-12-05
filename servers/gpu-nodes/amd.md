@@ -57,9 +57,11 @@ nodes.
 ::: tip NVIDIA and AMD on one panel
 A panel can have NVIDIA and AMD GPU nodes at the same time; each node keeps its
 own brand. Live streams sent straight to Twitch use only the NVIDIA nodes;
-Studio runs on both. Mixing needs the latest 5Stack service and panel release:
-until both are installed, the GPU Nodes page and `5stack gpu use` keep to the
-brand the panel already uses.
+Studio runs on both. Studio encodes on an AMD GPU only where the node has
+AppArmor, as Ubuntu does by default; elsewhere it encodes on the node's CPU.
+Mixing needs the latest 5Stack service and panel release: until both are
+installed, the GPU Nodes page and `5stack gpu use` keep to the brand the panel
+already uses.
 :::
 
 ::: warning Older panel releases
