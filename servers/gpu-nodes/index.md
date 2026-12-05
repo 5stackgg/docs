@@ -68,8 +68,10 @@ What the page tells you:
 - **Hasn't reported its cards yet**: the node doesn't run the 5Stack service yet,
   or hasn't reported since it started. Nodes added with the old install script
   get the service with `5stack nodes adopt` on the panel server.
-- A panel's GPU nodes are all NVIDIA or all AMD. The confirm says which brand the
-  panel uses and won't add a card of the other brand.
+- A panel can have NVIDIA and AMD GPU nodes together; each node keeps its own
+  brand. Live streams to Twitch and Studio use only the NVIDIA nodes. Until the
+  latest 5Stack service and panel release are both installed, the confirm says
+  which brand the panel uses and won't add a card of the other brand.
 - If setting a node up doesn't finish, its row under **Found on your nodes** says
   why, with **Try Again**, and the GPUs list shows **Setup didn't finish**.
 
@@ -105,8 +107,8 @@ Or pick **GPU node setup** in the [`5stack` menu](/service/command#the-menu).
 
 The script will walk you through:
 
-1. **GPU vendor selection**, NVIDIA, AMD, or Intel. Intel exits early with a link to the tracking issue.
-2. **GPU node selection**, pick which nodes have GPUs. Run the script again to change the selection.
+1. **GPU vendor selection**, NVIDIA, AMD, both, or Intel. Intel exits early with a link to the tracking issue.
+2. **GPU node selection**, pick which nodes have GPUs. With **Both NVIDIA and AMD**, it then asks which of them have an AMD card. Run the script again to change the selection.
 3. **Integrated GPUs** (AMD only), pick which of those nodes should render on the GPU integrated into their CPU. Leave nodes with a discrete Radeon card unticked. See [Integrated GPUs](/servers/gpu-nodes/amd#integrated-gpus).
 4. **Steam credentials**, username and password for a dedicated account GPU nodes use to download CS2. Asked only when they aren't saved yet.
 5. **Playback domain**, the domain viewers' browsers load [game streams](/advanced/game-streaming/) from (default `hls.<your web domain>`).
