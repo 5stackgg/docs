@@ -127,4 +127,6 @@ A Studio program encodes on an AMD GPU only on a node where:
 - The groups of the GPU's render devices (`/dev/dri/renderD*`) were found.
 - The GPU has a valid PCI address.
 
-Otherwise the program still runs, and encodes on the CPU.
+Otherwise the program takes another free GPU if the panel has one. If not, it
+encodes on the CPU of an online GPU node with enough free CPU cores, which may
+not be this one, and if no node has them, the program doesn't start.
