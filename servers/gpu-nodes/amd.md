@@ -56,10 +56,10 @@ nodes.
 
 ::: tip NVIDIA and AMD on one panel
 A panel can have NVIDIA and AMD GPU nodes at the same time; each node keeps its
-own brand. Live streams to Twitch and Studio use only the NVIDIA nodes. Mixing
-needs the latest 5Stack service and panel release: until both are installed,
-the GPU Nodes page and `5stack gpu use` keep to the brand the panel already
-uses.
+own brand. Live streams sent straight to Twitch use only the NVIDIA nodes;
+[Studio](#studio) runs on both. Mixing needs the latest 5Stack service and
+panel release: until both are installed, the GPU Nodes page and
+`5stack gpu use` keep to the brand the panel already uses.
 :::
 
 ::: warning Older panel releases
@@ -117,3 +117,16 @@ Under **Settings → Application → Video Encoding**:
 
 The **GPU Nodes** page shows the card by name with its VRAM, load, temperature
 and power, and the encoder each live stream and demo capture used.
+
+### Studio
+
+A Studio program encodes on an AMD GPU only on a node where:
+
+- AppArmor is on, as Ubuntu and Debian have it by default, and the profile the
+  panel installs for Studio's publisher loaded.
+- The groups of the GPU's render devices (`/dev/dri/renderD*`) were found.
+- The GPU has a valid PCI address.
+
+Otherwise the program takes another free GPU if the panel has one. If not, it
+encodes on the CPU of an online GPU node with enough free CPU cores, which may
+not be this one, and if no node has them, the program doesn't start.
