@@ -27,6 +27,7 @@ SwiftlyS2 reads the settings from a `FiveStack` section inside `config.jsonc`:
   "FiveStack": {
     "WS_DOMAIN": "wss://ws.5stack.gg",
     "API_DOMAIN": "https://api.5stack.gg",
+    "WEB_DOMAIN": "https://5stack.gg",
     "RELAY_DOMAIN": "https://tv.5stack.gg",
     "DEMOS_DOMAIN": "https://demos.5stack.gg",
     "SERVER_ID": "<your-server-id>",
@@ -43,12 +44,17 @@ CounterStrikeSharp reads the same settings as a flat object from `FiveStack.json
 {
   "WS_DOMAIN": "wss://ws.5stack.gg",
   "API_DOMAIN": "https://api.5stack.gg",
+  "WEB_DOMAIN": "https://5stack.gg",
   "RELAY_DOMAIN": "https://tv.5stack.gg",
   "DEMOS_DOMAIN": "https://demos.5stack.gg",
   "SERVER_ID": "<your-server-id>",
   "SERVER_API_PASSWORD": "<your-server-api-password>"
 }
 ```
+
+`WEB_DOMAIN` is your panel's website. The plugin sends players there in the
+"Log in at …" line and from the scoreboard's website button. The config the panel shows
+on a dedicated server's page fills it in.
 
 ::: tip
 Environment variables with the same names (`SERVER_ID`, `SERVER_API_PASSWORD`, etc.)
