@@ -31,7 +31,7 @@ Only these ports need to be open to the internet:
 | --- | --- | --- |
 | `80` / `443` | TCP | The panel. If you can't use these ports, you can [change them](/install/ports). |
 | `8189` | UDP | Game streams, voice chat and player cameras |
-| `30000-32767` | UDP | Game servers, on each game server node. See [Port Forwarding](/servers/game-server-nodes/ports). |
+| `20000-26999` | UDP | Game servers, on each game server node: the part of the range that node uses. Not `30000-32767`, which Kubernetes keeps for itself. See [Port Forwarding](/servers/game-server-nodes/ports). |
 
 If you set up a [TURN relay](/advanced/turn-server), open its ports too.
 
