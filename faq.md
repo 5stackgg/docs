@@ -52,8 +52,8 @@ you control. See [Requirements](/install/requirements) for the details, but the
 two things that catch people out are:
 
 - **Ports.** Only `80` and `443` (TCP), `8189` (UDP) for game streams, voice
-  and cameras, and the game server ports `30000-32767` (UDP) on each game
-  server node need to be open to the internet. Port `8585`, used by the game
+  and cameras, and the game server ports in `20000-26999` (UDP) on each
+  game server node need to be open to the internet. Port `8585`, used by the game
   server node connector on every 5Stack server, is for your LAN and your other
   5Stack servers only, never the internet: offline mode opens
   `http://<lan-ip>:8585` from a browser on the LAN. If you can't use 80/443,
