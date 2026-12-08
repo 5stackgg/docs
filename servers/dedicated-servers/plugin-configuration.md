@@ -52,9 +52,11 @@ CounterStrikeSharp reads the same settings as a flat object from `FiveStack.json
 }
 ```
 
-`WEB_DOMAIN` is your panel's website. The plugin sends players there in the
-"Log in at …" line and from the scoreboard's website button. The config the panel shows
-on a dedicated server's page fills it in.
+`WEB_DOMAIN` is your panel's website, written with `https://`. Players who join without a
+seat are told to log in there, and on SwiftlyS2 the scoreboard's website button opens it.
+Without it, the plugin uses `API_DOMAIN` minus its `api.` prefix, or 5stack.gg when
+`API_DOMAIN` doesn't start with `api.`. Copy the config from the server's page in the
+panel again to add it.
 
 ::: tip
 Environment variables with the same names (`SERVER_ID`, `SERVER_API_PASSWORD`, etc.)
