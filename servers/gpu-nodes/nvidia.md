@@ -69,6 +69,11 @@ You'll be prompted to set a one-time password. Reboot, complete MOK enrollment i
 
 ## 3. Turn on kernel modesetting {#modeset}
 
+::: tip Usually already on
+Most hosts can skip this step: recent NVIDIA drivers turn modesetting on by
+default. Run the check below, and only change anything if it prints `N`.
+:::
+
 Clip renders need the driver's kernel modesetting. Check it:
 
 ```bash
