@@ -86,8 +86,8 @@ way.
 ## Sanctions
 
 Moderators and above can **warn**, **ban**, **mute**, **gag** and **silence**
-players whose role is below their own, from their profile, from chat, or from a
-community server's player list.
+other players at or below their own role, from their profile, from chat, or from
+a community server's player list.
 
 See [Moderation & Sanctions](/features/moderation) for sanction types, durations,
 warnings, and the automatic sanctions policy.

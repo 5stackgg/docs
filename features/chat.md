@@ -220,7 +220,7 @@ other than team chat:
 
 - **Moderate {name}** issues a warning, gag, mute, silence or ban on the author
   without leaving chat (see [Moderation & Sanctions](/features/moderation)). It
-  only appears on messages from players whose role is below yours.
+  only appears on messages from other players at or below your role.
 - **Delete Message** removes the line for everyone, after a confirm that quotes
   it. Each delete is recorded with who deleted it.
 
