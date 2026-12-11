@@ -68,14 +68,16 @@ and above can filter by **Banned**, **Gagged** and **Muted**, and by a
 
 ### Who can act on whom
 
-Sanctioning a player, editing or removing one of their sanctions, and kicking
-them from a community server all need a role strictly above theirs. Nobody acts
-on an equal, administrators included, so nobody can lift their own sanction
-either. On a profile or a server's player list the buttons stay but are
-disabled, and say why on hover or tap ("Only someone with a role above this
-player's can do this."). In chat, **Moderate {name}** only appears on messages
-from players below you. 5Stack's own automatic sanctions, such as VAC bans and
-abandon penalties, aren't held to this, but lifting one by hand is.
+Sanctioning a player, editing or removing one of their sanctions, kicking them
+from a community server, and closing reports about them all need a role at or
+above theirs, so administrators can act on each other. Nobody acts on
+themselves, so nobody can lift their own sanction or close a report about
+themselves either. On a profile or a server's player list the buttons stay but
+are disabled, and say why on hover or tap ("You can't do this to yourself or to
+someone with a higher role."). In chat, **Moderate {name}** only appears on
+messages from other players at or below your role. 5Stack's own automatic
+sanctions, such as VAC bans and abandon penalties, aren't held to this, but
+lifting one by hand is.
 
 ## Who gets told
 
@@ -139,8 +141,9 @@ A player's case lists every report against them, with each reason, reporter and
 round. For each match it shows the player's **Kills on reporters**, **K–D**,
 **HS** and **ADR**, the chat lines the report saved, the match's **Chat Log**,
 and **Open Match**. Close a case with **Dismiss**, with an optional note, or
-act on it with **Warning**, **Gag** or **Ban**. As everywhere, you can only act
-on players whose role is below yours.
+act on it with **Warning**, **Gag** or **Ban**. As everywhere, you can act on
+players at or below your role, never on yourself, and reports about you don't
+appear in your queue.
 
 A reported message shows the line with **Show Context**, and can be resolved,
 dismissed, sanctioned, or opened in its room (**Open Chat**).
@@ -236,7 +239,7 @@ hand someone the tools to police chat and servers without giving them the
 ability to run matches, change settings, or touch infrastructure. Moderators
 can:
 
-- issue, edit and remove sanctions on players whose role is below theirs,
+- issue, edit and remove sanctions on other players at or below their role,
 - work [player reports](#reporting-a-player) and reported messages on the
   [Moderation page](#the-moderation-page),
 - read a live match's **Match Chat** on its page, read-only, from check-in

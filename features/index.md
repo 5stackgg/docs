@@ -129,8 +129,8 @@ Pages linked below go deeper on the bigger features.
   silences, and warnings that follow a player everywhere, player and message
   reports worked as cases on one Moderation page, blocked words, automatic VAC
   and FACEIT cheating bans, a public Recently banned list, escalating sanctions
-  for abandons and tournament no-shows, and actions only on players below your
-  own role.
+  for abandons and tournament no-shows, and actions on players at or below your
+  own role, never yourself.
 - **[News](/features/news)**: first-party announcements written and published
   from inside the panel, with comments, +1s, reply notifications, community
   polls, and a Discord news channel.
