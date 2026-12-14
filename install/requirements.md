@@ -1,6 +1,6 @@
 # Requirements
 
-Your server must meet the [K3s requirements](https://docs.k3s.io/installation/requirements), as well as the following.
+Your server must have an x86_64 CPU and meet the [K3s requirements](https://docs.k3s.io/installation/requirements), as well as the following. ARM servers aren't supported.
 
 ## Server Requirements
 

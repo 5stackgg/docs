@@ -106,7 +106,11 @@ lxc.mount.auto: proc:rw sys:rw
 - If the file already has a `features:` line, add `nesting=1` to that line,
   separated by a comma. `keyctl=1` and `fuse=1`, which some Proxmox scripts add,
   aren't needed and can stay.
-- If `dev0` or `dev1` is taken, use the next free number.
+- If the file already has a `dev` line for `/dev/net/tun` or `/dev/kmsg`, don't
+  add a second one. If `dev0` or `dev1` is another device, use the next free
+  number.
+- Remove any `lxc.mount.entry` line for `/dev/net`, `/dev/net/tun` or
+  `/dev/kmsg`.
 - If the file has snapshots, which start with a name in `[ ]`, add the lines
   above the first one.
 
@@ -185,9 +189,9 @@ lxc.mount.entry: /dev/dri dev/dri none bind,optional,create=dir
 These lines still work on newer versions, so a container that already has them
 needs no change.
 
-::: warning Never use both forms for the same device
-A container with a `dev` line and an `lxc.mount.entry` line for the same device
-doesn't start.
+::: warning Pass each device only once
+A container doesn't start with two `dev` lines for the same device, or with a
+`dev` line and an `lxc.mount.entry` line for it.
 :::
 
 ## 4. Pass the GPU to the container {#gpu}

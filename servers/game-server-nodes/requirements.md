@@ -1,6 +1,6 @@
 # Requirements
 
-A game server node must meet the [K3s requirements](https://docs.k3s.io/installation/requirements), plus the following.
+A game server node must have an x86_64 CPU and meet the [K3s requirements](https://docs.k3s.io/installation/requirements), plus the following. ARM servers aren't supported.
 
 ## Sizing
 
