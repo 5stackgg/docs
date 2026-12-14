@@ -75,7 +75,7 @@ ratings:
 The two never affect each other. Everyone's first LAN match starts from 5000.
 
 - **Profiles** show both numbers, with both lines on one chart.
-- **Leaderboard → ELO** shows a board for each, next to each other.
+- **[Leaderboard](#online-and-lan)** has an **Online / LAN** switch at the top.
 - **LAN matches, tournaments and drafts** show LAN ELO first, with matchmaking
   ELO beside it. Hover a rating to see both.
 - **Seeding, entry limits and team balancing** on LAN use LAN ELO. A player with
@@ -149,8 +149,7 @@ them rounds. See [Performance Rating](/features/performance-rating).
 
 The leaderboard ranks players across ten categories:
 
-- **ELO** (with Elo change and win streak), with a LAN ELO board beside it on
-  instances that play on LAN
+- **ELO** (with Elo change and win streak)
 - **HLTV Rating**, **ADR**, **KPR**, **KAST**, and **UDR** (per-map stats)
 - **KDR**, **Win Rate**, and **HS%**
 - **Awards**: a medal table of Gold / Silver / Bronze finishes and MVPs, ranked
@@ -170,6 +169,19 @@ A player only appears once they've played a minimum number of matches in the
 season or time range being viewed: 3 by default, set under **Settings →
 Application → Players → Leaderboards → Minimum matches**. The Awards, FACEIT and
 Premier boards ignore it.
+
+### Online and LAN
+
+On an instance [with LAN ELO](#matchmaking-and-lan-elo), **Online** and **LAN**
+stand above the tabs, each with how many players it ranks. Pick one and every
+board counts only those matches: ELO, rating, ADR, win rate and the rest.
+
+- The minimum number of matches applies to each side by itself.
+- **Awards** puts season, tournament and league medals on the side they were won
+  on. MVPs, stat awards and awards given by hand show on both.
+- **Faceit** and **Premier** are on the Online side only.
+- A link keeps the side you picked. If nobody is ranked online yet, the page
+  opens on LAN.
 
 ### FACEIT and Premier
 
