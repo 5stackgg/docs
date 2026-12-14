@@ -30,13 +30,14 @@ the [2D replay](#listening-back). An organizer turns on **Record Team Calls**
 under the match's **Advanced Settings**. It is off by default.
 
 - **The call says so.** While a map is played, everyone in the call sees **This
-  call is being recorded**, and the bar at the bottom of the hub reads
-  **Recorded**.
+  call is being recorded** beside the people in it, and a red dot with
+  **Recorded** at the top of every page and on a phone that carries the call.
 - **Only that team and match staff can listen**, never the other team.
 - **You can leave the recording and stay in the call.** **Don't record my calls**
   leaves you out of it, also for what was already said on this map. Your choice
   is saved to your account and holds for every match; change it any time in the
-  call or under **Settings → Voice & Audio**.
+  call, or with **Keep recordings of my voice** under **Settings → Voice &
+  Audio**.
 - **Recordings are deleted after 30 days.** To delete your own earlier, open
   **Team Voice** on the map's card on the match page and pick **Delete my
   calls**.
@@ -126,8 +127,9 @@ What's in there:
 
 The settings page adds three things the gear doesn't:
 
-- **Call recording**: turn off **Record my 5Stack calls** to be left out of
-  every [recorded team call](#recorded-team-calls).
+- **Voice recording**: turn off **Keep recordings of my voice** to be left out
+  of every [recorded team call](#recorded-team-calls) and of
+  [FACEIT demos](#voice-from-faceit-demos) imported from then on.
 - **Player Levels**: everyone you've turned down or silenced, from every channel
   you've been in, with **Reset** for one and **Reset all**.
 - **Reset to defaults** puts the microphone, output, input mode, sensitivity and
@@ -135,7 +137,7 @@ The settings page adds three things the gear doesn't:
 
 Voice settings are **saved on this device**, not on your 5Stack account: every
 computer you play from keeps its own microphone, output, sensitivity and player
-levels. Call recording is the exception, and follows your account. The
+levels. **Voice recording** is the exception, and follows your account. The
 microphone on your [camera feed](/features/player-cameras) uses the same
 settings.
 
