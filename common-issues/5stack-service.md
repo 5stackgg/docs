@@ -152,7 +152,8 @@ the panel server with `tailscale status`, then approve the node again.
 ## The LXC container can't run Tailscale and k3s {#lxc}
 
 The node lists what is wrong with the container. See
-[Proxmox LXC containers](/servers/game-server-nodes/create-game-server-node#proxmox-lxc-containers).
+[Join the node](/servers/game-server-nodes/proxmox-lxc#_5-join-the-node) for the
+fix for each message.
 
 ## Certificates aren't issued yet {#dns-not-pointing}
 
