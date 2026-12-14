@@ -31,7 +31,8 @@ side's usual bans and picks.
 
 ## Who starts
 
-**Who starts the veto** sits under **Map Veto** in the match options:
+**Who starts the veto** sits under **Map Veto** in the match options. With Map
+Veto off and the region veto on, it's in the region settings instead:
 
 | Setting         | Who goes first                                                            |
 | --------------- | ------------------------------------------------------------------------- |
