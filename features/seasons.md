@@ -1,8 +1,8 @@
 # Competitive Seasons
 
-Seasons give your instance a competitive reset. At the start of each one, Elo
-returns to **5000**, so the ladder starts fresh and last season's grind doesn't
-lock in the top of the leaderboard forever.
+Seasons give your instance a fresh ladder to climb, so last season's grind
+doesn't lock in the top of the leaderboard forever. You choose how much of it
+carries over: see [Starting Elo](#starting-elo).
 
 Seasons are optional, turn them on from
 **Settings → Application → Seasons**.
@@ -30,6 +30,38 @@ seasons.
 Deleting a season removes it and reverts its matches to no season. Elo history
 is kept, not destroyed, only that season's per-season stats are cleared.
 
+## Starting Elo
+
+Each season sets where players begin. If your instance has a
+[LAN region](/features/stats-and-leaderboards#matchmaking-and-lan-elo), it is
+set once for **Matchmaking ELO** and once for **LAN ELO**.
+
+| Choice             | What happens                                                              |
+| ------------------ | ------------------------------------------------------------------------- |
+| **Reset to 5,000** | Everyone starts level                                                     |
+| **Start of tier**  | Players drop to the bottom of the tier they finished in, never under 5000 |
+| **Keep ELO**       | Players carry on from the exact number they finished on                   |
+
+For example:
+
+| Finished last season at | Reset | Start of tier | Keep   |
+| ----------------------- | ----- | ------------- | ------ |
+| 4,700                   | 5,000 | 5,000         | 4,700  |
+| 5,900                   | 5,000 | 5,000         | 5,900  |
+| 6,800                   | 5,000 | 6,000         | 6,800  |
+| 10,400                  | 5,000 | 10,000        | 10,400 |
+| 18,000                  | 5,000 | 17,000        | 18,000 |
+
+Tiers begin at 5000, 6000, 7500, 10000, 13000, 17000 and 22000.
+
+**Start of tier** is the default for Matchmaking ELO: it stops a returning
+10,000 player from starting level with real 5,000 players. **Reset** is the
+default for LAN ELO. A new season copies the choices of the one before it.
+
+You can change the choice on a season that is already running. That rates every
+match of the season again from the new start. Seasons that have ended keep the
+start they had.
+
 ## What's season-scoped
 
 Once seasons are on, Elo and stats are attributed to whichever season a match
@@ -45,8 +77,8 @@ falls into, tournament matches included. That flows through the platform:
 
 ### Season pace
 
-When a player has a rating from the previous season, the Elo card on their
-profile races this season against it. **S3 vs S2** plots both seasons by
+On an instance without a LAN region, when a player has a rating from the
+previous season, the Elo card on their profile races this season against it. **S3 vs S2** plots both seasons by
 match number, so match 20 of this season sits over match 20 of the last one,
 and the card reads:
 
@@ -70,9 +102,9 @@ match. See [Comparing](/features/stats-and-leaderboards#comparing).
 ### Season dividers
 
 The profile's match list is split where one season ends and the next begins.
-Each divider shows the rating reset and a recap of the season that ended: final
-rating, best rating, and record. The Elo charts draw each season start as a
-break, so a reset doesn't read as a losing streak. See
+Each divider shows how ratings started the new season and a recap of the one
+that ended: final rating, best rating, and record. The Elo charts draw each
+season start as a break, so a reset doesn't read as a losing streak. See
 [Match history](/features/stats-and-leaderboards#match-history).
 
 ## Season awards
@@ -87,6 +119,10 @@ out four built-in awards:
 | **Season Third Place** | Third                                                          |
 | **Season MVP**         | Highest average impact across the season's Competitive matches |
 
+The Elo places go by **Matchmaking ELO**. Instances with a LAN region also hand
+out **LAN Champion**, **LAN Runner-Up** and **LAN Third Place**, by Competitive
+LAN ELO.
+
 **Season MVP** needs at least **5 Competitive matches** in the season, so a
 single good game can't take it. Only Competitive matches count. If nobody
 reaches five, no MVP is awarded.
@@ -98,8 +134,9 @@ them away again.
 ## Rebuilds
 
 Season Elo and stats update on their own as matches finish. Changing a
-season's dates so matches move in or out of it, or creating a season over dates
-that already have matches, flags the season **Rebuild Required** and starts a
+season's dates so matches move in or out of it, changing its
+[starting Elo](#starting-elo), or creating a season over dates that already have
+matches, flags the season **Rebuild Required** and starts a
 rebuild on its own. The flag clears when the rebuild finishes.
 
 **Rebuild ELO** runs the same rebuild by hand: that season's Elo and stats,
