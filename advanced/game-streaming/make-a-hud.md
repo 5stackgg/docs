@@ -210,7 +210,7 @@ A time is written `280ms`, `280ms settle` (with an ease), or `600ms 250ms smooth
 - `transition`: opacity, fill, border, text color and scale change over this long.
 - `move`: a node that moves to a new place in its parent gets there over this long.
 - `resize`: a size or place set in pixels changes over this long.
-- `roll` on a `text` rolls the digits that change, as an odometer does (`roll="700ms settle"`, or `roll="true"`).
+- `roll` on a `text` rolls each digit that changes straight to its new one (`roll="700ms settle"`, or `roll="true"`).
 - `pulse` loops for as long as a node is shown: `pulse="700ms 0.5 1.12"` takes its opacity to 0.5 and its size to 1.12 and back every 700 ms. The HUD draws every frame while anything pulses, so keep it for what must catch the eye.
 
 ### Defs
