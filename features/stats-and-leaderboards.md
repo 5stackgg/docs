@@ -64,7 +64,8 @@ For the per-map, per-weapon, and per-duel breakdowns behind these numbers, see
 
 ## Matchmaking and LAN Elo
 
-Once your instance has a region marked **LAN**, every player has two ratings:
+Once your instance has a server in a region marked **LAN**, or has finished a
+match there, players have two ratings:
 
 | Rating              | Moved by                                                  |
 | ------------------- | --------------------------------------------------------- |
@@ -80,7 +81,13 @@ The two never affect each other. Everyone's first LAN match starts from 5000.
 - **Seeding, entry limits and team balancing** on LAN use LAN ELO. A player with
   no LAN result yet is placed by matchmaking ELO.
 
-Instances without a LAN region have one rating, as before.
+A LAN region nobody has used changes nothing: those instances show one rating.
+
+::: warning
+A new game server node goes in the **LAN** region until you move it. If your
+players connect over the internet, move the node to an online region, or its
+matches count toward LAN ELO.
+:::
 
 ## Filtering
 

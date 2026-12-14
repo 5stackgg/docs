@@ -32,8 +32,8 @@ is kept, not destroyed, only that season's per-season stats are cleared.
 
 ## Starting Elo
 
-Each season sets where players begin. If your instance has a
-[LAN region](/features/stats-and-leaderboards#matchmaking-and-lan-elo), it is
+Each season sets where players begin. If your instance
+[plays on LAN](/features/stats-and-leaderboards#matchmaking-and-lan-elo), it is
 set once for **Matchmaking ELO** and once for **LAN ELO**.
 
 | Choice             | What happens                                                              |
@@ -77,7 +77,7 @@ falls into, tournament matches included. That flows through the platform:
 
 ### Season pace
 
-On an instance without a LAN region, when a player has a rating from the
+On an instance that doesn't play on LAN, when a player has a rating from the
 previous season, the Elo card on their profile races this season against it. **S3 vs S2** plots both seasons by
 match number, so match 20 of this season sits over match 20 of the last one,
 and the card reads:
@@ -119,7 +119,7 @@ out four built-in awards:
 | **Season Third Place** | Third                                                          |
 | **Season MVP**         | Highest average impact across the season's Competitive matches |
 
-The Elo places go by **Matchmaking ELO**. Instances with a LAN region also hand
+The Elo places go by **Matchmaking ELO**. Instances that play on LAN also hand
 out **LAN Champion**, **LAN Runner-Up** and **LAN Third Place**, by Competitive
 LAN ELO.
 
