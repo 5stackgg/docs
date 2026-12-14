@@ -20,8 +20,8 @@ reinstall. Move it onto the 5Stack service instead: see
 
 Have these ready:
 
-- A server running Linux on x86_64 or arm64, with `curl` and OpenSSL 3 or newer.
-  Ubuntu or Debian is recommended.
+- A server running Linux on x86_64, with `curl` and OpenSSL 3 or newer. Ubuntu or
+  Debian is recommended. ARM servers aren't supported.
 - A domain for the panel. If its DNS is on Cloudflare, 5Stack can add the
   records for you. Otherwise, point its
   [subdomains](/install/requirements#domain-requirements) at the server.
