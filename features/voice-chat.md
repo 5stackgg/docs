@@ -23,6 +23,48 @@ Each person in the call has their own **Player volume** fader, and **Silence
 this player for you only** mutes them for you alone; nobody else's call
 changes.
 
+## Recorded team calls
+
+A match can record each team's 5Stack call, so the team can listen back to it in
+the [2D replay](#listening-back). An organizer turns on **Record Team Calls**
+under the match's **Advanced Settings**. It is off by default.
+
+- **The call says so.** While a map is played, everyone in the call sees **This
+  call is being recorded**, and the bar at the bottom of the hub reads
+  **Recorded**.
+- **Only that team and match staff can listen**, never the other team.
+- **You can leave the recording and stay in the call.** **Don't record my calls**
+  leaves you out of it, also for what was already said on this map. Your choice
+  is saved to your account and holds for every match; change it any time in the
+  call or under **Settings → Voice & Audio**.
+- **Recordings are deleted after 30 days.** To delete your own earlier, open
+  **Team Voice** on the map's card on the match page and pick **Delete my
+  calls**.
+
+Cameras in a call are never recorded.
+
+### Listening back
+
+Open a map's [2D or 3D replay](/features/match-replay). When there is voice you
+may hear, a voice bar sits above the timeline:
+
+- The **speaker button** and slider turn the team's voice off or down. It plays
+  up to **2×**; faster than that, and in slow motion below 0.25×, it is silent.
+- The **speaker by a player's name** mutes just that player.
+- The player who is talking is marked on the map, and a lane on the seek bar
+  shows where people talk.
+- Match staff can switch between the two teams.
+
+### Adding a recording of your own
+
+Did your team talk somewhere else, such as Discord? Open **Team Voice** on the
+map's card and pick **Add a recording**: one file for the whole team, as mp3,
+m4a, ogg, wav or webm, up to 200 MB. This works for matches played on 5Stack.
+
+**Line up** then opens the replay with that recording. Play a round, drag until
+the voices match what you see, and save. Anyone on the team can line it up or
+delete it, and it is kept for 30 days like a recorded call.
+
 ## The Voice app
 
 The call lives on in the **Voice** app on the [hub dock](/features/social#the-hub)
@@ -67,8 +109,10 @@ What's in there:
 
 ### Settings → Voice & Audio
 
-The settings page adds two things the gear doesn't:
+The settings page adds three things the gear doesn't:
 
+- **Call recording**: turn off **Record my 5Stack calls** to be left out of
+  every [recorded team call](#recorded-team-calls).
 - **Player Levels**: everyone you've turned down or silenced, from every channel
   you've been in, with **Reset** for one and **Reset all**.
 - **Reset to defaults** puts the microphone, output, input mode, sensitivity and
@@ -76,8 +120,9 @@ The settings page adds two things the gear doesn't:
 
 Voice settings are **saved on this device**, not on your 5Stack account: every
 computer you play from keeps its own microphone, output, sensitivity and player
-levels. The microphone on your [camera feed](/features/player-cameras) uses the
-same settings.
+levels. Call recording is the exception, and follows your account. The
+microphone on your [camera feed](/features/player-cameras) uses the same
+settings.
 
 ## Video calls
 
@@ -103,6 +148,9 @@ Under **Settings → Application → Cameras & Microphones**:
   voice is. This only decides whether the control is _offered_: players still
   turn their own camera on. Split into **party lobbies** and **matches and draft
   rooms**, so you can drop the match one if your players run tight on CPU.
+- **Match Defaults → Record team calls by default**: new matches start with
+  [Record Team Calls](#recorded-team-calls) turned on. It's off by default, and
+  each match can still change it.
 
 Voice uses the same relay as [player cameras](/features/player-cameras) and
 [live streaming](/features/live-streaming), so there's nothing extra to install.
