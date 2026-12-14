@@ -32,6 +32,8 @@ In Proxmox, click **Create CT**. These are the settings to change:
 - **Memory**: the default of 512 MB is far too little. Each game server takes
   about 1 GB when empty and more with players, and each GPU render asks for
   8 GB. See [Sizing](./requirements#sizing).
+- **Swap**: set it to `0`. Kubernetes doesn't let the containers it runs use
+  swap by default.
 - **Network**: pick **DHCP** for IPv4, or type an address and gateway. The
   default, **Static** with no address, leaves the container offline.
 
