@@ -33,6 +33,8 @@ The headline numbers, in more detail:
 - **5Stack Elo** with peak / lowest over the selected range. When
   [seasons](/features/seasons) are on, this card instead races the current
   season against the last one; see [Season pace](/features/seasons#season-pace).
+  Instances that play on LAN show both ratings here; see
+  [Matchmaking and LAN Elo](#matchmaking-and-lan-elo).
 - **Win rate** and **K/D ratio**.
 - An **Elo chart**, grouped by week or month over long ranges. The **ELO** tab
   keeps every match. With seasons on, both draw each season start as a
@@ -59,6 +61,34 @@ The headline numbers, in more detail:
 
 For the per-map, per-weapon, and per-duel breakdowns behind these numbers, see
 [Match Analysis](/features/match-analysis).
+
+## Matchmaking and LAN Elo
+
+Once a rated match has been played in a region marked **LAN**, players have two
+ratings:
+
+| Rating              | Moved by                                                  |
+| ------------------- | --------------------------------------------------------- |
+| **Matchmaking ELO** | Every rated online match                                  |
+| **LAN ELO**         | Every rated match on a LAN region, the LAN queue included |
+
+The two never affect each other. Everyone's first LAN match starts from 5000.
+
+- **Profiles** show both numbers, with both lines on one chart.
+- **Leaderboard → ELO** shows a board for each, next to each other.
+- **LAN matches, tournaments and drafts** show LAN ELO first, with matchmaking
+  ELO beside it. Hover a rating to see both.
+- **Seeding, entry limits and team balancing** on LAN use LAN ELO. A player with
+  no LAN result yet is placed by matchmaking ELO.
+
+Until then your instance shows one rating. LAN ELO appears by itself after the
+first rated LAN match.
+
+::: warning
+A new game server node goes in the **LAN** region until you move it. If your
+players connect over the internet, move the node to an online region, or its
+matches count toward LAN ELO.
+:::
 
 ## Filtering
 
@@ -104,7 +134,7 @@ Expand a row to see the match without leaving the profile:
 - The match's highlights, when it has any, and **Open match**.
 
 With seasons on, the list is divided where one season ends and the next begins.
-Each divider shows the season's dates, the rating reset (final → new start), and
+Each divider shows the season's dates, where the rating went (final → new start), and
 a recap such as _Season 2 finished 5,410, best 5,620, 31W–24L_. Expanding the
 match where the player hit a season peak tags it _S2 best rating_.
 
@@ -119,7 +149,8 @@ them rounds. See [Performance Rating](/features/performance-rating).
 
 The leaderboard ranks players across ten categories:
 
-- **ELO** (with Elo change and win streak)
+- **ELO** (with Elo change and win streak), with a LAN ELO board beside it on
+  instances that play on LAN
 - **HLTV Rating**, **ADR**, **KPR**, **KAST**, and **UDR** (per-map stats)
 - **KDR**, **Win Rate**, and **HS%**
 - **Awards**: a medal table of Gold / Silver / Bronze finishes and MVPs, ranked
