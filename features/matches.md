@@ -110,7 +110,9 @@ tournament match, a LAN follows the same rules as online.
   their **CT / T side**. See [Map Veto](/features/map-veto) for the full rules
   and worked examples.
 - **Region veto**: teams can veto server regions so neither side is forced onto
-  unfavorable latency.
+  unfavorable latency. It runs before the server starts, also when the maps are
+  picked by hand and map veto is off. To skip it, turn it off and pick the
+  region, or start the match on a server of your choice.
 - **Veto board**: both vetoes run on one board that lays out the whole order of
   play, and stays up while the match server starts. See
   [The veto board](/features/map-veto#the-veto-board).
