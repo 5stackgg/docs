@@ -299,6 +299,7 @@ export default defineConfig({
                   items: [
                     { text: "Requirements", link: "/requirements" },
                     { text: "Storage", link: "/storage" },
+                    { text: "Proxmox LXC Containers", link: "/proxmox-lxc" },
                     { text: "What is Installed?", link: "/what-is-installed" },
                   ],
                 },

@@ -61,40 +61,9 @@ key, so you won't see this question when you use it.
 
 ## Proxmox LXC containers
 
-If the node is an LXC container that can't run Tailscale and k3s, the command
-lists what is wrong and stops. To fix it, on the Proxmox host, where `CTID` is
-the container's ID:
-
-1. If the container is unprivileged, restore a backup of it as privileged:
-
-   ```bash
-   pct stop CTID && vzdump CTID
-   pct restore CTID <the backup file vzdump wrote> --unprivileged 0 --force --storage <the storage of its disk now, such as local-lvm>
-   ```
-
-2. Add these lines to `/etc/pve/lxc/CTID.conf`:
-
-   ```
-   features: nesting=1
-   lxc.apparmor.profile: unconfined
-   lxc.cgroup2.devices.allow: a
-   lxc.cap.drop:
-   lxc.mount.auto: proc:rw sys:rw
-   lxc.mount.entry: /dev/kmsg dev/kmsg none bind,optional,create=file
-   lxc.mount.entry: /dev/net/tun dev/net/tun none bind,optional,create=file
-   ```
-
-   `proc:rw` lets k3s change kernel settings that apply to the whole Proxmox
-   host, which then reboots 10 seconds after a kernel oops.
-
-3. Load these kernel modules, and list the same modules, one per line, in
-   `/etc/modules-load.d/k3s.conf` so they load after a reboot:
-
-   ```bash
-   modprobe -a overlay br_netfilter nf_conntrack vxlan ip_tables iptable_nat iptable_filter iptable_mangle xt_conntrack xt_mark xt_comment nf_tables tun
-   ```
-
-4. Restart the container with `pct reboot CTID` and run the command again.
+A Proxmox LXC container needs some changes on the Proxmox host before it can run
+Tailscale and k3s. Follow [Proxmox LXC Containers](./proxmox-lxc) before you run
+the command. If something is missing, the command lists it and stops.
 
 ## List the nodes
 

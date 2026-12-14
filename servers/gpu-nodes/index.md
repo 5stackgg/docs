@@ -32,6 +32,9 @@ A GPU node starts out as an ordinary
 [game server node](/servers/game-server-nodes/create-game-server-node). Create
 it the same way, on a native Linux host with the GPU installed.
 
+To share the GPU of a Proxmox host, see
+[Proxmox LXC Containers](/servers/game-server-nodes/proxmox-lxc).
+
 ### Install the GPU driver
 
 Every GPU node needs its vendor's driver. NVIDIA also needs its container

@@ -9,6 +9,12 @@ Any GeForce GTX 1080 or newer works. See
 [Supported GPUs](/servers/gpu-nodes/supported-gpus#nvidia) for how fast each
 one runs CS2.
 
+::: tip Proxmox LXC container
+The driver goes on the Proxmox host, not in the container. Follow
+[Pass the GPU to the container](/servers/game-server-nodes/proxmox-lxc#gpu)
+instead of the steps below.
+:::
+
 ## 1. Add the NVIDIA Container Toolkit repository
 
 Before installing the drivers, install the prerequisites and add NVIDIA's apt repository.

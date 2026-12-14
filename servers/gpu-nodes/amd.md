@@ -25,6 +25,12 @@ card runs CS2.
 
 ## 1. Check the kernel driver
 
+::: tip Proxmox LXC container
+The driver goes on the Proxmox host, not in the container. Follow
+[Pass the GPU to the container](/servers/game-server-nodes/proxmox-lxc#gpu)
+instead of this step, then come back to [turn it on](#_2-turn-it-on).
+:::
+
 On each GPU node, run:
 
 ```bash
