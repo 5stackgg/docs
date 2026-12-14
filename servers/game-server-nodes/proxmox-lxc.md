@@ -324,12 +324,6 @@ container first. If something is missing, it says so and stops:
 
 Restart the container after changing its settings, then run the command again.
 
-::: warning Use the fixes in this table, not the lines the command prints
-The command suggests `lxc.mount.entry` lines for `/dev/net/tun` and `/dev/kmsg`.
-With the `dev` lines from step 3 in place, adding those too
-[stops the container from starting](#proxmox-8-0-and-older).
-:::
-
 For a GPU node, [turn it on](/servers/gpu-nodes/#turn-it-on) once it has joined.
 
 ## CPU cores
