@@ -43,10 +43,16 @@ as privileged instead.
 ::: danger Check for extra disks first
 The restore deletes all of the container's disks and recreates them from the
 backup. A backup leaves out extra disks unless you ask for them, so their data
-would be gone for good. For each `mp0:`, `mp1:` and so on in
-`/etc/pve/lxc/120.conf`, add `,backup=1` to the end of the line first. Copy
-anything you need off disks listed as `unused0:`, which are never backed up. The
-container's snapshots are lost too.
+would be gone for good. In `/etc/pve/lxc/120.conf`, look at each line that starts
+with `mp0:`, `mp1:` and so on:
+
+- If it has `backup=0`, change that to `backup=1`. Otherwise add `,backup=1` to
+  the end of the line.
+- If it starts with a folder on the host, such as `mp0: /srv/demos,…`, leave it
+  alone. The restore keeps the line and doesn't touch the folder.
+
+Copy anything you need off disks listed as `unused0:`, which are never backed up.
+The container's snapshots are lost too.
 :::
 
 Stop the container and back it up:
@@ -55,6 +61,9 @@ Stop the container and back it up:
 pct stop 120
 vzdump 120
 ```
+
+For each extra disk, `vzdump` has to say `including mount point`. If it doesn't,
+stop here: that disk isn't in the backup.
 
 When the backup has finished successfully, restore it. `vzdump` shows the name
 of the file it wrote, and the storage is the one the container's disk is on now,
@@ -99,9 +108,11 @@ lxc.mount.auto: proc:rw sys:rw
 - If the file has snapshots, which start with a name in `[ ]`, add the lines
   above the first one.
 
-Then start the container. If it's already running, use `pct reboot 120` instead:
+Then start the container, now and whenever the host boots. If it's already
+running, use `pct reboot 120` in place of `pct start 120`:
 
 ```bash
+pct set 120 --onboot 1
 pct start 120
 ```
 
@@ -114,6 +125,9 @@ out, and the next steps need it:
 ```bash
 pct exec 120 -- sh -c 'apt update && apt install -y curl'
 ```
+
+If it can't reach the internet, the container may still be getting its address.
+Wait a few seconds and run it again.
 
 ### What each line does
 
@@ -211,7 +225,8 @@ Proxmox comes with the AMD driver, so there is nothing to install.
    In `render:x:992:`, the number is `992`. Yours can be different.
 
 3. Add both devices to `/etc/pve/lxc/120.conf`, with the next free `dev`
-   numbers. `renderD128` gets the `render` number and `card0` the `video` one:
+   numbers. `renderD128` gets the `render` number and `card0` the `video` one. If
+   the file already has an `lxc.mount.entry` line for `/dev/dri`, skip this step:
 
    ::: code-group
 
@@ -233,10 +248,8 @@ without them, and it's safe to let `--apply` add them.
 
 ### NVIDIA
 
-NVIDIA has more to set up, so use our script. It also does
-[step 2](#_2-load-the-kernel-modules-on-the-host) and
-[step 3](#_3-change-the-container-s-settings) if you haven't yet, makes the host
-create the card's devices at every boot, and sets the host's
+NVIDIA has more to set up, so use our script after steps 1 to 3. It also makes
+the host create the card's devices at every boot, and sets the host's
 [CPU governor](#cpu-governor-and-low-latency) to `performance`.
 
 1. On the Proxmox host, install what the driver's installer needs:
@@ -246,14 +259,17 @@ create the card's devices at every boot, and sets the host's
    apt install -y build-essential dkms proxmox-default-headers proxmox-headers-$(uname -r)
    ```
 
-   If `apt` can't find the headers, turn on a Proxmox package repository first,
-   under **Updates → Repositories** on the host.
+   If `apt` can't find the headers and you have no Proxmox subscription, open the
+   host's **Updates → Repositories**, click **Add** and pick **No-Subscription**.
+   Then run both commands again.
 
-2. Download the Linux driver for your card from
-   [NVIDIA](https://www.nvidia.com/en-us/drivers/) to the host, and install it
-   with `--dkms`, so it keeps working after a Proxmox kernel update:
+2. Find the Linux driver for your card on
+   [NVIDIA's site](https://www.nvidia.com/en-us/drivers/) and copy its download
+   link. Download it on the host and install it with `--dkms`, so it keeps working
+   after a Proxmox kernel update:
 
    ```bash
+   wget <download link>
    sh NVIDIA-Linux-x86_64-<version>.run --dkms
    ```
 
@@ -267,7 +283,7 @@ create the card's devices at every boot, and sets the host's
    curl -fsSLO https://raw.githubusercontent.com/5stackgg/5stack-panel/main/gpu-node/proxmox-gpu-lxc.sh
    bash proxmox-gpu-lxc.sh 120
    bash proxmox-gpu-lxc.sh 120 --apply
-   pct reboot 120
+   pct reboot 120 || pct start 120
    ```
 
 4. Open a shell inside the container with `pct enter 120`, and install the
@@ -366,17 +382,21 @@ systemctl enable --now 5stack-cpu-governor.service
 ### Low latency
 
 The [low-latency](/servers/low-latency-kernel) boot option, `preempt=full`, is
-optional. Where it goes depends on how the host boots, which
-`proxmox-boot-tool status` shows:
+optional. Where it goes depends on how the host boots. Run
+`proxmox-boot-tool status` and look for `configured with`, not for
+`currently booted with`:
 
-- **GRUB**, also when the tool says it isn't configured:
+- **`configured with: grub`**, or an error that
+  `/etc/kernel/proxmox-boot-uuids` does not exist:
 
   ```bash
   echo 'GRUB_CMDLINE_LINUX_DEFAULT="$GRUB_CMDLINE_LINUX_DEFAULT preempt=full"' > /etc/default/grub.d/99-5stack-low-latency.cfg
   update-grub
   ```
 
-- **systemd-boot**: add `preempt=full` to the end of the one line in
+- **`configured with: uefi`**: add `preempt=full` to the end of the one line in
   `/etc/kernel/cmdline`, then run `proxmox-boot-tool refresh`.
+
+If it lists both, do both.
 
 Reboot the host, and check that `cat /proc/cmdline` includes `preempt=full`.
