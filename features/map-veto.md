@@ -1,10 +1,11 @@
 # Map Veto
 
 5Stack turns a map pool into a series with a fixed ban and pick order. The same
-rules apply to every match, and the order depends on only two things:
+rules apply to every match, and the order depends on only three things:
 
-- the **map pool** (how many maps are eligible), and
-- the **best-of** (how many maps the series is played to).
+- the **map pool** (how many maps are eligible),
+- the **best-of** (how many maps the series is played to), and
+- [who starts](#who-starts).
 
 The order follows Valve's
 [Major Supplemental Rulebook](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/major-supplemental-rulebook.md#map-pick-ban),
@@ -28,10 +29,34 @@ side's usual bans and picks.
 5. The one map never banned or picked is the **Decider**. It is always the last
    map, and it is **never a Side pick**: the knife round settles sides on it.
 
+## Who starts
+
+**Who starts the veto** sits under **Map Veto** in the match options:
+
+| Setting         | Who goes first                                                            |
+| --------------- | ------------------------------------------------------------------------- |
+| **Random**      | Picked at random before the veto opens                                    |
+| **Higher seed** | The higher seed's captain chooses to go first or second. Tournaments only |
+| **Higher ELO**  | The higher-rated team's captain chooses to go first or second             |
+| **Team 1**      | Always team 1. In a bracket, the team in the upper slot                   |
+| **Team 2**      | Always team 2. In a bracket, the team in the lower slot                   |
+
+- New matches start on **Random**. New tournaments and league seasons start on
+  **Higher seed**.
+- The same team opens the region veto and the map veto. The choice comes before
+  both, and nobody can ban until it's made.
+- A captain chooses on the [veto board](#the-veto-board), on the same
+  [timer](#pick-timer) as any other step. If it runs out, their team goes first.
+- With no seeds, or two teams on the same ELO, the team that gets to choose is
+  picked at random.
+- A resumed match keeps who started. **Restart from scratch** decides it again.
+- The setting is locked during the veto and the match, and for a tournament
+  stage once it has matches. A stage with its own match settings has its own.
+
 ## Turn order
 
-Teams alternate turns and **Team A**, the first lineup on the match, opens the
-veto.
+Teams alternate turns. **Team A** below is the team that
+[goes first](#who-starts), and **Team B** is the other.
 
 Every completed **pair of picks reverses** who leads. The picks snake:
 
@@ -75,6 +100,7 @@ If a team runs out of time, the step is made for them:
 
 - a **Ban** or **Pick** takes a random map from those still available
 - a **Side** takes CT or T at random
+- a captain [choosing who starts](#who-starts) goes first
 
 Auto-taken steps are marked **Auto**.
 
@@ -90,6 +116,9 @@ Map and region vetoes run on one board, on the match page and in a
 - A status line names whose turn it is (**Your turn** when it's yours) and the
   step, such as **Ban a map**, **Pick a map**, or **Pick your starting side on
   Mirage**, with the step count and the time left.
+- When a captain [chooses who starts](#who-starts), the board opens on **Go
+  first** and **Go second**, each with what it gets them, such as _Pick map 1_
+  or _Last ban_. Click one, then click it again to confirm.
 - Under it, the order of play lays out every step of the veto, made or still to
   come, with the team each belongs to.
 - Each map shows what happened to it: who banned it, or its number in the
@@ -150,7 +179,8 @@ show the same history outside a veto.
 ## Examples
 
 The pool size below is the number of maps eligible for veto. The final, unlisted
-map in each row is the **Decider**. **A** and **B** are the two teams, A opening.
+map in each row is the **Decider**. **A** and **B** are the two teams, A
+[going first](#who-starts).
 
 ### Best of 1, 7-map pool
 
