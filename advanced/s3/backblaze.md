@@ -23,16 +23,16 @@ sudo 5stack run backblaze-proxy
 
 Or pick **Backblaze proxy** in the [`5stack` menu](/service/command#the-menu). To give it the worker's hostname up front, add it after the script name: `sudo 5stack run backblaze-proxy cf.example.com`.
 
-It needs Node.js 22 or newer on the panel server and walks you through the rest:
+It needs Node.js 22 or newer, which it downloads for itself on a Linux server without it, and takes care of the rest:
 
 1. **The hostname.** The worker needs a hostname of its own on a domain you have on Cloudflare, `cf.<your domain>` by default. Don't use one of the panel's hostnames: on your demos domain the worker would break the panel's own demo uploads.
-2. **Signing in to Cloudflare.** Pick a browser on this machine, a code you enter on another device (for a server without a browser), or an API token made from the **Edit Cloudflare Workers** template. A token is only used for that run.
+2. **Signing in to Cloudflare.** It gives you a link. Open it on any device and approve it within 5 minutes. To use an API token instead, made from the **Edit Cloudflare Workers** template, export it as `CLOUDFLARE_API_TOKEN` and run `sudo --preserve-env=CLOUDFLARE_API_TOKEN 5stack run backblaze-proxy`.
 3. **The DNS record.** If the hostname has no record yet, it tells you what to add: an `AAAA` record pointing at `100::` with the proxy on (orange cloud). It links to your domain's DNS page and checks again once you have added it.
 4. **Signed clip links.** It turns them on once the panel signs them, warning that every panel using the worker must already sign them. Once they are on, it turns them off only if you answer yes to a question that defaults to no. See [Signed clip links](#signed-clip-links).
-5. **Deploying.** It shows the hostname and bucket, then deploys the worker. Links that still use an older hostname keep working.
+5. **Deploying.** It shows the hostname and bucket and deploys the worker. Links that still use an older hostname keep working.
 6. **Checking it.** It reads a file through the worker to make sure it can reach your bucket.
-7. **Pointing the panel at it.** It saves the hostname as the panel's `CLOUDFLARE_WORKER_DOMAIN` setting, asking first if the panel was using a different one, and applies it.
-8. **Smart Tiered Cache.** It checks whether it is on for your domain. Signed in with an API token, it can turn it on for you; signed in through the browser or a device code, it links you to the setting.
+7. **Pointing the panel at it.** It saves the hostname as the panel's `CLOUDFLARE_WORKER_DOMAIN` setting and applies it.
+8. **Smart Tiered Cache.** It checks whether it is on for your domain. With `CLOUDFLARE_API_TOKEN` set, it turns it on for you; signed in through the link, it points you to the setting.
 
 Run it again at any time to update the worker, and after every panel update, rollback or change to `S3_SECRET` (see [Signed clip links](#signed-clip-links)).
 
