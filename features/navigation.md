@@ -136,7 +136,7 @@ the community, with **Open app** to go in. Signed-in players land on their own
 profile. An administrator can make a plugin the **Default page** instead, and
 then the site opens on that plugin for anyone allowed to see it.
 
-**Run your own** (`/run-your-own`), linked from the Welcome page's footer, shows
+**Run your own** (`/community-edition`), linked from the Welcome page's footer, shows
 the admin side of 5Stack to people thinking of hosting it.
 
 ## Legal
