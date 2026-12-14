@@ -50,6 +50,10 @@ Under **Settings → Application → Demos**:
 - **Who can upload demos** (default User): the minimum role for
   [uploading a `.dem`](/features/external-matches#upload-a-demo) from a match
   played elsewhere. External match imports must be turned on too.
+- **Who can download FACEIT demos** (default Supporter): the minimum role for
+  downloading a FACEIT match's demo, because FACEIT demos hold both teams' voice.
+  Players and coaches can always download their own matches. Demos of matches
+  that aren't from FACEIT are open to everyone.
 
 Demos are stored locally by default. To use your own bucket (e.g. Backblaze +
 Cloudflare), see [Bring Your Own S3](/advanced/s3/).
