@@ -213,9 +213,13 @@ ask first. Tournament bracket matches can't be deleted from the match page.
 **Winner**, live streaming, **Create Player Highlights**, **Reparse Match
 Demos**, and a **Coming up** list of what unlocks later.
 
-Controls your role can never use are left out instead of shown disabled:
-Force Ready, Skip Knife, and pausing need a moderator, and highlights and
-reparsing need an administrator.
+**Force Ready** starts a map in warmup without waiting for everyone to ready
+up. It and pausing work for every organizer of the match, a tournament's own
+organizers included, but not for one who plays or coaches in it or is on either
+team's roster, unless they're a moderator or above.
+
+Controls your role can never use are left out instead of shown disabled: Skip
+Knife needs a moderator, and highlights and reparsing need an administrator.
 
 ### Setting a winner
 
