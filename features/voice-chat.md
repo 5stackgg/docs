@@ -65,6 +65,21 @@ m4a, ogg, wav or webm, up to 200 MB. This works for matches played on 5Stack.
 the voices match what you see, and save. Anyone on the team can line it up or
 delete it, and it is kept for 30 days like a recorded call.
 
+### Voice from FACEIT demos
+
+A FACEIT demo has its players' voice in it. When one is imported, that voice is
+kept too, and plays in the [2D or 3D replay](/features/match-replay) the same
+way.
+
+- **Only that team and match staff can listen.**
+- **It is kept as long as the site stores the demo**, or for 30 days if the site
+  only links to it.
+- **To delete yours**, open **Team Voice** on the map's card and pick **Delete my
+  voice**. Importing the demo again doesn't bring it back.
+- **To stay out of later demos**, turn off **Keep recordings of my voice** under
+  **Settings → Voice & Audio**. This is the same choice as **Don't record my
+  calls**, so it covers your 5Stack calls too.
+
 ## The Voice app
 
 The call lives on in the **Voice** app on the [hub dock](/features/social#the-hub)
