@@ -33,7 +33,7 @@ The headline numbers, in more detail:
 - **5Stack Elo** with peak / lowest over the selected range. When
   [seasons](/features/seasons) are on, this card instead races the current
   season against the last one; see [Season pace](/features/seasons#season-pace).
-  Instances with a LAN region show both ratings here; see
+  Instances that play on LAN show both ratings here; see
   [Matchmaking and LAN Elo](#matchmaking-and-lan-elo).
 - **Win rate** and **K/D ratio**.
 - An **Elo chart**, grouped by week or month over long ranges. The **ELO** tab
@@ -64,8 +64,8 @@ For the per-map, per-weapon, and per-duel breakdowns behind these numbers, see
 
 ## Matchmaking and LAN Elo
 
-Once your instance has a server in a region marked **LAN**, or has finished a
-match there, players have two ratings:
+Once a rated match has been played in a region marked **LAN**, players have two
+ratings:
 
 | Rating              | Moved by                                                  |
 | ------------------- | --------------------------------------------------------- |
@@ -81,7 +81,8 @@ The two never affect each other. Everyone's first LAN match starts from 5000.
 - **Seeding, entry limits and team balancing** on LAN use LAN ELO. A player with
   no LAN result yet is placed by matchmaking ELO.
 
-A LAN region nobody has used changes nothing: those instances show one rating.
+Until then your instance shows one rating. LAN ELO appears by itself after the
+first rated LAN match.
 
 ::: warning
 A new game server node goes in the **LAN** region until you move it. If your
@@ -149,7 +150,7 @@ them rounds. See [Performance Rating](/features/performance-rating).
 The leaderboard ranks players across ten categories:
 
 - **ELO** (with Elo change and win streak), with a LAN ELO board beside it on
-  instances with a LAN region
+  instances that play on LAN
 - **HLTV Rating**, **ADR**, **KPR**, **KAST**, and **UDR** (per-map stats)
 - **KDR**, **Win Rate**, and **HS%**
 - **Awards**: a medal table of Gold / Silver / Bronze finishes and MVPs, ranked
