@@ -18,11 +18,11 @@ sudo 5stack run playcast-relay
 
 Or pick **Playcast relay** in the [`5stack` menu](/service/command#the-menu).
 
-It needs Node.js 22 or newer on the panel server and walks you through the rest:
+It needs Node.js 22 or newer, which it downloads for itself on a Linux server without it, and goes through the rest:
 
-1. **Signing in to Cloudflare.** Pick a browser on this machine, a code you enter on another device (for a server without a browser), or an API token made from the **Edit Cloudflare Workers** template. A token is only used for that run.
+1. **Signing in to Cloudflare.** Unless the server is already signed in, it gives you a link. Open it on any device and approve it within 5 minutes. To use an API token instead, made from the **Edit Cloudflare Workers** template, export it as `CLOUDFLARE_API_TOKEN` and run `sudo --preserve-env=CLOUDFLARE_API_TOKEN 5stack run playcast-relay`.
 2. **Checking your relay domain.** It finds the domain in your Cloudflare account (the zone must be **Active**, so its nameservers must already point at Cloudflare) and checks that the relay domain is proxied (orange cloud) and that Cloudflare can reach your panel through it. Anything that needs changing, such as the proxy toggle or an SSL/TLS mode of Flexible, is explained with a link to the page in the Cloudflare dashboard; press Enter to check again once you have changed it, or type `skip` to carry on anyway.
-3. **Deploying.** After you confirm, it deploys the worker and adds the route `<relay domain>/*`. If the daily Workers limit is ever reached, requests go straight to your panel instead of failing. If that route already belongs to another worker, it stops and tells you to remove it first.
+3. **Deploying.** It deploys the worker and adds the route `<relay domain>/*`. If the daily Workers limit is ever reached, requests go straight to your panel instead of failing. If that route already belongs to another worker, it stops and tells you to remove it first.
 4. **Checking it.** It waits for the worker to answer on your relay domain.
 
 Run it again at any time to update the worker.
