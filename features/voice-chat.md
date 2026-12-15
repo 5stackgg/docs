@@ -217,7 +217,9 @@ default and independent of the other:
 - **Record voice in matches on our servers** records
   [in-game voice](#in-game-voice) in every match on the site's own servers. It
   needs match servers on the SwiftlyS2 plugin; the CounterStrikeSharp plugin
-  can't record voice, and a match on one of those isn't recorded.
+  can't record voice, and a match on one of those isn't recorded. While no
+  server can, the switch says so: turning it on records nothing until a server
+  has the newest game server plugin.
 - **Turn voice into text** writes down what was said, for **Captions** and **On
   the map** in the replay and for the [voice check](#checking-voice-for-abuse).
   It runs on the panel's own speech server, so nothing is sent anywhere to do
