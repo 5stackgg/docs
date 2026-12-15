@@ -296,7 +296,10 @@ format:
 - **Swiss**: in two flavours. By default it's **Valve Swiss**: advance at 3
   wins, out at 3 losses. Turn on **Swiss group (no elimination)** for the
   **ESEA-style** variant, where teams pair by record for a fixed number of rounds
-  and are ranked in one table without anyone being eliminated.
+  and are ranked in one table without anyone being eliminated. A Valve Swiss
+  takes **8, 16, 24 or 32 teams**, and can start one team short (7, 15, 23 or
+  31), so no team ever sits a round out. The stage before it has to start with
+  enough teams to fill it.
 
 Each stage can be configured with:
 
