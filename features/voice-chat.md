@@ -223,9 +223,29 @@ default and independent of the other:
 - **Turn voice into text** writes down what was said, for **Captions** and **On
   the map** in the replay and for the [voice check](#checking-voice-for-abuse).
   It runs on the panel's own speech server, so nothing is sent anywhere to do
-  it. The switch shows how much memory it needs, and **Off**, **Starting**,
-  **Ready** or **Couldn't start** with the reason. The first start downloads
-  about 2 GB. Panels without the speech server don't show the switch.
+  it. Panels without the speech server don't show the switch.
+  - **Turning it on asks which model.** **Large v3 Turbo** makes fewer
+    mistakes and needs about 2.75 GB of memory. **Small** needs about 1.75 GB
+    and makes more mistakes outside English. Each shows how much memory the
+    server it runs on has free right now. A model that needs more than that
+    server has in total can't be picked. You can change the model later.
+  - **It only runs while there's something to write down.** Recordings wait in
+    line; the speech server starts for them and stops when they're done, so it
+    holds no memory the rest of the time.
+  - **It starts only when the memory is free.** Otherwise the recordings wait,
+    and it starts once a server reports enough free memory, for example when a
+    match ends. If memory runs short while it works, it is stopped before any
+    game server and the recording is tried again later.
+  - **Where it runs.** On the server labelled `5stack-transcribe`, which is the
+    one running the api unless you label another. On a panel with NVIDIA
+    graphics cards it uses a free card instead, one with no stream, render or
+    match on it, and moves off as soon as one needs it. 90 minutes of speech
+    takes about 36 minutes on the processor with Large v3 Turbo, about 15
+    with Small, and a few minutes on a graphics card.
+  - **The switch says what it's doing:** **Off**, **On, nothing to do**,
+    **Waiting for memory** with how many recordings wait, **Starting** (it
+    downloads its image the first time), **Ready** or **Couldn't start** with
+    the reason.
 
 ### Checking voice for abuse
 
