@@ -68,7 +68,7 @@ What it costs: Cloudflare's free Workers plan covers 100,000 requests a day, rou
 To set it up:
 
 - **On the setup page:** with 5Stack setting Cloudflare up, tick **Set up the stream relay Worker** on the Review step. It's off unless you tick it. It's offered when this server has a graphics card, or when you tick **I'll stream matches from GPU nodes** on the Game Server Nodes step.
-- **Later:** on the 5Stack service's Integrations page, **Stream edge relay** → **Set Up**. From a git checkout, run `./stream-relay.sh`.
+- **Later:** on the 5Stack service's Integrations page, **Stream edge relay** → **Set Up**. From a git checkout, run `./stream-relay.sh`. It uses the panel's Cloudflare key. When that key can't deploy a Worker on `hls.yourdomain.com`, it gives you a link to sign in to Cloudflare instead.
 
 Live video in the panel's own player still connects to your server directly, whichever way streams are set up.
 
