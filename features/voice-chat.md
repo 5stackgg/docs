@@ -89,16 +89,18 @@ turns it on with
 [Record voice in matches on our servers](#voice-in-replays). It is off by
 default.
 
-- **It covers every match on the site's own servers** that hasn't started yet. A
-  match already under way keeps what it started with. Such a match lists
-  **Record In-Game Voice: Yes** under its settings on the match page.
+- **It covers matches on the site's own servers that can record voice**, from
+  the next match that starts. A server can record voice when its game plugin
+  can; a match on any other server isn't recorded. A match already under way
+  keeps what it started with. A recorded match lists **Record In-Game Voice:
+  Yes** under its settings on the match page.
 - **Only while a map is played**, and only the players of the two teams. The
   game tells each player in chat before anything they say is kept.
 - **Nobody can opt out of it.** **Keep recordings of my voice** and **Don't
   record my calls** cover 5Stack calls and FACEIT demos, not in-game voice.
 - **Everyone can delete their own.** Open **Team Voice** on the map's card and
   pick **Delete my voice** under **Your in-game voice**. Deleting your calls on a
-  map deletes your in-game voice on it too.
+  map deletes your in-game voice on it too, also any still on its way.
 - **It is deleted after 30 days.**
 - It plays in the [2D or 3D replay](/features/match-replay) once the map's demo
   is processed, like a recorded call.
@@ -229,8 +231,10 @@ default and independent of the other:
 read what players said in recorded team calls and in-game voice, and open a
 report for moderators when something looks like abuse. It is off by default.
 
-- **It needs Rokkan** and **Turn voice into text**. With text off, the switch
-  says so and links to it.
+- **It needs Rokkan** and **Turn voice into text**. With text off, it says so,
+  and links to **Turn voice into text** where the panel has the speech server.
+- **A recorded call says so.** While it is on, the notice in a recorded call
+  adds **What is recorded may be checked for abuse.**
 - **Only maps that end after it is on** are checked, each team on its own, once
   the map is over. FACEIT demos and added recordings are never
   checked.

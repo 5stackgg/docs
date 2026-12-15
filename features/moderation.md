@@ -165,10 +165,10 @@ also flags what players said on team voice into the **Messages** queue, as
   moderators who may act on that player get it.
 - **Open Match** opens the match the call was in. There is no hide action, since
   nothing was posted anywhere.
-- The words and those seconds are kept until the case is closed, also when the
-  recording is deleted or expires first. Once the case is closed and the
-  recording is gone, they go too, and **Done** says the words were deleted with
-  it.
+- The words and those seconds are kept until the case is closed, or as long as
+  the recording is kept, if that is longer. Deleting the recording doesn't take
+  them before the case is closed. Once the case is closed and the recording is
+  gone, they go too, and **Done** says the words were deleted with it.
 
 ## Automatic sanctions
 
