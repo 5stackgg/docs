@@ -298,8 +298,9 @@ format:
   **ESEA-style** variant, where teams pair by record for a fixed number of rounds
   and are ranked in one table without anyone being eliminated. A Valve Swiss
   takes **8, 16, 24 or 32 teams**, and can start one team short (7, 15, 23 or
-  31), so no team ever sits a round out. The stage before it has to start with
-  enough teams to fill it.
+  31), so no team ever sits a round out. The stages before it have to send it
+  enough teams: round robin or Swiss stages, or one elimination stage that opens
+  the tournament in a single group.
 
 Each stage can be configured with:
 
