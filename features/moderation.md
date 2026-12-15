@@ -152,6 +152,24 @@ On 5stack.gg, Rokkan also reads group chat and flags messages that break the
 rules into the **Messages** queue; see
 [Chat moderation](/features/chat#rokkan-chat-moderation).
 
+### Voice flags
+
+Where an administrator turns on
+[Check voice for abuse](/features/voice-chat#checking-voice-for-abuse), Rokkan
+also flags what players said on team voice into the **Messages** queue, as
+**Team voice**.
+
+- Each flagged line shows the map and round it was said in. When Rokkan wasn't
+  sure of the words, it says **The words may have been misheard.**
+- **Play** plays the few seconds the words came from, and nothing else. Only
+  moderators who may act on that player get it.
+- **Open Match** opens the match the call was in. There is no hide action, since
+  nothing was posted anywhere.
+- The words and those seconds are kept until the case is closed, or as long as
+  the recording is kept, if that is longer. Deleting the recording doesn't take
+  them before the case is closed. Once the case is closed and the recording is
+  gone, they go too, and **Done** says the words were deleted with it.
+
 ## Automatic sanctions
 
 **Settings → Application → Sanctions** decides how 5Stack punishes what it can

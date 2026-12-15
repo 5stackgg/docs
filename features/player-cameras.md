@@ -95,7 +95,10 @@ There is nothing for a broadcaster to set up.
 panel served over plain HTTP cannot publish cameras at all.
 
 **Feeds are not recorded.** 5Stack stores none of the camera video. A camera
-that appears on a broadcast is part of whatever that broadcast records.
+that appears on a broadcast is part of whatever that broadcast records. Joining
+your team's call from the camera page is a call like any other, and a match can
+[record its team calls](/features/voice-chat#recorded-team-calls); the page says
+so while it does.
 
 **Cameras are small.** A feed is capped at 360p and 24fps, roughly 350 kbps, so
 publishing from mobile data is realistic and a full ten-player lineup costs your
