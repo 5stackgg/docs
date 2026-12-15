@@ -81,6 +81,46 @@ way.
   **Settings → Voice & Audio**. This is the same choice as **Don't record my
   calls**, so it covers your 5Stack calls too.
 
+### In-game voice
+
+A site can also record what players say over CS2's own voice chat in matches on
+its servers, so a team can listen back without a 5Stack call. An administrator
+turns it on with
+[Record voice in matches on our servers](#voice-in-replays). It is off by
+default.
+
+- **It covers matches on the site's own servers that can record voice**, from
+  the next match that starts. A server can record voice when its game plugin
+  can; a match on any other server isn't recorded. A match already under way
+  keeps what it started with. A recorded match lists **Record In-Game Voice:
+  Yes** under its settings on the match page.
+- **Only while a map is played**, and only the players of the two teams. The
+  game tells each player in chat before anything they say is kept.
+- **Nobody can opt out of it.** **Keep recordings of my voice** and **Don't
+  record my calls** cover 5Stack calls and FACEIT demos, not in-game voice.
+- **Everyone can delete their own.** Open **Team Voice** on the map's card and
+  pick **Delete my voice** under **Your in-game voice**. Deleting your calls on a
+  map deletes your in-game voice on it too, also any still on its way.
+- **It is deleted after 30 days.**
+- It plays in the [2D or 3D replay](/features/match-replay) once the map's demo
+  is processed, like a recorded call.
+
+### Who can listen
+
+Recorded calls, added recordings and in-game voice belong to the people who were
+on the team while the map was played, and to match staff. Nobody hears the other
+team's.
+
+- **Someone added to a team during a map** hears that map only once its demo
+  shows them playing for the team. A coach is never in a demo, so a coach added
+  during a map hears from the next map on.
+- **Someone moved to the other team during a map** hears the team the demo shows
+  them playing for.
+- **A FACEIT demo's voice** is for the players that demo has on each team.
+
+The [voice check](/features/moderation#voice-flags) is the one exception:
+moderators who may act on a player hear the few seconds Rokkan flagged.
+
 ## The Voice app
 
 The call lives on in the **Voice** app on the [hub dock](/features/social#the-hub)
@@ -168,6 +208,62 @@ Under **Settings → Application → Cameras & Microphones**:
 - **Match Defaults → Record team calls by default**: new matches start with
   [Record Team Calls](#recorded-team-calls) turned on. It's off by default, and
   each match can still change it.
+
+### Voice in replays
+
+Also under **Settings → Application → Cameras & Microphones**, each off by
+default and independent of the other:
+
+- **Record voice in matches on our servers** records
+  [in-game voice](#in-game-voice) in every match on the site's own servers. It
+  needs match servers on the SwiftlyS2 plugin; the CounterStrikeSharp plugin
+  can't record voice, and a match on one of those isn't recorded. While no
+  server can, the switch says so: turning it on records nothing until a server
+  has the newest game server plugin.
+- **Turn voice into text** writes down what was said, for **Captions** and **On
+  the map** in the replay and for the [voice check](#checking-voice-for-abuse).
+  It runs on the panel's own speech server, so nothing is sent anywhere to do
+  it. Panels without the speech server don't show the switch.
+  - **Turning it on asks which model.** **Large v3 Turbo** makes fewer
+    mistakes and needs about 2.75 GB of memory. **Small** needs about 1.75 GB
+    and makes more mistakes outside English. Each shows how much memory the
+    server it runs on has free right now. A model that needs more than that
+    server has in total can't be picked. You can change the model later.
+  - **It only runs while there's something to write down.** Recordings wait in
+    line; the speech server starts for them and stops when they're done, so it
+    holds no memory the rest of the time.
+  - **It starts only when the memory is free.** Otherwise the recordings wait,
+    and it starts once a server reports enough free memory, for example when a
+    match ends. If memory runs short while it works, it is stopped before any
+    game server and the recording is tried again later.
+  - **Where it runs.** On the server labelled `5stack-transcribe`, which is the
+    one running the api unless you label another. On a panel with NVIDIA
+    graphics cards it uses a free card instead, one with no stream, render or
+    match on it, and moves off as soon as one needs it. 90 minutes of speech
+    takes about 36 minutes on the processor with Large v3 Turbo, about 15
+    with Small, and a few minutes on a graphics card.
+  - **The switch says what it's doing:** **Off**, **On, nothing to do**,
+    **Waiting for memory** with how many recordings wait, **Starting** (it
+    downloads its image the first time), **Ready** or **Couldn't start** with
+    the reason.
+
+### Checking voice for abuse
+
+**Check voice for abuse**, under **Settings → Application → AI**, has Rokkan
+read what players said in recorded team calls and in-game voice, and open a
+report for moderators when something looks like abuse. It is off by default.
+
+- **It needs Rokkan** and **Turn voice into text**. With text off, it says so,
+  and links to **Turn voice into text** where the panel has the speech server.
+- **A recorded call says so.** While it is on, the notice in a recorded call
+  adds **What is recorded may be checked for abuse.**
+- **Only maps that end after it is on** are checked, each team on its own, once
+  the map is over. FACEIT demos and added recordings are never
+  checked.
+- **Nobody is punished by it.** A flag lands on the Moderation page, see
+  [Voice flags](/features/moderation#voice-flags).
+- Rokkan only gets what was said as text, never the sound. Each check has its own
+  line, **Voice Scans**, in AI spend.
 
 Voice uses the same relay as [player cameras](/features/player-cameras) and
 [live streaming](/features/live-streaming), so there's nothing extra to install.
