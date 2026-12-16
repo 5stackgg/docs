@@ -221,7 +221,7 @@ A `<def>` is a part you write once and use many times. `params` names what it ta
 <def name="logo" params="src, name, size">
   <img if="src" w="{{ size }}" h="{{ size }}" src="{{ src }}"/>
   <col if="not src" w="{{ size }}" h="{{ size }}" radius="6" bg="#ffffff24" align="center" justify="center">
-    <text size="{{ (size * 0.4)|round }}" weight="700">{{ name[:1] }}</text>
+    <text size="{{ (size * 0.4)|round }}" weight="700">{{ name|initials }}</text>
   </col>
 </def>
 
