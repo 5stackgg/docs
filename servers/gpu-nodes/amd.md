@@ -128,8 +128,10 @@ and power, and the encoder each live stream and demo capture used.
 
 A Studio program encodes on an AMD GPU only on a node where:
 
-- AppArmor is on, as Ubuntu and Debian have it by default, and the profile the
-  panel installs for Studio's publisher loaded.
+- If AppArmor is on, as Ubuntu and Debian have it by default, the profile the
+  panel installs for Studio's publisher loaded. A node without AppArmor, such as
+  a Debian [Proxmox container](/servers/game-server-nodes/proxmox-lxc), needs
+  nothing.
 - The groups of the GPU's render devices (`/dev/dri/renderD*`) were found.
 - The GPU has a valid PCI address.
 
