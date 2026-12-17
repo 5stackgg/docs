@@ -62,8 +62,8 @@ nodes.
 
 ::: tip NVIDIA and AMD on one panel
 A panel can have NVIDIA and AMD GPU nodes at the same time; each node keeps its
-own brand. Live streams sent straight to Twitch use only the NVIDIA nodes;
-[Studio](#studio) runs on both. Mixing needs the latest 5Stack service and
+own brand. Live streams, to the panel or straight to Twitch, and
+[Studio](#studio) run on both. Mixing needs the latest 5Stack service and
 panel release: until both are installed, the GPU Nodes page and
 `5stack gpu use` keep to the brand the panel already uses.
 :::
