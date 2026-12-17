@@ -1,12 +1,13 @@
 # Dedicated Servers
 
-You can setup dedicated servers in three different ways:
+You can set up dedicated servers in four different ways:
 
 1. Using a game server node via the panel. [Learn more about dedicated servers on game server nodes](../game-server-nodes/dedicated-servers)
 2. Using the plugin which will require manual upload of the plugin and configuration of the game server. [Learn more about using the plugin](./plugin-configuration.md)
 3. Using the container which will require a Docker installation and a Docker Compose file. [Learn more about using game server container](#using-the-container)
+4. Using a server with RCON on and no plugin at all. [Learn more about plain servers](./plain-servers.md)
 
-The last two are **external servers**: in the panel's dedicated server form,
+The plugin and the container make **external servers**: in the panel's dedicated server form,
 pick **External Server** under **Where It Runs** and enter the server's host,
 **Game Port** and **TV Port**. Once it exists, the server's page shows the
 config to copy onto the machine.
