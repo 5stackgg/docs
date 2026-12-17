@@ -8,8 +8,10 @@ players see, see [Play & Matchmaking](/features/quick-play).
 
 ::: warning LAN only in Community Edition
 On a [Community Edition](/community-edition#matchmaking-on-a-lan) panel,
-matchmaking is for LANs only. These settings stay greyed out until a LAN region
-has a game server. The other sections on this page work either way.
+matchmaking is for LANs only. Until a LAN region has a game server, the
+**Matchmaking** switch is greyed out and the settings under it are hidden.
+Matches keep using the values already saved there, or the defaults below.
+The other sections on this page work either way.
 :::
 
 Under **Settings → Application → Matchmaking**:

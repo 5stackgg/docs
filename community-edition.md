@@ -14,19 +14,20 @@ own panel, and it has a few features that Community Edition doesn't.
 | [Scrim Finder](/features/scrim-finder) | Not included      |
 | [Coach (Rokkan)](/features/coach)      | Not included      |
 
-Your panel doesn't show leagues or the Scrim Finder in its navigation or its
-settings. Their pages in these docs describe how they work on 5stack.gg.
+Your panel has no League or Scrim Finder pages, and no settings pages for them.
+The pages in these docs describe how they work on 5stack.gg.
 
 ## Matchmaking on a LAN
 
-Players can queue when they're on the same network as one of your game servers.
+Players can queue when they're on the same network as a game server in one of
+your LAN regions.
 
 1. Have a [game server node](/servers/game-server-nodes/create-game-server-node)
-   on that network, in a [region](/features/admin/servers#regions) with **LAN**
-   on. A new node starts in the **LAN** region.
-2. Under **Settings → Application → Matchmaking**, turn on **Matchmaking** and
-   pick the match types. The switch stays greyed out until a LAN region has a
-   game server.
+   on that network, in a [region](/features/admin/servers#regions) with **LAN
+   only** on. You pick the region when you approve the node.
+2. Check **Settings → Application → Matchmaking**. The **Matchmaking** switch is
+   greyed out until a LAN region has a game server. After that it's on by
+   default, with every match type. Turn off any you don't want.
 
 Players on that network see **Queue** in the left navigation and press **Find
 LAN Match**. Nobody else sees it, and opening the Play page from anywhere else

@@ -24,7 +24,8 @@ tournaments I organize**.
 
 Tournament cards show when you are already in: **Registered**, **Joined as a
 free agent**, or **Free agent · waitlisted**. Tournaments that are open for
-registration also appear on the [Play page](/features/quick-play).
+registration also appear on the [Play](/features/quick-play) and
+[Draft Rooms](/features/draft-lobbies) pages.
 
 ## The tournament page
 

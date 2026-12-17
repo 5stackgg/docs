@@ -123,7 +123,8 @@ Admin.
 Group up in a party to chat, talk, and queue together. The **Party** app shows
 your seats, invites and an **Invite** button for each open seat, **Join party
 voice**, and the queue: the captain picks the mode and starts the search, and
-everyone sees the search clock and the ready-up.
+everyone sees the search clock and the ready-up. On a
+[Community Edition](/community-edition) panel, the queue only shows on your LAN.
 
 A party has a **captain** who drives ready-up and team decisions, and stays
 together through matchmaking (see [Quick Play & Matchmaking](/features/quick-play)).

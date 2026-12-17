@@ -3,7 +3,7 @@
 ::: warning LAN only in Community Edition
 On a [Community Edition](/community-edition#matchmaking-on-a-lan) panel,
 matchmaking is for LANs only: players can queue when they're on the same network
-as one of the panel's game servers. Online, they play through
+as a game server in one of its LAN regions. Online, they play through
 [draft rooms](/features/draft-lobbies).
 :::
 
@@ -91,7 +91,8 @@ region line (**LAN** or **Online**). On the LAN the button reads **Find LAN
 Match**. A queue or a match that mixes LAN and online regions is refused.
 
 On a Community Edition panel the queue always plays on the LAN, so you're only
-asked when you host a draft room.
+asked when you host a draft room. There's no **LAN** / **Online** switch, and
+your answer is kept until you close the tab.
 
 ### The ready check
 
