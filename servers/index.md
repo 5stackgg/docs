@@ -57,7 +57,7 @@ Game server nodes offer several advantages:
 - Built-in Steam Relay integration
 - Real-time CPU and memory monitoring for each node
 - Demos are uploaded by a separate process, reducing server load
-- Easy CPU pinning for performance optimization
+- [CPU pinning](/servers/cpu-pinning) gives each server a full CPU core of its own
 - Reuse of Counter-Strike game files reduces disk space required
 
 **Game server nodes are ideal for LAN tournaments or gaming centers**, where you want to maximize performance and reduce energy costs in a local environment.

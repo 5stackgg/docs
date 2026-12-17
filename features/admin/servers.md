@@ -164,7 +164,8 @@ rebuilt gets 5 minutes before it counts as down.
 
 ## Server tuning
 
-- **CPU pinning**: enable it and set CPUs per server ([CPU Pinning](/servers/cpu-pinning)).
+- **CPU pinning**: give each server a full CPU core, and see how many servers
+  each node fits with and without it ([CPU Pinning](/servers/cpu-pinning)).
 - **Reserved disk space**: separate reservations (GB) for fresh and existing
   instances.
 

@@ -33,7 +33,7 @@ Each node checks itself and reports what it finds. A warning can have
 | ---------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | **Needs a reboot to finish installing updates**            | Turn off **Accepting new servers**, wait for its matches to end, turn off **Enabled**, reboot, then turn both back on |
 | **Automatic security updates are off**                     | Ubuntu's unattended-upgrades; run the command shown and answer Yes                                                    |
-| **{name} is CPU-constrained**                              | A game server is at its pinned CPU limit: give servers more CPUs ([CPU Pinning](/servers/cpu-pinning))                |
+| **{name} is CPU-constrained**                              | A game server uses all of its CPU: check its plugins, or use a faster CPU ([CPU Pinning](/servers/cpu-pinning))       |
 | **Reserves {cores} CPU cores for Kubernetes instead of 1** | [CPU Pinning](/servers/cpu-pinning#nodes-that-reserve-two-cores)                                                      |
 | **Governor is {governor} with pinning on**                 | [CPU Governance](/servers/cpu-governance)                                                                             |
 | **Legacy lowlatency kernel**                               | [Low-Latency Kernel](/servers/low-latency-kernel)                                                                     |
