@@ -1,6 +1,6 @@
 # License
 
-5Stack is free to run, but most of it is not open source. The API, web app,
+5Stack Community Edition is free to run, but most of it is not open source. The API, web app,
 demo parser, node connector and game streamer are proprietary: you may run
 the published images, unmodified, as part of your own 5Stack installation,
 for any purpose, but you may not copy, modify, resell or reverse engineer

@@ -5,11 +5,10 @@ You host a room, players join, teams get formed the way you chose, and the
 match starts, no spreadsheets, no "who's captain?", no arguing about the pick
 order.
 
-Draft rooms live in the **Draft rooms** section of the
-[Play page](/features/quick-play): the open rooms to join, and a bar to host
-your own.
+Draft rooms have their own page, **Draft Rooms** in the left navigation: the open
+rooms to join, and a bar to host your own. They work online and on a LAN.
 
-## Hosting from the Play page
+## Hosting in one click
 
 **Host a room** opens a room in one click, using three choices you can change
 first:
@@ -166,8 +165,8 @@ until one comes online.
 
 ## Browsing rooms
 
-Every open room is listed on the Play page with its format and draft style,
-access when it isn't open, average rank, regions, a custom mode if it uses one,
+Every open room is listed on the Draft Rooms page with its format and draft
+style, access when it isn't open, average rank, regions, a custom mode if it uses one,
 its player and sub counts, and why you can or can't get in: **3 spots left**,
 **The host approves**, **No room for your party**, **Full**, or **You're in**.
 

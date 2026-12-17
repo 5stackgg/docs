@@ -1,6 +1,6 @@
 # Web Push Notifications
 
-Web Push lets 5stack notify players on their phone or desktop **when the app isn't open**: a match going live, an invite, a scrim request, a new message.
+Web Push lets 5stack notify players on their phone or desktop **when the app isn't open**: a match going live, an invite, a new message.
 
 It is enabled out of the box and needs no configuration. Players turn it on per device under **Settings → Notifications**, where they also choose which groups of notifications push and set **quiet hours**; see [Notifications](/features/notifications). **Settings → Application → Web Push** shows whether it's working:
 

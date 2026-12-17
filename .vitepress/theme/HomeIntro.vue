@@ -5,8 +5,8 @@ const goodFit = [
     body: "Running pugs, scrims, and the occasional cup, and tired of stitching together a bot, a bracket site, and a spreadsheet.",
   },
   {
-    title: "League & tournament operators",
-    body: "Multi-stage brackets, seasonal divisions, negotiated scheduling, prize pools, and a bracket you can put on a stream.",
+    title: "Tournament operators",
+    body: "Multi-stage brackets, check-in, negotiated scheduling, prize pools, and a bracket you can put on a stream.",
   },
   {
     title: "Server hosts",
@@ -19,7 +19,8 @@ const goodFit = [
 ];
 
 const notFor = [
-  "You want a hosted service with no infrastructure to run. 5Stack is self-hosted by design.",
+  "You want a hosted service with no infrastructure to run. You run Community Edition yourself.",
+  "You need online matchmaking, leagues or a scrim finder. Those are on 5stack.gg, not in Community Edition.",
   "You can't provide a Linux host and a domain to run it on.",
 ];
 </script>
@@ -33,12 +34,12 @@ const notFor = [
       </p>
       <div class="home-intro-overview">
         <p class="home-intro-lede">
-          5Stack is your own CS2 platform, on hardware you control. One install
-          runs the entire lifecycle of competitive play: it provisions the
-          servers, matchmakes the players, runs the map veto, controls the live
-          match, holds the tournament structure, captures and parses the demos,
-          computes the statistics, renders 2D and 3D replays, streams the
-          broadcast, cuts the highlight reel, and moderates the community.
+          5Stack Community Edition is your own CS2 platform, on hardware you
+          control. One install runs the entire lifecycle of competitive play: it
+          provisions the servers, drafts the teams, runs the map veto, controls
+          the live match, holds the tournament structure, captures and parses
+          the demos, computes the statistics, renders 2D and 3D replays, streams
+          the broadcast, cuts the highlight reel, and moderates the community.
         </p>
         <aside class="home-intro-punch">
           <span class="home-intro-punch-setup"

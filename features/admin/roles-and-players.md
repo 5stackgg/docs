@@ -60,8 +60,8 @@ players find each other through search. 0 never lists everyone.
 ## Teams
 
 **Settings → Application → Teams → Roster & substitutes** sets the roster rules
-used across [leagues](/features/leagues) and
-[tournaments](/features/tournaments):
+used across [tournaments](/features/tournaments), and
+[leagues](/features/leagues) on 5stack.gg:
 
 | Setting                 | Default | Range                          |
 | ----------------------- | ------- | ------------------------------ |

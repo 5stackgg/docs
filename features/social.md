@@ -77,10 +77,11 @@ have.
 ## Teams
 
 Create and manage teams and invite friends straight into them. A team page
-carries its Elo and awards, its [league history](/features/leagues), its
-[veto tendencies](/features/match-analysis#team-analytics), and its
-[Scrim Finder](/features/scrim-finder) settings. On 5stack.gg its **Coach** tab
-gathers the roster's [Rokkan reviews](/features/coach#team-coaching).
+carries its Elo and awards, and its
+[veto tendencies](/features/match-analysis#team-analytics). On 5stack.gg it also
+has the team's [league history](/features/leagues), its
+[Scrim Finder](/features/scrim-finder) settings, and a **Coach** tab with the
+roster's [Rokkan reviews](/features/coach#team-coaching).
 
 The **Teams** page has two lists: **All teams**, and **Tournament teams** for
 teams made inside a tournament (see
@@ -122,7 +123,8 @@ Admin.
 Group up in a party to chat, talk, and queue together. The **Party** app shows
 your seats, invites and an **Invite** button for each open seat, **Join party
 voice**, and the queue: the captain picks the mode and starts the search, and
-everyone sees the search clock and the ready-up.
+everyone sees the search clock and the ready-up. On a
+[Community Edition](/community-edition) panel, the queue only shows on your LAN.
 
 A party has a **captain** who drives ready-up and team decisions, and stays
 together through matchmaking (see [Quick Play & Matchmaking](/features/quick-play)).

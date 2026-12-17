@@ -1,11 +1,16 @@
 # Coach (Rokkan)
 
+::: warning Not in Community Edition
+Coach isn't included in [Community Edition](/community-edition), the 5Stack you
+run yourself. It's on [5stack.gg](https://5stack.gg).
+:::
+
 **Rokkan** is 5Stack's AI coach. It reviews the matches you play, scouts the
 team you're about to face, and keeps track of the habits that keep showing up
-in your games. Coach is available on 5stack.gg.
+in your games.
 
 The match page's [Utility tab](/features/match-analysis#utility), which Rokkan's
-reviews build on, works on every install.
+reviews build on, works in Community Edition too.
 
 ## Match reviews
 

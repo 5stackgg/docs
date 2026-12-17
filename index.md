@@ -1,12 +1,12 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
-title: 5Stack | Your own CS2 platform, on hardware you control
+title: 5Stack Community Edition | Your own CS2 platform, on hardware you control
 titleTemplate: false
 
 hero:
   text: Your own CS2 platform, on hardware you control
-  tagline: "The software between a game server and a league. One self-hosted install runs the whole stack: matchmaking, tournaments, stats, replays, and broadcast."
+  tagline: "5Stack Community Edition is free to run. One install runs the whole stack: tournaments, draft rooms, LAN matchmaking, stats, replays, and broadcast."
   actions:
     - theme: brand
       text: See it Live
@@ -22,13 +22,13 @@ features:
   - icon: |
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
     title: Get People Into Games
-    details: Latency-aware matchmaking, party queueing, and draft lobbies with captains, a pick clock, and a substitute waitlist that auto-fills open slots.
-    link: /features/quick-play
-    linkText: Quick Play & Matchmaking
+    details: Draft rooms with captains, a pick clock, and a substitute waitlist that auto-fills open slots, plus matchmaking with party queueing on your LAN.
+    link: /features/draft-lobbies
+    linkText: Draft Lobbies
   - icon: |
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-    title: Tournaments & Leagues
-    details: Multi-stage brackets (Single Elim, Double Elim, Round Robin, Swiss) plus seasonal league divisions with promotion, relegation, and negotiated scheduling.
+    title: Tournaments & Brackets
+    details: Multi-stage brackets (Single Elim, Double Elim, Round Robin, Swiss) with check-in, a free-agent pool, and match times teams agree between themselves.
     link: /features/tournaments
     linkText: Run a tournament
   - icon: |
@@ -84,7 +84,6 @@ features:
 
 **Competition**
 
-- [Scrim Finder](/features/scrim-finder) availability grids, Elo gates, counter-offers
 - [Events](/features/events) medal tables and media galleries for a LAN weekend
 - [Competitive Seasons](/features/seasons) Elo resets and season-scoped leaderboards
 - [Map Veto](/features/map-veto) deterministic pick/ban for any pool and best-of, with veto scouting
@@ -124,7 +123,7 @@ features:
 
 ## Make it yours
 
-5Stack is self-hosted and built to be adapted, not just configured.
+Community Edition is yours to adapt, not just configure.
 
 <div class="home-grid">
 <div>
@@ -165,7 +164,7 @@ CounterStrikeSharp or SwiftlyS2.
 
 ## Ready to run it?
 
-One command gets you a full install: database, storage and panel.
+One command installs [Community Edition](/community-edition): database, storage and panel.
 
 <a class="home-button" href="/install/">Install 5Stack</a>
 <a class="home-button home-button-alt" href="/install/what-is-installed">What gets installed?</a>
@@ -197,7 +196,7 @@ One command gets you a full install: database, storage and panel.
     <p class="home-maintainer-eyebrow">Built and maintained by one developer, for fun</p>
     <p class="home-maintainer-name">LukePOLO</p>
     <p class="home-maintainer-copy">
-      5Stack is free and self-hosted. Sponsoring keeps the GPU
+      Community Edition is free to run. Sponsoring keeps the GPU
       rendering, the CS2 plugin updates, and the roadmap moving.
     </p>
     <div class="home-maintainer-actions">

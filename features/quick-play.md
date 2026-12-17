@@ -1,15 +1,21 @@
 # Play & Matchmaking
 
+::: warning LAN only in Community Edition
+On a [Community Edition](/community-edition#matchmaking-on-a-lan) panel,
+matchmaking is for LANs only: players can queue when they're on the same network
+as a game server in one of its LAN regions. Online, they play through
+[draft rooms](/features/draft-lobbies).
+:::
+
 **Play** is the one page for getting into a game. It is built around a single
 mode picker and a **Find Match** button, with everything else you can join
 underneath it:
 
-| Section               | What it holds                                                                                        |
-| --------------------- | ---------------------------------------------------------------------------------------------------- |
-| **Matchmaking**       | The mode picker, where you'll play, your party, and **Find Match**.                                  |
-| **Your Schedule**     | Your live and upcoming matches and the tournaments you're registered for.                            |
-| **Draft rooms**       | Open [draft lobbies](/features/draft-lobbies) to join, and a host bar to open your own in one click. |
-| **More ways to play** | An open tournament, league signups, the Scrim Finder, public servers, and a practice server.         |
+| Section               | What it holds                                                                                                        |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **Matchmaking**       | The mode picker, where you'll play, your party, and **Find Match**.                                                  |
+| **Your Schedule**     | Your live and upcoming matches and the tournaments you're registered for.                                            |
+| **More ways to play** | Draft rooms, an open tournament, public servers, and a practice server. On 5stack.gg, league signups and scrims too. |
 
 A section with nothing to show is left out.
 
@@ -84,6 +90,10 @@ a LAN. Where do you want to play?**, and you can switch at any time from the
 region line (**LAN** or **Online**). On the LAN the button reads **Find LAN
 Match**. A queue or a match that mixes LAN and online regions is refused.
 
+On a Community Edition panel the queue always plays on the LAN, so you're only
+asked when you host a draft room. There's no **LAN** / **Online** switch, and
+your answer is kept until you close the tab.
+
 ### The ready check
 
 When a match is found, every player gets a **Match Found** ready check with 30
@@ -133,19 +143,20 @@ button you need: **Check in**, **Connect**, **Open match**, or **Details**.
 
 ## Draft rooms
 
-The **Draft rooms** section lists open
-[draft lobbies](/features/draft-lobbies) and has a **Host a room** bar for
-opening your own in one click. See
-[Draft Lobbies](/features/draft-lobbies#hosting-from-the-play-page).
+Draft rooms have their own page, **Draft Rooms** in the left navigation. It
+lists the open [draft lobbies](/features/draft-lobbies) and has a **Host a
+room** bar for opening your own in one click. See
+[Draft Lobbies](/features/draft-lobbies#hosting-in-one-click).
 
 ## More ways to play
 
 - Tournaments: the next tournament open for registration that you aren't
   already in, on the same card the watch page uses, with **All tournaments**.
-- League: while a [league](/features/leagues) season is taking signups, how
-  many teams are in and **Register a team**.
-- Scrims: how many teams are looking for a [scrim](/features/scrim-finder)
-  today, with **Find a scrim** and **Post availability**.
+- League (not in Community Edition): while a [league](/features/leagues) season
+  is taking signups, how many teams are in and **Register a team**.
+- Scrims (not in Community Edition): how many teams are looking for a
+  [scrim](/features/scrim-finder) today, with **Find a scrim** and **Post
+  availability**.
 - Public servers: the instance's online public servers with their map,
   region, ping, and player count, a **Connect** button, and the connect command
   to copy.

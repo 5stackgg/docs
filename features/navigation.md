@@ -11,9 +11,9 @@ for signed-out visitors), and **Search** (⌘K or Ctrl+K). Signed-out visitors g
 sign-in prompt instead: "Sign in to queue for matches, track your stats and
 join tournaments."
 
-Below it are two doors, **Play** and **Watch**. Watch carries a badge while
-matches are live. Under them, [News](/features/news) has a row of its own, and
-the rest of the pages sit in four sections:
+Below it are three doors: **Queue**, **Draft Rooms** and **Watch**. Watch carries
+a badge while matches are live. Under them, [News](/features/news) has a row of
+its own, and the rest of the pages sit in four sections:
 
 | Section       | Pages                                                                                                                          |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------ |
@@ -57,7 +57,9 @@ Sections only list what's there for you:
   exists (administrators always see it).
 - **Public Servers** shows once a server is listed for players; moderators
   always see it.
-- **Coach** is on 5stack.gg, and **Scrim Finder** shows when it's enabled.
+- **Scrim Finder** shows when it's enabled.
+- On a [Community Edition](/community-edition) panel, **League**, **Scrim Finder**
+  and **Coach** never show, and **Queue** only shows to players on your LAN.
 
 [Career](/features/career) isn't in the navigation: open it from your level in
 the top bar, or from search.
@@ -136,13 +138,13 @@ the community, with **Open app** to go in. Signed-in players land on their own
 profile. An administrator can make a plugin the **Default page** instead, and
 then the site opens on that plugin for anyone allowed to see it.
 
-**Run your own** (`/community-edition`), linked from the Welcome page's footer, shows
-the admin side of 5Stack to people thinking of hosting it.
+**Run your own** (`/community-edition`), linked from the Welcome page's footer,
+shows Community Edition to people thinking of hosting it.
 
 ## Legal
 
 Every panel ships a **Terms of Service** (`/terms`) and a **Privacy Policy**
-(`/privacy`) written for a self-hosted 5Stack site. They name the site by its
+(`/privacy`) written for a Community Edition site. They name the site by its
 own brand, explain that it runs on 5Stack and is hosted by its operators, and
 send questions to those operators. The **Licenses** page lists 5Stack's
 [license](/license) and the third-party software it uses. All three are under
