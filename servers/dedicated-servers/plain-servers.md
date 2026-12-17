@@ -79,6 +79,11 @@ of the server's slots.
 If the server crashes or restarts mid-map, 5Stack loads the map again and goes back to the
 last round it has a backup of. Both teams type `.unpause` to carry on.
 
+The rounds already played stay on that server, as 5Stack can't copy them off it. A match that
+loses its server waits for it to be free again, and says so on the match page. On any other
+server the map starts over. To let that happen, pick another server for the match, or disable
+the old one.
+
 ## Moving to the plugin
 
 Install the [match plugin](./index.md#the-match-plugin) with the config from the server's
