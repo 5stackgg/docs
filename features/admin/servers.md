@@ -50,7 +50,41 @@ for open play instead of hosting matches. Each one gets:
   seven-day activity chart, and a leaderboard by time or kills. Player profiles
   get a **Community** tab.
 
-All of the settings are administrator-only, on the server's **Settings** tab.
+The settings are on the server's **Settings** tab, for administrators and the
+server's [managers](#server-managers).
+
+## Server managers
+
+Let a player run one dedicated server without giving them a staff role, for
+example a team's practice server. Open **Dedicated Servers**, pick the server,
+then **Settings → Managers**, and add them by name. Only administrators can add
+or remove managers.
+
+Managers get a **My Servers** page in the navigation, under **Practice**, with
+the servers they manage and nothing else.
+
+| On a server they manage                                                                       | Manager                                                                |
+| --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Turn it on and off                                                                            | Yes, except during a match                                             |
+| Name, type, game mode, max players, connect password, **GOTV**, **VAC Off**, **Load Metamod** | Yes, except during a match. Never **Ranked Server**                    |
+| Map rotation and plugins                                                                      | Yes, except during a match                                             |
+| Access list                                                                                   | Yes                                                                    |
+| Files: edit, upload, download, delete                                                         | Yes, in that server's folder only                                      |
+| Logs                                                                                          | Yes                                                                    |
+| Console                                                                                       | Yes, except during someone else's practice session or tournament match |
+| Kick a player                                                                                 | Yes, anyone below **Moderator**                                        |
+| Join it while it is restricted                                                                | Always                                                                 |
+| Ban, mute or gag, and see players' IPs                                                        | No                                                                     |
+| RCON password, game, region, host and ports, logo                                             | No                                                                     |
+| Move or delete it, or change its managers                                                     | No                                                                     |
+
+Changing a server to **Ranked Server** locks its managers out. The list is kept,
+and they get back in when you pick another type.
+
+::: warning Only add people you trust
+A plugin is code that runs on your game server node, next to your other servers.
+Anyone who manages a server can upload one.
+:::
 
 ## Public Servers
 
@@ -113,8 +147,9 @@ match server:
 ## File browser & plugins
 
 Both game server nodes and dedicated servers have an **in-browser file manager**,
-browse the file tree and **edit, rename, delete, or upload** files (server
-configs, plugin files, and more) right from the panel, no SFTP needed.
+browse the file tree and **edit, rename, delete, upload, or download** files
+(server configs, plugin files, and more) right from the panel, no SFTP needed.
+**Download** is in a file's menu.
 
 Game server nodes also support **custom plugins** dropped into a special folder, for
 both the SwiftlyS2 and CounterStrikeSharp runtimes. See

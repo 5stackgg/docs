@@ -26,6 +26,8 @@ shows depends on who is looking:
 - Anyone below **Moderator**, signed in or not, gets the public view: the
   server's address and a **Join** button, its stats and its leaderboard.
 - **Moderators** and above get the management view, with tabs.
+- The server's [managers](/features/admin/servers#server-managers) get every tab
+  of their own server, whatever their role.
 
 The header carries the server's status, region, type and address. The status
 reads **Connected**, **No RCON** or **Disconnected**. A Ranked server whose plugin
@@ -62,21 +64,25 @@ Sanctions from this tab go through the same flow as everywhere else. See
 
 ## Settings
 
-The **Settings** tab is administrator-only. Its sections are grouped down the
-left side (a dropdown on a phone):
+The **Settings** tab is for administrators and the server's managers. Its
+sections are grouped down the left side (a dropdown on a phone):
 
-| Group            | Section               | What it does                                                                                             |
-| ---------------- | --------------------- | -------------------------------------------------------------------------------------------------------- |
-| Server           | **General**           | The server form: where it runs, what it plays, its name, RCON password, connect password and max players |
-| Community Server | **Map Rotation**      | The maps it cycles through. [Map Rotation](./map-rotation)                                               |
-| Community Server | **Plugins**           | Switch game plugins on or off for this server only, and configure them. [Below](#plugins)                |
-| Community Server | **Access**            | Restrict who can join. [Restricted Servers](./access)                                                    |
-| Community Server | **Player Management** | Plugin status, and install steps on an external server. [Player Management](./player-management)         |
-|                  | **Delete Server**     | Removes it from 5Stack. A server on a game server node is shut down too                                  |
+| Group            | Section               | What it does                                                                                                 |
+| ---------------- | --------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Server           | **General**           | The server form: where it runs, what it plays, its name, RCON password, connect password and max players     |
+| Server           | **Managers**          | Players who run this server without a staff role. [Server managers](/features/admin/servers#server-managers) |
+| Community Server | **Map Rotation**      | The maps it cycles through. [Map Rotation](./map-rotation)                                                   |
+| Community Server | **Plugins**           | Switch game plugins on or off for this server only, and configure them. [Below](#plugins)                    |
+| Community Server | **Access**            | Restrict who can join. [Restricted Servers](./access)                                                        |
+| Community Server | **Player Management** | Plugin status, and install steps on an external server. [Player Management](./player-management)             |
+|                  | **Delete Server**     | Removes it from 5Stack. A server on a game server node is shut down too                                      |
 
 **Map Rotation** and **Plugins** only appear for a server on a
 [game server node](/servers/game-server-nodes/dedicated-servers). An external
 server gets **Access** and **Player Management**.
+
+A manager does not get **Player Management** or **Delete Server**, and their
+**General** leaves out where the server runs and its RCON password.
 
 ### Saving
 
