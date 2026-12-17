@@ -256,6 +256,8 @@ and the organizers of its tournament. Players don't.
 | After    | **The match needs to be played again** | Bracket matches: clears the result and reopens check-in, and the tournament standings update        |
 | After    | **The wrong team got the win**         | Picks the right winner without a replay                                                             |
 | After    | **Stats or the demo look wrong**       | Reads the demos again. The result stays as it is                                                    |
+| After    | **Void ELO**                           | Administrators: undoes the ELO the match gave and took. The result and stats stay                   |
+| After    | **Restore ELO**                        | Administrators: counts a voided match's ELO again                                                   |
 
 The veto fixes can rewind the veto until map 1 goes live. Restarting or resuming
 a match needs the Match Organizer role or above. A bracket result can't be taken
