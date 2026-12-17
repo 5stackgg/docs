@@ -329,7 +329,8 @@ Inside a `<text>`, runs of spaces and line breaks become one space, as in HTML. 
 | `tournament.round_labels.wb_final`          | WB Final                                      |
 | `tournament.round_labels.grand_final`       | Grand Final                                   |
 | `tournament.round_labels.lb_final`          | LB Final                                      |
-| :::                                         |
+
+:::
 
 A tournament stage has no words of its own to write: draw it in the HUD's language, with the English name where the language has none, with
 
