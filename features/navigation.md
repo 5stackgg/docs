@@ -12,57 +12,49 @@ sign-in prompt instead: "Sign in to queue for matches, track your stats and
 join tournaments."
 
 Below it are three doors: **Queue**, **Draft Rooms** and **Watch**. Watch carries
-a badge while matches are live. Under them, [News](/features/news) has a row of
-its own, and the rest of the pages sit in four sections:
+a badge while matches are live. The other pages sit in sections, and
+[News](/features/news) has a row of its own at the bottom of the list:
 
-| Section       | Pages                                                                                                                          |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| **Compete**   | Matches, Tournaments, League, Events, Leaderboard                                                                              |
-| **Practice**  | [Utility](/features/utility-library), [Coach](/features/coach), Scrim Finder, Public Servers                                   |
-| **Community** | Players, Teams, Highlights, [Bans](/features/moderation#recently-banned)                                                       |
-| **Info**      | [Help & FAQ](#help-faq), How Our Stats Work, [Changelog](/features/news#changelog), Terms of Service, Privacy Policy, Licenses |
+| Section      | Pages                                                                                                                          |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| **Compete**  | [Tournaments](/features/tournaments), League, Events, Teams, Leaderboard                                                       |
+| **Practice** | [Utility](/features/utility-library), [Coach](/features/coach), Scrim Finder, Public Servers                                   |
+| **Info**     | [Help & FAQ](#help-faq), How Our Stats Work, [Changelog](/features/news#changelog), Terms of Service, Privacy Policy, Licenses |
 
-**Info** lists the same pages whether you're signed in or not. Organizers and
-up see a dot on **Changelog** while it has days they haven't read, and on the
-**Info** heading while Info is folded.
+**Info** is in the list for signed-out visitors. Signed in, its pages are in
+the menu behind [your player card](#your-player-card) instead.
 
-Click a section's heading to fold it, and click it again to open it; the
-chevron beside the name turns to show which. **Info** starts folded and the
-others start open. What you fold or open stays that way in that browser, and a
-section added later starts open. Going to a page inside a folded section opens
-it for that visit only: following a link to the Changelog opens **Info**, and
-it's folded again next time.
+Some pages have no link of their own in the list:
 
-When the nav is collapsed to its icon rail, sections don't fold: every page
-shows as an icon, **News** included, except **Info**, which is one icon that
-opens a menu of its pages. The Changelog dot shows on that icon.
+- **Matches** and **Highlights**: press **See all** on the Watch page's match
+  ticker or next to its highlights.
+- **Players**, **[Bans](/features/moderation#recently-banned)** and
+  **[Career](/features/career)**: open them from [search](#search). Your level
+  in the top bar opens Career too.
 
-### Pins
+Moderators and above also get **Matches**, **Players** and **Bans** in the
+[Admin list](#play-and-admin).
 
-Signed in, star any page (**Pin {page}**) to keep it in **Pinned**, between
-News and the sections, and drag pins to reorder them. **Pinned** only shows
-once something is pinned. Admin pages can be pinned too; they gather under
-their own label inside **Pinned**. Pins are saved per browser.
+When the nav is collapsed to its icon rail, every page shows as an icon,
+**News** included. For visitors, **Info** is one icon that opens a menu of its
+pages.
 
 ### What shows up
 
 Sections only list what's there for you:
 
-- **Tournaments**, **News** and **Highlights** appear once there's something in
-  them. Players who can create tournaments or post news still see those links,
-  so they can add the first one.
-- **Events** and **League** always show to signed-out visitors while they're
-  switched on, so visitors know the site runs them. Signed in, Events shows
-  once there's an event or you can create one, and League once a season
-  exists (administrators always see it).
+- **Tournaments** and **News** appear once there's something in them. Players
+  who can create tournaments or post news still see those links, so they can
+  add the first one.
+- **Events** shows while it's switched on.
+- **League** always shows to signed-out visitors while it's switched on, so
+  they know the site runs one. Signed in, it shows once a season exists
+  (administrators always see it).
 - **Public Servers** shows once a server is listed for players; moderators
   always see it.
 - **Scrim Finder** shows when it's enabled.
 - On a [Community Edition](/community-edition) panel, **League**, **Scrim Finder**
   and **Coach** never show, and **Queue** only shows to players on your LAN.
-
-[Career](/features/career) isn't in the navigation: open it from your level in
-the top bar, or from search.
 
 ### Apps from plugins
 
@@ -70,9 +62,10 @@ A [panel plugin](/plugins/) joins the navigation as an app. In its registration
 under **Settings → Application → Panel Plugins**:
 
 - **Nav group** names the section it joins: compete, practice, community or
-  info. An app set to media or cosmetics joins **Community**, and one set to
-  updates joins **Info**. Any other name gets a section of its own after the
-  built-in ones, and a blank one puts it in **Apps** at the end.
+  info. **Community** has no pages of its own, so it only shows once an app
+  joins it. An app set to media or cosmetics joins **Community**, and one set
+  to updates joins **Info**. Any other name gets a section of its own after
+  the built-in ones, and a blank one puts it in **Apps** at the end.
 - **Nav order** is where it sits in that section: 1 after the first page, 2
   after the second, 0 at the end.
 - **Featured** shows it as a button right after Watch instead (see
@@ -85,17 +78,24 @@ the lists. **Admin** shows the admin pages in their groups (see
 [Admin navigation](/features/admin/#admin-navigation)), with a count of what
 needs attention ("{count} need attention"). Opening an admin page switches the
 nav to Admin, and any other page switches it back to Play. With fewer than
-three admin pages, such as an organizer with Awards and the Control Room, they
-join the Play list as one **Administration** section instead.
+three admin pages, such as a streamer who only has the Studio, they join the
+Play list as one **Administration** section instead.
+
+Click an admin group's heading to fold it, and click it again to open it. What
+you fold stays that way in that browser. Going to a page inside a folded group
+opens it for that visit only.
+
+Star an admin page (**Pin {page}**) to keep it in **Pinned** at the top of the
+Admin list, and drag pins to reorder them. Pins are saved per browser.
 
 ## Search
 
 **Search**, or ⌘K / Ctrl+K anywhere, opens one box to "Search players, pages,
 settings and help". Results come in groups:
 
-- **Pages**: every page in the navigation, admin pages included, plus Career.
-  Older names still work: "legal" finds the legal pages, "updates" finds News
-  and Changelog, and "cosmetics" finds Career.
+- **Pages**: every page you can open, including admin pages and the ones the
+  navigation doesn't list. Older names still work: "legal" finds the legal
+  pages, "updates" finds News and Changelog, and "cosmetics" finds Career.
 - **Account Settings** and **Application Settings**: individual settings.
   Picking one opens its page scrolled to that setting.
 - **Help**: answers from [Help & FAQ](#help-faq), opened in place.
@@ -107,8 +107,9 @@ section, reading setting names and descriptions.
 
 ## Help & FAQ
 
-**Help & FAQ** (`/faq`) is in the navigation's **Info** section. It's split
-into parts: **Start Here**, **Running a Match**, **The Veto**, **Tournaments**,
+**Help & FAQ** (`/faq`) is in the menu behind your player card, or under
+**Info** in the navigation while you're signed out. It's split into parts:
+**Start Here**, **Running a Match**, **The Veto**, **Tournaments**,
 **Playing Here**, **About 5Stack**, and **For Administrators**, which only
 administrators see. **Search the FAQ** filters it, and ⌘K searches it too.
 
@@ -128,7 +129,9 @@ profile stat, with your level, flag and Elo, and your
 [pending imports](/features/external-matches#tracking-imports) while you have
 any. Collapsed to the icon rail, it's just your avatar and frame.
 
-Click it to open **View Profile**, **My Settings** and **Logout**.
+Click it to open its menu: **View Profile**, **My Settings**, the **Info**
+pages and **Logout**. Organizers and up see a dot on **Changelog** while it has
+days they haven't read.
 
 ## Before signing in
 
@@ -147,10 +150,10 @@ Every panel ships a **Terms of Service** (`/terms`) and a **Privacy Policy**
 (`/privacy`) written for a Community Edition site. They name the site by its
 own brand, explain that it runs on 5Stack and is hosted by its operators, and
 send questions to those operators. The **Licenses** page lists 5Stack's
-[license](/license) and the third-party software it uses. All three are under
-**Info** in the navigation, for signed-in players and visitors alike, and the
-Welcome page's footer links the terms, the privacy policy and its cookies
-section.
+[license](/license) and the third-party software it uses. All three are in the
+menu behind your player card, or under **Info** in the navigation while you're
+signed out. The Welcome page's footer links the terms, the privacy policy and
+its cookies section.
 
 ## Lists remember where you were
 

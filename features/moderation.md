@@ -126,8 +126,9 @@ Chat messages are reported from the message itself; see
 
 ## The Moderation page
 
-**Moderation** (`/moderation`), under **Administration**, is the queue
-moderators and above work reports from. Its navigation item carries a badge
+**Reports** (`/moderation`), under **Moderation** in the
+[Admin list](/features/admin/#admin-navigation), is the queue moderators and
+above work reports from. Its navigation item carries a badge
 while anything is waiting.
 
 | Tab                   | What it holds                                    |

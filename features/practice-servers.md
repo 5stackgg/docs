@@ -301,7 +301,7 @@ something, so only a player who has walked away is kicked.
 
 ### Running practice servers
 
-**Practice Servers**, in the admin navigation (moderators and above), lists
+**Practice Servers**, in the admin navigation (match organizers and above), lists
 every running practice server live: its host, map and region, and how many players are
 connected. **Stop** ends a session after a confirm that says who it drops, and
 **Console** and **Logs** open the server's console and logs. Only
