@@ -1,18 +1,25 @@
 # Hosting FAQ
 
-Common questions about running your own 5Stack instance. If you're a player
+Common questions about running 5Stack Community Edition. If you're a player
 looking for how a 5Stack site works rather than how to host one, every instance
 has an in-app **Help & FAQ** page that covers that side.
 
 ## Is 5Stack free?
 
-Yes. It's free to run, and you host it yourself, so there's no per-seat or
-per-match cost from the project. You pay for whatever infrastructure you
-choose to run it on.
+Yes. [Community Edition](/community-edition) is free to run, and you host it
+yourself, so there's no per-seat or per-match cost from the project. You pay for
+whatever infrastructure you choose to run it on.
 
 It's built and maintained by one developer.
 [Sponsoring](https://github.com/sponsors/lukepolo) is what keeps the CS2 plugin
 updates, GPU rendering work, and the roadmap moving.
+
+## Does Community Edition have matchmaking, leagues and the Scrim Finder?
+
+Matchmaking works on a LAN only: players can queue when they're on the same
+network as one of your game servers. Online matchmaking, leagues and the Scrim
+Finder aren't included in Community Edition. See
+[Community Edition](/community-edition) for what to use instead.
 
 ## What license is 5Stack under?
 
@@ -25,7 +32,8 @@ See [License](/license).
 
 ## Is there a hosted or managed version I can buy?
 
-No. 5Stack is self-hosted only, and there's no SaaS tier or managed offering.
+No. You run Community Edition yourself, and there's no SaaS tier or managed
+offering.
 [5stack.gg](https://5stack.gg) is the maintainer's own public instance, which is
 the easiest way to see the software running before you install it.
 
@@ -106,7 +114,7 @@ Only for the features that produce video —
 native Linux host (WSL will not work). See
 [Supported GPUs](/servers/gpu-nodes/supported-gpus) for which cards to use.
 
-Everything else — matchmaking, tournaments, stats, the 2D and 3D replays,
+Everything else — tournaments, draft rooms, stats, the 2D and 3D replays,
 servers, chat — runs fine without one.
 
 ## Where do demos get stored, and can I use my own storage?

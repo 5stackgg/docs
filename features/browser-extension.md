@@ -14,7 +14,7 @@ and [stats](/features/stats-and-leaderboards).
 1. Install **5Stack Match Importer** from the Chrome Web Store and pin it to
    the toolbar.
 2. Click its icon. The side panel asks for your panel's address; `5stack.gg` is
-   filled in. For a self-hosted panel, type its address and Chrome asks for
+   filled in. For a Community Edition panel, type its address and Chrome asks for
    access to that one site.
 3. Log in to your panel in the same browser if you are not already. The
    extension uses that login, so there is no key to copy.

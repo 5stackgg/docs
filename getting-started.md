@@ -1,8 +1,12 @@
 # What is 5Stack?
 
 5Stack is your own CS2 platform, on hardware you control. It started as a way to
-run LAN tournaments, and now runs online servers, matchmaking, statistics,
+run LAN tournaments, and now runs online servers, draft rooms, statistics,
 social features, and more.
+
+The 5Stack you install is **5Stack Community Edition**, and it's free to run.
+Matchmaking is for LANs only, and leagues and the Scrim Finder aren't included.
+See [Community Edition](/community-edition).
 
 It runs everything around your matches end to end, from spinning up servers and
 running tournaments, to capturing demos and turning them into replays,

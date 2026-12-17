@@ -1,5 +1,12 @@
 # Leagues
 
+::: warning Not in Community Edition
+Leagues aren't included in [Community Edition](/community-edition), the 5Stack
+you run yourself. They're on [5stack.gg](https://5stack.gg). On your own panel,
+run a [tournament](/features/tournaments) with a Round Robin or Swiss stage
+instead.
+:::
+
 A tournament is a weekend. A league is a season, divisions, weekly match play,
 teams negotiating their own times, and promotion and relegation at the end.
 

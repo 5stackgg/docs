@@ -1,8 +1,8 @@
 # Install
 
-One command sets up a server as a 5Stack panel, and keeps it updated from then
-on. You answer the setup questions on a page in your browser, or in the
-terminal if you prefer.
+One command installs [5Stack Community Edition](/community-edition) on a server,
+and keeps it updated from then on. You answer the setup questions on a page in
+your browser, or in the terminal if you prefer.
 
 <InstallVideo />
 

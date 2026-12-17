@@ -6,7 +6,7 @@ export default defineConfig({
   title: "5Stack",
   titleTemplate: "5Stack | :title",
   description:
-    "Your own CS2 platform, on hardware you control. One self-hosted install runs matchmaking, tournaments, stats, replays and broadcast.",
+    "5Stack Community Edition is your own CS2 platform, on hardware you control. One install runs tournaments, draft rooms, LAN matchmaking, stats, replays and broadcast.",
   appearance: "dark",
   cleanUrls: true,
 
@@ -30,7 +30,7 @@ export default defineConfig({
       {
         property: "og:description",
         content:
-          "Your own CS2 platform, on hardware you control. One self-hosted install runs matchmaking, tournaments, stats, replays and broadcast.",
+          "5Stack Community Edition is your own CS2 platform, on hardware you control. One install runs tournaments, draft rooms, LAN matchmaking, stats, replays and broadcast.",
       },
     ],
     ["meta", { property: "og:site_name", content: "5Stack" }],
@@ -99,7 +99,6 @@ export default defineConfig({
             { text: "Draft Lobbies", link: "/draft-lobbies" },
             { text: "Matches", link: "/matches" },
             { text: "Map Veto", link: "/map-veto" },
-            { text: "Scrim Finder", link: "/scrim-finder" },
             { text: "Player Cameras", link: "/player-cameras" },
             { text: "Utility Library", link: "/utility-library" },
             { text: "Practice Servers", link: "/practice-servers" },
@@ -110,7 +109,6 @@ export default defineConfig({
           base: "/features",
           items: [
             { text: "Tournaments & Brackets", link: "/tournaments" },
-            { text: "Leagues", link: "/leagues" },
             { text: "Events", link: "/events" },
             { text: "Competitive Seasons", link: "/seasons" },
           ],
@@ -120,7 +118,6 @@ export default defineConfig({
           base: "/features",
           items: [
             { text: "Match Replay (2D & 3D)", link: "/match-replay" },
-            { text: "Coach (Rokkan)", link: "/coach" },
             { text: "In-Browser Demo Playback", link: "/demo-playback" },
             { text: "Highlights", link: "/highlights" },
             { text: "Live Streaming", link: "/live-streaming" },
@@ -176,6 +173,15 @@ export default defineConfig({
             { text: "System & Monitoring", link: "/system" },
           ],
         },
+        {
+          text: "Not in Community Edition",
+          base: "/features",
+          items: [
+            { text: "Leagues", link: "/leagues" },
+            { text: "Scrim Finder", link: "/scrim-finder" },
+            { text: "Coach (Rokkan)", link: "/coach" },
+          ],
+        },
       ],
 
       "/": [
@@ -183,6 +189,7 @@ export default defineConfig({
           text: "Getting Started",
           items: [
             { text: "Overview", link: "/getting-started" },
+            { text: "Community Edition", link: "/community-edition" },
             { text: "Hosting FAQ", link: "/faq" },
             { text: "License", link: "/license" },
             {

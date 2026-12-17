@@ -77,10 +77,11 @@ have.
 ## Teams
 
 Create and manage teams and invite friends straight into them. A team page
-carries its Elo and awards, its [league history](/features/leagues), its
-[veto tendencies](/features/match-analysis#team-analytics), and its
-[Scrim Finder](/features/scrim-finder) settings. On 5stack.gg its **Coach** tab
-gathers the roster's [Rokkan reviews](/features/coach#team-coaching).
+carries its Elo and awards, and its
+[veto tendencies](/features/match-analysis#team-analytics). On 5stack.gg it also
+has the team's [league history](/features/leagues), its
+[Scrim Finder](/features/scrim-finder) settings, and a **Coach** tab with the
+roster's [Rokkan reviews](/features/coach#team-coaching).
 
 The **Teams** page has two lists: **All teams**, and **Tournament teams** for
 teams made inside a tournament (see

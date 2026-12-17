@@ -90,8 +90,8 @@ switch. Push is switched per group; the bell can be switched per kind.
 | **Banned teammates**                      | A player you've played with in the last 6 months was banned                                                                          | On                                |
 | **Chat**                                  | New messages in a conversation, lobby or tournament room                                                                             | On                                |
 | **Tournaments**                           | New tournaments, reminders and check-in                                                                                              | On                                |
-| **Leagues**                               | Scheduling proposals and roster warnings                                                                                             | On                                |
-| **Scrims**                                | Scrim requests, schedule changes and alerts                                                                                          | On                                |
+| **Leagues** (not in Community Edition)    | Scheduling proposals and roster warnings                                                                                             | On                                |
+| **Scrims** (not in Community Edition)     | Scrim requests, schedule changes and alerts                                                                                          | On                                |
 | **Teams, events, seasons, utility, news** | Team suggestions, event reminders, season ends, practice invites, articles, community polls, comment replies                         | On                                |
 | **Staff**                                 | Support requests, abandons and name-change requests; server and job status                                                           | Moderation on, infrastructure off |
 

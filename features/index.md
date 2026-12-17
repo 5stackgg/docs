@@ -1,7 +1,9 @@
 # Features
 
-5Stack is your own CS2 platform: servers, matchmaking, tournaments, leagues,
-stats, and everything you do with a match after it ends. This is the full picture of what the platform offers.
+5Stack is your own CS2 platform: servers, draft rooms, tournaments, stats, and
+everything you do with a match after it ends. This is the full picture of what
+the platform offers. A few features are on 5stack.gg only and are listed under
+[Not in Community Edition](#not-in-community-edition).
 
 Pages linked below go deeper on the bigger features.
 
@@ -9,8 +11,8 @@ Pages linked below go deeper on the bigger features.
 
 - **[Play & Matchmaking](/features/quick-play)**: one Play page with a mode
   picker and **Find Match** for Competitive, Wingman, Duel, and Rush, with
-  regions you star and cap by ping, LAN or online, party queueing, your
-  schedule, and every other way into a game.
+  regions you star and cap by ping, party queueing, your schedule, and every
+  other way into a game. On Community Edition, matchmaking is for LANs only.
 - **[Draft Lobbies](/features/draft-lobbies)**: host a pick-up game in one click
   or with every setting: auto-split, captains draft, host-assigned, or pre-made
   teams, with a pick clock, the whole pick order on screen, benches, and a
@@ -23,8 +25,6 @@ Pages linked below go deeper on the bigger features.
   VAC Off, and more), turn reminders on any page, and a guided admin dock for
   organizers with **Fix a Problem**: veto rewinds, round restores, map and
   match restarts, and picking a canceled match back up.
-- **[Scrim Finder](/features/scrim-finder)**: advertise when your team plays,
-  set who you'll play, and negotiate scrims without a Discord thread.
 - **[Player Cameras](/features/player-cameras)**: require a webcam from every
   player, watch the feeds from the panel, auto-pause when one drops, and put the
   spectated player's camera on the broadcast.
@@ -47,9 +47,6 @@ Pages linked below go deeper on the bigger features.
   brackets; owners entering several teams; negotiated match times, a stats
   leaderboard, an explained or organizer-picked MVP, a podium even with awards
   off, and a live, embeddable bracket.
-- **[Leagues](/features/leagues)**: seasonal divisions on the tournament engine,
-  weekly match play, captain-negotiated scheduling, playoffs, and
-  promotion/relegation.
 - **[Events](/features/events)**: wrap a LAN or a cup weekend into one page that
   follows the event before, during, and after, with a medal table, leaderboard,
   match list, highlights, and a media gallery with a lightbox.
@@ -64,9 +61,6 @@ Pages linked below go deeper on the bigger features.
   detected roles, heatmaps and movement paths, every grenade drawn on the map
   and checked against the meta, plus team veto tendencies, a veto simulator,
   and live veto scouting on the veto board.
-- **[Coach (Rokkan)](/features/coach)**: on 5stack.gg, an AI coach that reviews
-  every map you play on the 2D replay, tracks your habits across matches,
-  scouts your next tournament or scrim opponent, and coaches the whole team.
 - **[Match Replay (2D & 3D)](/features/match-replay)**: replay any map on a stage
   drawn in your browser, top-down or in 3D, with CS2's real smokes, every
   bullet, fog of war, an auto-director camera, shareable moments, and clip
@@ -197,6 +191,21 @@ Pages linked below go deeper on the bigger features.
   server-side plugins, see
   [Game Plugins](/servers/game-server-nodes/plugin-runtimes).)
 
+## Not in Community Edition
+
+These are on [5stack.gg](https://5stack.gg), not on a panel you run yourself. See
+[Community Edition](/community-edition) for what to use instead.
+
+- **Online matchmaking**: Community Edition matches players on a LAN only.
+- **[Leagues](/features/leagues)**: seasonal divisions on the tournament engine,
+  weekly match play, captain-negotiated scheduling, playoffs, and
+  promotion/relegation.
+- **[Scrim Finder](/features/scrim-finder)**: advertise when your team plays,
+  set who you'll play, and negotiate scrims without a Discord thread.
+- **[Coach (Rokkan)](/features/coach)**: an AI coach that reviews every map you
+  play on the 2D replay, tracks your habits across matches, scouts your next
+  tournament or scrim opponent, and coaches the whole team.
+
 ## For administrators
 
 5Stack gives admins deep control over how the platform behaves:
@@ -220,8 +229,8 @@ Pages linked below go deeper on the bigger features.
   performance, backups, and the render queue.
 
 Several features are optional and can be switched on or off instance-wide from
-**Settings → Application**: matchmaking, leagues, seasons, events, news, the
-Scrim Finder, voice chat, plugins, and linked accounts.
+**Settings → Application**: matchmaking, seasons, events, news, voice chat,
+plugins, and linked accounts, plus leagues and the Scrim Finder on 5stack.gg.
 
 ::: tip Rendering features need a GPU
 Highlights, in-browser demo playback, live streaming, and utility lineup

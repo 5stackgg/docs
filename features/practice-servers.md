@@ -10,7 +10,7 @@ against it, and five landed in a row masters it.
 
 Start one from the **practice bar** at the foot of a map's card on the
 Utility page, or from **Practice server** under **More ways to play** on the
-Play page (pick a **Map**, then **Start practice**).
+Play and Draft Rooms pages (pick a **Map**, then **Start practice**).
 
 - **Region**: **Any region** (under **Recommended**) takes a free practice
   server if one is standing, and otherwise starts a fresh one in your closest

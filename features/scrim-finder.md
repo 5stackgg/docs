@@ -1,5 +1,12 @@
 # Scrim Finder
 
+::: warning Not in Community Edition
+The Scrim Finder isn't included in [Community Edition](/community-edition), the
+5Stack you run yourself. It's on [5stack.gg](https://5stack.gg). On your own
+panel, set the match up with
+[Schedule Match](/features/matches#creating-a-match) instead.
+:::
+
 Finding practice used to mean posting in a Discord and hoping. The Scrim Finder
 turns it into a schedule: your team advertises when it plays and who it will
 play, opponents challenge you, and 5Stack hosts the resulting match.
