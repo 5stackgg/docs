@@ -176,9 +176,9 @@ Pages linked below go deeper on the bigger features.
 - **Embeds & popouts**: drop a live, auto-cycling tournament bracket onto a
   stream or site, and pop replays and broadcasts out into their own windows for a
   second monitor.
-- **[Getting Around](/features/navigation)**: the left navigation with folding
-  sections, pins and plugin apps, a Play / Admin switch for staff, ⌘K search
-  across players, pages, settings and help, a role-aware Help & FAQ with demo
+- **[Getting Around](/features/navigation)**: the left navigation with plugin
+  apps, a Play / Admin switch for staff with folding groups and pins, ⌘K search
+  across players, teams, pages, settings and help, a role-aware Help & FAQ with demo
   match and lobby pages, and built-in Terms of Service and Privacy Policy
   pages.
 - **Search**: fast player and entity search from anywhere in the app.

@@ -126,8 +126,9 @@ Chat messages are reported from the message itself; see
 
 ## The Moderation page
 
-**Moderation** (`/moderation`), under **Administration**, is the queue
-moderators and above work reports from. Its navigation item carries a badge
+**Reports** (`/moderation`), under **Moderation** in the
+[Admin list](/features/admin/#admin-navigation), is the queue moderators and
+above work reports from. Its navigation item carries a badge
 while anything is waiting.
 
 | Tab                   | What it holds                                    |
@@ -237,8 +238,9 @@ cheating ban", that ends when the FACEIT ban does.
 
 ## Recently banned
 
-**Bans**, in the **Community** section of the navigation, opens **Recently
-banned** (`/bans`). Anyone can view it, signed in or not.
+**Recently banned** (`/bans`) opens from [search](/features/navigation#search),
+or from **Bans** under **Moderation** in the Admin list for moderators and
+above. Anyone can view it, signed in or not.
 
 - Filter by kind: **VAC ban**, **Game ban** (CS2 Overwatch), **Staff ban**
   (issued by a moderator), or **Automatic** (for a Steam VAC or FACEIT cheating

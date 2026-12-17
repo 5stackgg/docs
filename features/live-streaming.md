@@ -93,8 +93,8 @@ broadcaster to set up.
 
 ## Control Room
 
-The **Control Room** (admin navigation → **Media**) is the broadcaster's control
-panel, for the **Streamer** role and above. It's laid out like a TV gallery:
+The **Control Room** is in **Studio** (admin navigation → **Media**). It's the
+broadcaster's control panel, for the **Streamer** role and above. It's laid out like a TV gallery:
 
 - **Program** is what's on air, with its on-air clock. **Preview** has a
   monitor for every live, in-veto and waiting match; a match that can't go on

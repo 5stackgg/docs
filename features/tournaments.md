@@ -447,8 +447,8 @@ default and the tournament uses the built-in Champion / Runner-Up / Third Place
 you can still override the name, silhouette, or artwork for this tournament
 only.
 
-Administrators author the catalog on the **Awards** page under
-**Administration**, where awards can also be granted to a player or team by
+Administrators author the catalog on the **Awards** page, under
+**Competition** in the Admin list, where awards can also be granted to a player or team by
 hand, with no tournament required. A hand-granted 1st, 2nd, or 3rd place award
 for a tournament takes that placement on its podium. Two role settings in
 **Settings → Application → Awards**, **Manage Awards Role** and **Grant Awards
