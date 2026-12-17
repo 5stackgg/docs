@@ -13,7 +13,8 @@ day to day.
   [Game Server Nodes](/servers/game-server-nodes/).
 - **Dedicated Servers**: servers that stay up, either run by 5Stack on one of
   your nodes or external servers you connect with host/port and RCON
-  credentials. Each is a **Ranked Server**, a **Practice Server**, a Valve preset
+  credentials. A [plain server](/servers/dedicated-servers/plain-servers) needs
+  no plugin and can run CS:GO as well. Each is a **Ranked Server**, a **Practice Server**, a Valve preset
   (**Valve Modes**) or one of your game modes (**Custom Presets**). See
   [Dedicated Servers on Game Server Nodes](/servers/game-server-nodes/dedicated-servers)
   and [Third-Party Dedicated Servers](/servers/dedicated-servers/).
