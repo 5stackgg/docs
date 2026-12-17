@@ -4,10 +4,10 @@ A game server node must have an x86_64 CPU and meet the [K3s requirements](https
 
 ## Sizing
 
-Each Counter-Strike server takes **2 CPU cores** by default (see
-[CPU Pinning](/servers/cpu-pinning) to change that) and about **1 GB of
-memory** when empty, more once players join. The node itself holds back one
-core and a few hundred MB. Each node also needs around 150 GB of disk for the
+Count **1 CPU thread** and **3 GB of memory** for each Counter-Strike server.
+With [CPU Pinning](/servers/cpu-pinning) on, count a **full CPU core** instead
+of a thread. One core and 1 GB stay with the node itself, and a GPU node keeps
+another 8 GB for streams. Each node also needs around 150 GB of disk for the
 game files and demo recordings.
 
 ## Storage
