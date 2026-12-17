@@ -10,8 +10,8 @@ players see, see [Play & Matchmaking](/features/quick-play).
 On a [Community Edition](/community-edition#matchmaking-on-a-lan) panel,
 matchmaking is for LANs only. Until a LAN region has a game server, the
 **Matchmaking** switch is greyed out and the settings under it are hidden.
-Matches keep using the values already saved there, or the defaults below.
-The other sections on this page work either way.
+[Match timing](#match-timing) and the other sections on this page work either
+way.
 :::
 
 Under **Settings → Application → Matchmaking**:
@@ -25,6 +25,15 @@ Under **Settings → Application → Matchmaking**:
 - **Maximum Acceptable Latency**: players above this ping to a server are
   filtered out when picking the best server for a match. It is also the top of
   each player's own latency slider.
+
+Matchmaking never mixes LAN and online regions: on a LAN, players choose one or
+the other.
+
+## Match timing
+
+**Match timing**, on the same page, holds the defaults for matches and
+tournaments, with or without matchmaking:
+
 - **Auto Cancel Duration**: cancels a match that hasn't gone live (still picking
   players, in veto, or waiting for check-in or a server) after this many
   minutes. Default 15. Matches and tournaments can override it.
@@ -36,9 +45,6 @@ Under **Settings → Application → Matchmaking**:
 - **Veto Pick Timer**: the default seconds each team gets per
   [veto](/features/map-veto#pick-timer) step on newly created matches. Default
   60; `0` turns the timer off by default.
-
-Matchmaking never mixes LAN and online regions: on a LAN, players choose one or
-the other.
 
 ## Veto scouting
 
