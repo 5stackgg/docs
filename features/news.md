@@ -124,10 +124,11 @@ lets them. The notification is **Community polls** in notification settings.
 
 ## Changelog
 
-**Changelog** (`/changelog`), in the menu behind
-[your player card](/features/navigation#your-player-card), is 5Stack's own daily
-feed of what changed, grouped by section, with each change tagged
-**New**, **Improved** or **Fixed**. Anyone can read it.
+**Changelog** (`/changelog`) is in the menu behind
+[your player card](/features/navigation#your-player-card), or under **Info** in
+the navigation while you're signed out. It's 5Stack's own daily feed of what
+changed, grouped by section, with each change tagged **New**, **Improved** or
+**Fixed**. Anyone can read it.
 
 - Search every day since the changelog began, and filter by **Type**,
   **Section** and **Months**.

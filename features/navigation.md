@@ -29,8 +29,9 @@ Some pages have no link of their own in the list:
 - **Matches** and **Highlights**: press **See all** on the Watch page's match
   ticker or next to its highlights.
 - **Players**, **[Bans](/features/moderation#recently-banned)** and
-  **[Career](/features/career)**: open them from [search](#search). Your level
-  in the top bar opens Career too.
+  **[Career](/features/career)**: signed in, open them from [search](#search).
+  Your level in the top bar opens Career too. Visitors can open Players and
+  Bans at `/players` and `/bans`.
 
 Moderators and above also get **Matches**, **Players** and **Bans** in the
 [Admin list](#play-and-admin).
@@ -53,6 +54,7 @@ Sections only list what's there for you:
 - **Public Servers** shows once a server is listed for players; moderators
   always see it.
 - **Scrim Finder** shows when it's enabled.
+- **Coach** shows once you're signed in.
 - On a [Community Edition](/community-edition) panel, **League**, **Scrim Finder**
   and **Coach** never show, and **Queue** only shows to players on your LAN.
 
@@ -63,8 +65,9 @@ under **Settings → Application → Panel Plugins**:
 
 - **Nav group** names the section it joins: compete, practice, community or
   info. **Community** has no pages of its own, so it only shows once an app
-  joins it. An app set to media or cosmetics joins **Community**, and one set
-  to updates joins **Info**. Any other name gets a section of its own after
+  joins it. An app in **Info** is in the player card's menu for anyone signed
+  in. An app set to media or cosmetics joins **Community**, and one set to
+  updates joins **Info**. Any other name gets a section of its own after
   the built-in ones, and a blank one puts it in **Apps** at the end.
 - **Nav order** is where it sits in that section: 1 after the first page, 2
   after the second, 0 at the end.
@@ -81,25 +84,26 @@ nav to Admin, and any other page switches it back to Play. With fewer than
 three admin pages, such as a streamer who only has the Studio, they join the
 Play list as one **Administration** section instead.
 
-Click an admin group's heading to fold it, and click it again to open it. What
-you fold stays that way in that browser. Going to a page inside a folded group
-opens it for that visit only.
+In the Admin list, click a group's heading to fold it, and click it again to
+open it. What you fold stays that way in that browser. Going to a page inside a
+folded group opens it for that visit only.
 
-Star an admin page (**Pin {page}**) to keep it in **Pinned** at the top of the
-Admin list, and drag pins to reorder them. Pins are saved per browser.
+Star a page in the Admin list (**Pin {page}**) to keep it at the top, under
+**Administration**, and drag pins to reorder them. Pins are saved per browser.
 
 ## Search
 
-**Search**, or ⌘K / Ctrl+K anywhere, opens one box to "Search players, pages,
-settings and help". Results come in groups:
+Signed in, **Search**, or ⌘K / Ctrl+K anywhere, opens one box to "Search
+players, teams, pages, settings and help". Results come in groups:
 
-- **Pages**: every page you can open, including admin pages and the ones the
-  navigation doesn't list. Older names still work: "legal" finds the legal
+- **Pages**: the pages in the navigation, admin pages included, and the ones it
+  doesn't list. Older names still work: "legal" finds the legal
   pages, "updates" finds News and Changelog, and "cosmetics" finds Career.
 - **Account Settings** and **Application Settings**: individual settings.
   Picking one opens its page scrolled to that setting.
 - **Help**: answers from [Help & FAQ](#help-faq), opened in place.
-- **Players**, marked online or registered.
+- **From the docs**: pages of these docs, for administrators.
+- **Players**, marked online or registered, and **Teams**.
 
 Search only offers what your role can open. Inside **Settings → Application**,
 **Search settings** at the top of the rail does the same for every settings
@@ -111,7 +115,8 @@ section, reading setting names and descriptions.
 **Info** in the navigation while you're signed out. It's split into parts:
 **Start Here**, **Running a Match**, **The Veto**, **Tournaments**,
 **Playing Here**, **About 5Stack**, and **For Administrators**, which only
-administrators see. **Search the FAQ** filters it, and ⌘K searches it too.
+administrators see. **Search the FAQ** filters it, and ⌘K searches it too
+once you're signed in.
 
 Two pages let you try things without touching a real game:
 
@@ -124,10 +129,9 @@ Two pages let you try things without touching a real game:
 ## Your player card
 
 Signed in, your player card fills the navigation's bottom-left corner, wearing
-your [look](/features/career#the-locker): banner, frame, nameplate, title and
-profile stat, with your level, flag and Elo, and your
-[pending imports](/features/external-matches#tracking-imports) while you have
-any. Collapsed to the icon rail, it's just your avatar and frame.
+your [look](/features/career#the-locker): banner, frame and nameplate, with
+your level, flag and Elo. Collapsed to the icon rail, it's just your avatar and
+frame.
 
 Click it to open its menu: **View Profile**, **My Settings**, the **Info**
 pages and **Logout**. Organizers and up see a dot on **Changelog** while it has

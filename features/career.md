@@ -91,10 +91,10 @@ free; changing it costs 250 Stacks.
 
 ### Where your look shows
 
-Your banner, frame, nameplate and title show next to your name across the site:
-on your profile's hero card, in player rows and lists, and on
-[your card](/features/navigation#your-player-card) in the navigation's
-bottom-left corner.
+Your banner, frame, nameplate and title show next to your name across the site,
+on your profile's hero card and in player rows and lists.
+[Your card](/features/navigation#your-player-card) in the navigation's
+bottom-left corner wears your banner, frame and nameplate.
 
 ## Other ways to earn
 

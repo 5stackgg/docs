@@ -94,15 +94,14 @@ those feature pages.
 
 ## Site-wide alerts
 
-**Alerts** in the Administration menu posts temporary banners at the top of
+**Alerts**, under **Site** in the Admin list, posts temporary banners at the top of
 every page for every visitor, for outages, maintenance and other notices. Each
 alert has a **Severity** (**Info**, **Warning** or **Critical**), an optional
 title and expiry, and can be made **Dismissible** or not. Messages can carry
 links: write `[label](https://example.com)` or paste a bare URL.
 
 ::: tip Empty sections stay out of the navigation
-On a fresh instance, **Tournaments**, **Events**, **News** and **Highlights**
-don't appear in the navigation until there is something in them. Players who
-can create tournaments, events or news posts still see those links, so the
-first one can be added.
+On a fresh instance, **Tournaments** and **News** don't appear in the
+navigation until there is something in them. Players who can create tournaments
+or news posts still see those links, so the first one can be added.
 :::
