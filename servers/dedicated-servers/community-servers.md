@@ -36,13 +36,13 @@ is behind reads **Version Mismatch**, and one that is
 Administrators and the server's managers get the **Enabled** switch, and a
 **Files** button on a server that runs on a game server node.
 
-| Tab          | Who sees it                                  | What it holds                                                                         |
-| ------------ | -------------------------------------------- | ------------------------------------------------------------------------------------- |
-| **Overview** | Community servers only                       | The same stats and leaderboard the public sees. A community server opens on this tab. |
-| **Players**  | Moderator and above                          | The live roster with kick and sanction actions, then **Recent Players**               |
-| **Console**  | Moderator and above                          | An RCON console, the same one the match admin bar uses                                |
-| **Logs**     | Match organizer and above, node servers only | The server's live console output                                                      |
-| **Settings** | Administrator                                | Everything below                                                                      |
+| Tab          | Who sees it                                                             | What it holds                                                                         |
+| ------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| **Overview** | Community servers only                                                  | The same stats and leaderboard the public sees. A community server opens on this tab. |
+| **Players**  | Moderator and above, and the server's managers                          | The live roster with kick and sanction actions, then **Recent Players**               |
+| **Console**  | Moderator and above, and the server's managers                          | An RCON console, the same one the match admin bar uses                                |
+| **Logs**     | Match organizer and above, and the server's managers. Node servers only | The server's live console output                                                      |
+| **Settings** | Administrator, and the server's managers                                | Everything below                                                                      |
 
 ### Players
 
@@ -53,6 +53,9 @@ Player Management plugin is reporting, the roster is marked **Live**, shows each
 player's IP, and joins and leaves show up within seconds. Without it, the roster
 refreshes every 30 seconds and no history is recorded. An amber warning
 icon beside the refresh button says why when the plugin is not reporting.
+
+A manager gets the roster with the kick button only: no sanction button, no
+IPs, and no search by IP in **Recent Players**.
 
 **Recent Players** below it lists everyone who played in the last **24H** or
 **7D**, searchable by name, Steam ID or IP. An IP shared with another player is

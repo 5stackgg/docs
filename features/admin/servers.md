@@ -68,8 +68,8 @@ nothing else.
 
 | On a server they manage                                                                       | Manager                                                                |
 | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| Turn it on and off                                                                            | Yes, except during a match                                             |
-| Name, type, game mode, max players, connect password, **GOTV**, **VAC Off**, **Load Metamod** | Yes, except during a match. Never **Ranked Server**                    |
+| Turn it on and off                                                                            | Yes, except during a match or a move to another node                   |
+| Name, type, game mode, max players, connect password, **GOTV**, **VAC Off**, **Load Metamod** | Yes, except during a match or a move. Never **Ranked Server**          |
 | Map rotation and plugins                                                                      | Yes, except during a match                                             |
 | Access list                                                                                   | Yes                                                                    |
 | Files: edit, upload, download, delete                                                         | Yes, in that server's folder only                                      |
@@ -79,6 +79,7 @@ nothing else.
 | Join it while it is restricted                                                                | Always                                                                 |
 | Ban, mute or gag, and see players' IPs                                                        | No                                                                     |
 | RCON password, game, region, host and ports, logo                                             | No                                                                     |
+| See who else manages it                                                                       | Yes                                                                    |
 | Move or delete it, or change its managers                                                     | No                                                                     |
 
 Changing a server to **Ranked Server** locks its managers out. The list is kept,
