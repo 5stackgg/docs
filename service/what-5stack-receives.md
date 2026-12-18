@@ -52,10 +52,12 @@ are left in.
 
 ## How long it's kept
 
-| What                                       | Kept                                                                                                                          |
-| ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Crash reports, debug bundles, node details | 30 days                                                                                                                       |
-| Crash dumps                                | 7 days                                                                                                                        |
-| Setup sessions and console messages        | Deleted when they end                                                                                                         |
-| Cloud Backups                              | Every backup for 5 days, one a week for 14 days and one a month for 60 days; all of them until 7 days after Cloud Backups end |
-| Everything else on this page               | While the server is registered, and after it's removed                                                                        |
+| What                                       | Kept                                                                                                                                                                                                                                                                 |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Crash reports, debug bundles, node details | 30 days                                                                                                                                                                                                                                                              |
+| Crash dumps                                | 7 days                                                                                                                                                                                                                                                               |
+| Setup sessions and console messages        | Deleted when they end                                                                                                                                                                                                                                                |
+| Cloud Backups                              | Every backup for 5 days, one a week for 14 days and one a month for 60 days; all of them until 7 days after Cloud Backups end                                                                                                                                        |
+| Everything else on this page               | While the server is registered, and for 30 days after it's uninstalled, or longer while it still has Cloud Backups, so they can be restored. After that, 5Stack keeps only the server's ID, role, release and dates, with no names, Steam IDs, addresses or activity |
+
+To ask what 5Stack holds about you, or to have it deleted, email [hello@5stack.gg](mailto:hello@5stack.gg).
