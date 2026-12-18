@@ -42,6 +42,8 @@ The dropdown only lists releases for the [plugin runtime](/servers/game-server-n
 
 Each version shows a green **Supports: {build_id}+** line with the oldest CS2 build it works with. Use that to match a plugin to whatever build you pinned above.
 
+If no plugin release supports the build yet, pick **RCON only** in the same dropdown to run the node's Ranked matches without the plugin, and switch back once one does. See [Running Without the Plugin](/servers/game-server-nodes/rcon-only).
+
 If the node's current plugin can't run against its current CS2 build, the plugin reads **Not supported**, and the inspector warns "The pinned plugin doesn't support build {build}."
 
 ::: warning

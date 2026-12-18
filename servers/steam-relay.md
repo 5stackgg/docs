@@ -18,6 +18,8 @@ A server on the relay is reached by its Steam ID, for example
 - A server running the match or practice plugin is not counted as up until
   Steam has given it a relay address.
 - A server that goes off the relay is reached by its host and port again.
+- A server on a node running [without the plugin](/servers/game-server-nodes/rcon-only)
+  gets no relay address, so it is reached by its host and port.
 
 An external server you put on the relay yourself is handled the same way.
 

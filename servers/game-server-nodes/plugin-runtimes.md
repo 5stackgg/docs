@@ -32,6 +32,9 @@ The change saves immediately, with no update or restart. New game servers use
 the new runtime when they start. Servers already running keep the old one until
 they restart.
 
+The same list has **RCON only**, which runs Ranked matches on your nodes with no
+plugin at all. See [Running Without the Plugin](/servers/game-server-nodes/rcon-only).
+
 ::: warning
 Switching runtimes does **not** migrate your custom plugins. Anything under `addons/counterstrikesharp` is ignored by SwiftlyS2, and anything under `addons/swiftlys2` is ignored by CounterStrikeSharp. Move your files to the matching directory before you switch, or your servers will start without them.
 :::
