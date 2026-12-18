@@ -327,6 +327,7 @@ export default defineConfig({
                   ],
                 },
                 { text: "Version Pinning", link: "/version-pinning" },
+                { text: "Running Without the Plugin", link: "/rcon-only" },
                 { text: "Managing Nodes", link: "/managing" },
                 {
                   text: "Dedicated Servers on Game Server Nodes",
