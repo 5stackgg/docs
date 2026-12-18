@@ -8,15 +8,16 @@ Your players' accounts, matches and chat stay on your panel.
 
 These are sent whether or not crash reports are on.
 
-| What                     | Details                                                                                                                                                                                        |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| The server               | Its hostname, operating system, CPU architecture, 5Stack Service version, release and update channel, and when it last checked in (about once an hour).                                        |
-| Your panel's addresses   | The web and API addresses of your panel, so [Console People](/service/console-people) can open the console from 5stack.gg and 5Stack support can reach your site.                              |
-| Owner and Console People | The Steam ID, name and role of whoever claimed the panel and of everyone on **Config → People**.                                                                                               |
-| Internet exposure check  | Your server's public IP address and which of its ports answer from the internet, with the name of the program listening on each. It runs after each update and when you press **Check Again**. |
-| Game node health         | Whether each game server node is healthy, its GPU names and drivers, and how much space the 5Stack folders use.                                                                                |
-| Update failures          | Which release failed to install, at which step, and whether it rolled back.                                                                                                                    |
-| Activity                 | What the service did: setup, updates, firewall changes, node address changes, backups, and who opened the console or downloaded a backup (their Steam ID and name).                            |
+| What                     | Details                                                                                                                                                                                                                                                           |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The server               | Its hostname, operating system, CPU architecture, 5Stack Service version, release and update channel, and when it last checked in (about once an hour).                                                                                                           |
+| Your panel's addresses   | The web and API addresses of your panel, so [Console People](/service/console-people) can open the console from 5stack.gg and 5Stack support can reach your site.                                                                                                 |
+| Owner and Console People | The Steam ID, name and role of whoever claimed the panel and of everyone on **Config → People**.                                                                                                                                                                  |
+| Internet exposure check  | Your server's public IP address and which of its ports answer from the internet, with the name of the program listening on each. It runs after each update and when you press **Check Again**.                                                                    |
+| Game node health         | Whether each game server node is healthy, its GPU names and drivers, and how much space the 5Stack folders use.                                                                                                                                                   |
+| Update failures          | Which release failed to install, at which step, and whether it rolled back.                                                                                                                                                                                       |
+| Changes to 5Stack's code | The panel's own services run as each release defines them. When something else changes the code they run, the service puts it back and sends what was changed: the service, its start command, image, mounted folders and the names of any environment variables. |
+| Activity                 | What the service did: setup, updates, firewall changes, node address changes, backups, and who opened the console or downloaded a backup (their Steam ID and name).                                                                                               |
 
 ## With crash reports on
 
