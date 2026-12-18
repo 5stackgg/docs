@@ -62,8 +62,9 @@ example a team's practice server. Open **Dedicated Servers**, pick the server,
 then **Settings → Managers**, and add them by name. Only administrators can add
 or remove managers.
 
-Managers get a **My Servers** page in the navigation, under **Practice**, with
-the servers they manage and nothing else.
+The player gets a notice that opens the server. Managers get a **My Servers**
+page in the navigation, under **Practice**, with the servers they manage and
+nothing else.
 
 | On a server they manage                                                                       | Manager                                                                |
 | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
@@ -81,7 +82,8 @@ the servers they manage and nothing else.
 | Move or delete it, or change its managers                                                     | No                                                                     |
 
 Changing a server to **Ranked Server** locks its managers out. The list is kept,
-and they get back in when you pick another type.
+and they get back in when you pick another type. A manager you remove, or lock
+out this way, loses the server at once, logs they have open included.
 
 ::: warning Only add people you trust
 A plugin is code that runs on your game server node, next to your other servers.

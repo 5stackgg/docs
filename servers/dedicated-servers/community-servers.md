@@ -33,8 +33,8 @@ The header carries the server's status, region, type and address. The status
 reads **Connected**, **No RCON** or **Disconnected**. A Ranked server whose plugin
 is behind reads **Version Mismatch**, and one that is
 [hibernating](/servers/dedicated-servers/#hibernation) reads **Hibernating**.
-Administrators get the **Enabled** switch, and a **Files** button on a server that
-runs on a game server node.
+Administrators and the server's managers get the **Enabled** switch, and a
+**Files** button on a server that runs on a game server node.
 
 | Tab          | Who sees it                                  | What it holds                                                                         |
 | ------------ | -------------------------------------------- | ------------------------------------------------------------------------------------- |
