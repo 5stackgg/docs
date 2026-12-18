@@ -15,10 +15,8 @@ On a game server node:
 /opt/5stack/demos/.crash-reports/<server id>/<UTC time>/
 ```
 
-For example `/opt/5stack/demos/.crash-reports/5df7aa6c-…/20261002T143015Z/`. A
-dedicated server's are under its own folder,
-`/opt/5stack/demos/servers/<server id>/.crash-reports/<server id>/<UTC time>/`.
-In a container you run yourself, the same path is under the container's
+For example `/opt/5stack/demos/.crash-reports/5df7aa6c-…/20261002T143015Z/`. In
+a container you run yourself, the same path is under the container's
 `/opt/demos`.
 
 ## What is in one
