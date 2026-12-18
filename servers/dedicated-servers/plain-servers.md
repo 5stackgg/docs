@@ -7,6 +7,9 @@ server's own log.
 Use one when you can't install plugins, such as on a rented server, or when you need CS:GO.
 If you can install the plugin, [do](./index.md#the-match-plugin): it does more.
 
+A plain server only plays 5Stack's matches, so it is always a **Ranked server**. Valve modes,
+Practice servers and custom presets need the plugin.
+
 ## What works
 
 | Works without the plugin | Needs the plugin |
@@ -36,11 +39,11 @@ stops it when the match ends.
 
 ## Adding it
 
-1. Open **Dedicated Servers** and create a server.
-2. Under **Where it runs**, pick **Plain server, no plugin**.
-3. Pick a **Region**, enter the **Host**, **Game port**, **TV port** and the server's
-   **RCON password**, and give it a **Server label**.
-4. Under **What it plays**, keep **Ranked server** to use it for matches, then save.
+1. Open **Dedicated Servers**, create a server and give it a **Server label**.
+2. Under **Where it runs**, pick **External server**, then **RCON only** under **Runs with**.
+3. Pick a **Region**, and enter the **Host**, **Game port**, **TV port** and the server's
+   **RCON password**.
+4. **What it plays** stays on **Ranked server**. Save.
 
 The server's page shows **Connected** once 5Stack has reached it over RCON, which can take
 a minute.
@@ -95,9 +98,15 @@ server, or an administrator can disable the old one.
 
 ## Moving to the plugin
 
-This is for CS2 only, as there is no plugin for CS:GO. Install the [match plugin](./index.md#the-match-plugin) with the config from the server's
-page (**Show config**). Once the plugin connects, the server becomes a normal external server
-by itself and everything in the right column turns on.
+This is for CS2 only, as there is no plugin for CS:GO. A plain server doesn't move onto the
+plugin, so it is replaced by a new server:
+
+1. Switch the plain server off with its **Enabled** switch, move any scheduled match that was
+   put on it, and wait until no match is on it.
+2. Create a new external server for the same machine and install the
+   [match plugin](./index.md#the-match-plugin) with the config from its page (**Show config**).
+   Once the plugin connects, everything in the right column turns on.
+3. Delete the plain server.
 
 ## If a match doesn't start
 
