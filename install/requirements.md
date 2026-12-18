@@ -9,6 +9,9 @@ Your server must have an x86_64 CPU and meet the [K3s requirements](https://docs
 The panel needs about **3.7 GB** of memory before anyone visits, and more as
 it's used.
 
+2 cores are enough for the panel on its own. A busy panel, or game servers on
+the same machine, need more cores.
+
 ### Recommended
 
 | People online at once | CPU cores | Memory |
