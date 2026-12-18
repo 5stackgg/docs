@@ -25,7 +25,7 @@ Dedicated servers take a core too. When every core is taken, the next match wait
 
 Every game server starts with 3 GB of memory. Change it for match servers in **Settings → Application → Server settings**, and for a public server on its own settings page, for example a 32-player server with plugins. Leave the field empty to keep 3 GB. Only administrators can change it. A public server restarts when you save a new amount.
 
-With pinning on, that amount is also the server's limit. If a server gets close to it, 5Stack raises it 1 GB at a time while the server runs, up to double what it started with, as long as the node has memory left. This needs Kubernetes 1.34 or newer on the node. A server that's already running keeps the amount it started with until it restarts. With pinning off, servers have no memory limit.
+With pinning on, that amount is also the server's limit. If a server gets close to it, 5Stack raises it 1 GB at a time while the server runs, up to double what it started with, as long as the node has memory left. This needs Kubernetes 1.34 or newer on the node. A server that's already running keeps the amount it started with until it restarts. With pinning off, servers have no memory limit, and the memory fields are hidden.
 
 The bell tells administrators when:
 
