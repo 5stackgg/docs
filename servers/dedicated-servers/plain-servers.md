@@ -95,9 +95,15 @@ server, or an administrator can disable the old one.
 
 ## Moving to the plugin
 
-This is for CS2 only, as there is no plugin for CS:GO. Install the [match plugin](./index.md#the-match-plugin) with the config from the server's
-page (**Show config**). Once the plugin connects, the server becomes a normal external server
-by itself and everything in the right column turns on.
+This is for CS2 only, as there is no plugin for CS:GO. A plain server doesn't move onto the
+plugin, so it is replaced by a new server:
+
+1. Switch the plain server off with its **Enabled** switch, move any scheduled match that was
+   put on it, and wait until no match is on it.
+2. Create a new external server for the same machine and install the
+   [match plugin](./index.md#the-match-plugin) with the config from its page (**Show config**).
+   Once the plugin connects, everything in the right column turns on.
+3. Delete the plain server.
 
 ## If a match doesn't start
 
