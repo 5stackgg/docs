@@ -91,6 +91,10 @@ A plugin is code that runs on your game server node, next to your other servers.
 Anyone who manages a server can upload one.
 :::
 
+A dedicated server reads the node's game files and node-wide plugins but can't
+change them, and records demos into a folder of its own, so a plugin on it
+can't reach another server's demos.
+
 ## Public Servers
 
 **Public Servers** lists every enabled, connected community server, with its
