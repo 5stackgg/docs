@@ -52,14 +52,15 @@ card shows from check-in through the veto.
 
 - **Join TeamSpeak** opens TeamSpeak 3 straight into your team's channel. There
   is no address or password to type.
-- **Press it once per match.** When the match ends, TeamSpeak sends you back to
-  the lobby and no longer knows you as that player, so the next person at a
-  shared PC isn't taken for you. For your next match, press **Join TeamSpeak**
-  on that match's page.
+- **Press it once per match.** When the match ends, TeamSpeak disconnects you
+  ("Your match is over.") and no longer knows you as that player, so the next
+  person at a shared PC isn't taken for you. For your next match, press **Join
+  TeamSpeak** on that match's page.
 - **Within a match you stay connected.** If you drop and come back, you're put
   back in your channel without a new window.
 - **Not on this PC?** gives you a link for another computer. Once you use it,
-  the other computer is disconnected.
+  the other computer is disconnected. When TeamSpeak is full, the other computer
+  is disconnected straight away to make room.
 - **No TeamSpeak on this PC?** links to the
   [TeamSpeak 3 download](https://www.teamspeak.com/en/downloads/#dl-ts3).
 
