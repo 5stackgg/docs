@@ -50,7 +50,7 @@ a minute.
 
 ### CS:GO
 
-Pick **CS:GO** under **What it plays**. A CS:GO server only gets a match when an organizer
+Pick **CS:GO** under **Game**, at the top of the form. A CS:GO server only gets a match when an organizer
 picks it on the match page. It is never chosen automatically and matchmaking doesn't use it,
 because players would need the other game installed.
 
