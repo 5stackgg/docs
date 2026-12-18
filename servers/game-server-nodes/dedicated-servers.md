@@ -7,7 +7,15 @@ one under **Dedicated Servers** in the admin navigation (administrators only).
 
 ## Creating one
 
-The form has three parts.
+The form has five parts.
+
+### Game
+
+Pick **CS2** or **CS:GO** first. CS:GO servers run Valve presets only.
+
+### Name
+
+The **Server Label** players and staff see.
 
 ### Where It Runs
 
@@ -20,7 +28,7 @@ installed, or no free server slots.
 
 ### What It Plays
 
-Choose **CS2** or **CS:GO**, then one of:
+Choose one of:
 
 | Choice              | What it is                                                                                         |
 | ------------------- | -------------------------------------------------------------------------------------------------- |
@@ -32,16 +40,15 @@ Choose **CS2** or **CS:GO**, then one of:
 Everything except Ranked and Practice is a
 [community server](/servers/dedicated-servers/community-servers). Custom
 presets need a node, because the mode's plugins are installed onto the server.
-CS:GO servers run Valve presets only.
 
 A server starts on the Valve game mode its choice maps to, so a Deathmatch
 preset boots CS2's own deathmatch rules. The `Custom` preset boots CS2's Custom
 game type, where a workshop map's own scripts run the game. A custom mode boots
 on the mode's **Valve Game Mode**.
 
-### Name and Access
+### Access
 
-**Server Label**, **RCON Password** (**Generate** makes one), and on anything
+**RCON Password** (**Generate** makes one), and on anything
 but a Ranked server a **Connect Password** and **Max Players**. A Ranked server
 has neither: 5Stack sets both for each match.
 
