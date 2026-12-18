@@ -8,8 +8,8 @@ stat for their player card. Career is on by default; admins tune it under
 
 ## Earning XP
 
-Each rated match earns **XP per match** (default 100), plus **Extra XP for a
-win** (default 50), multiplied by the band of the rating the player brought
+Each rated match earns **XP per match** (default 160), plus **Extra XP for a
+win** (default 80), multiplied by the band of the rating the player brought
 into the match (**XP by rating**). A rating below every band earns ×1. A new
 install has no bands, so everyone earns ×1 until an admin adds some. 5stack.gg
 uses these:
@@ -23,7 +23,7 @@ uses these:
 | From 6,500      | ×4            |
 
 Every **XP per level** (default 1,000) is a level, and every level pays
-**Stacks per level** (default 100). A match whose Elo was voided, or one the
+**Stacks per level** (default 2,500). A match whose Elo was voided, or one the
 player abandoned, earns nothing.
 
 Players who were already on the instance when Career arrived were counted from
