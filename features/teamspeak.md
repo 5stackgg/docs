@@ -19,7 +19,7 @@ regions keep [5Stack voice chat](/features/voice-chat).
 3. Press **Accept and Start**. This accepts
    [TeamSpeak's terms](https://www.teamspeak.com/en/terms-and-conditions/).
 
-The node downloads TeamSpeak the first time, so start it while the panel has
+The node downloads TeamSpeak the first time, so start it while the node has
 internet. The region then shows **Running on** the node, its address, and how
 many people are online.
 
@@ -34,9 +34,10 @@ TeamSpeak's free license covers **32 people at non-commercial events**. Each
 recorded team channel takes one of those places too, so 32 is about two 5v5
 matches at once with coaches and recording.
 
-- **For more people, or for a paid event,** get a license from TeamSpeak, then
-  press **Need more?** and **Change license**, paste it and say how many people
-  it's for. Changing the license restarts TeamSpeak and disconnects everyone.
+- **For more people, or for a paid event,** get a license from TeamSpeak. Press
+  **Need more?**, paste it, say how many people it's for, and press **Use
+  License**. Once a license is in, the same button reads **Change license**.
+  Changing the license restarts TeamSpeak and disconnects everyone.
 - **Players come first.** A recording only starts when two places stay free
   after it, and stops when TeamSpeak is full and a player of that match can't
   get back in.
@@ -56,11 +57,13 @@ card shows from check-in through the veto.
   ("Your match is over.") and no longer knows you as that player, so the next
   person at a shared PC isn't taken for you. For your next match, press **Join
   TeamSpeak** on that match's page.
-- **Within a match you stay connected.** If you drop and come back, you're put
-  back in your channel without a new window.
-- **Not on this PC?** gives you a link for another computer. Once you use it,
-  the other computer is disconnected. When TeamSpeak is full, the other computer
-  is disconnected straight away to make room.
+- **Within a match you stay linked.** If you drop and come back, press **Join
+  TeamSpeak** again and you're moved straight back to your channel, without a
+  new window.
+- **Not on this PC?** shows when your TeamSpeak is connected on another
+  computer. It opens TeamSpeak on the one you're at, and the other one is
+  disconnected once this one is in. When TeamSpeak is full, the other one is
+  disconnected straight away to make room.
 - **No TeamSpeak on this PC?** links to the
   [TeamSpeak 3 download](https://www.teamspeak.com/en/downloads/#dl-ts3).
 
@@ -77,7 +80,8 @@ so make sure the event PCs have TeamSpeak 3 installed.
   match's own [chat](/features/chat).
 - **Organizers who aren't playing** can join either team's channel: **Join
   TeamSpeak** asks which team.
-- **Administrators** get full TeamSpeak admin rights.
+- **Administrators** who join a match's TeamSpeak without playing or coaching
+  in one get full TeamSpeak admin rights.
 
 ## Coaches
 
@@ -90,8 +94,10 @@ including half-time and between maps.
 - **Before that**, during check-in and the veto, a coach can talk.
 - **Coaches Can Always Talk**, in the match's options next to **Record Team
   Calls**, lets coaches talk the whole match. It's off by default.
-- **Let Coach Talk** and **Mute Coach**, on the card for whoever runs the match,
-  open or close one team's coach until it's pressed again or the match is over.
+- **Let Coach Talk**, on the card for whoever runs the match, lets one team's
+  coach talk until **Mute Coach** is pressed or the match is over. It shows while
+  that coach is in the channel and Coaches Can Always Talk is off. **Mute Coach**
+  puts the coach back on the usual rule, so timeouts still open them.
 
 The card tells a coach whether they're muted and when they're heard again.
 
@@ -120,7 +126,8 @@ running when the internet goes down keeps going, and arrives once it's back.
 TeamSpeak runs on the node, so people already in it keep talking when the
 panel can't be reached. While it can't:
 
-- Coaches stay muted, and timeouts don't open them.
+- Coaches stay as they were: a muted coach isn't opened by a timeout, and a
+  coach whose timeout was open stays heard until the panel is back.
 - New matches get no channels, and **Join TeamSpeak** doesn't work.
 - If the node restarts, TeamSpeak doesn't come back until the panel is reachable
   again.
