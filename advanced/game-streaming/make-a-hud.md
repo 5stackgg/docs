@@ -261,73 +261,75 @@ Inside a `<text>`, runs of spaces and line breaks become one space, as in HTML. 
 `t('key')`, `t('key', {'count': 3})` and `t('key', {}, 'shown instead')` give the streamer's own words in the HUD language set under **Settings → Application → Broadcast HUDs**, in any of the 18 languages the web app has, with English for anything missing. `{name}` in a message takes `{'name': …}`, and a message written `one | many` picks its form by `count`. A key with no message draws the third argument. The import refuses a key no language has, unless it has a third argument. It can't check a key that is worked out, such as `t('round_' ~ n)`: on air, one with no message and no third argument draws nothing. Text you write yourself is drawn as you wrote it.
 
 ::: details The keys
-| Key | English |
-| --- | --- |
-| `round_of` | Round {n} of {total} |
-| `ot_round` | OT {ot}, round {n} |
-| `map_of` | Map {n} of {total} |
-| `final` | Final |
-| `pause` | Pause |
-| `timeouts_left` | {count} timeout left \| {count} timeouts left |
-| `best_of` | Best of {n} |
-| `map_n` | Map {n} |
-| `series_tied` | Series tied {a}–{b} |
-| `series_leads` | {team} leads {a}–{b} |
-| `series_wins` | {team} wins the series {a}–{b} |
-| `picked_by` | Picked by |
-| `decider_map` | Decider map |
-| `live` | Live |
-| `finished` | Finished |
-| `decider` | Decider |
-| `presented_by` | Presented by |
-| `timeout` | Timeout |
-| `left` | {count} left |
-| `technical_pause` | Technical pause |
-| `match_paused` | Match paused |
-| `halftime` | Halftime |
-| `teams_switch` | Teams switch sides |
-| `warmup` | Warmup |
-| `starts_soon` | Match starts soon |
-| `planting` | {player} is planting |
-| `bomb_planted` | Bomb planted |
-| `defusing` | {player} is defusing |
-| `defusing_kit` | {player} is defusing with a kit |
-| `in_time` | In time |
-| `too_late` | Too late |
-| `wins_round` | {team} wins the round |
-| `team_eliminated` | Team eliminated |
-| `bomb_detonated` | Bomb detonated |
-| `bomb_defused` | Bomb defused |
-| `time_ran_out` | Time ran out |
-| `round_mvp` | Round MVP |
-| `defused_bomb` | Defused the bomb |
-| `planted_bomb` | Planted the bomb |
-| `kills` | {count} kill \| {count} kills |
-| `damage` | {count} damage |
-| `damage_title` | Damage |
-| `kills_title` | Kills |
-| `full_buy` | Full buy |
-| `force_buy` | Force buy |
-| `eco` | Eco |
-| `equipment` | Equipment |
-| `loss_bonus` | Loss bonus |
-| `team_money` | Team money |
-| `maps_won` | Maps won |
-| `round_history` | Round history |
-| `k`, `d`, `a`, `adr` | K, D, A, ADR |
-| `tournament.round_labels.round` | Round {number} |
-| `tournament.round_labels.wb_round` | WB Round {number} |
-| `tournament.round_labels.lb_round` | LB Round {number} |
-| `tournament.round_labels.opening_round` | Opening Round |
-| `tournament.round_labels.wb_opening_round` | WB Opening Round |
-| `tournament.round_labels.quarter_finals` | Quarter Finals |
-| `tournament.round_labels.wb_quarter_finals` | WB Quarter Finals |
-| `tournament.round_labels.semi_finals` | Semi Finals |
-| `tournament.round_labels.wb_semi_finals` | WB Semi Finals |
-| `tournament.round_labels.final` | Final |
-| `tournament.round_labels.wb_final` | WB Final |
-| `tournament.round_labels.grand_final` | Grand Final |
-| `tournament.round_labels.lb_final` | LB Final |
+
+| Key                                         | English                                       |
+| ------------------------------------------- | --------------------------------------------- |
+| `round_of`                                  | Round {n} of {total}                          |
+| `ot_round`                                  | OT {ot}, round {n}                            |
+| `map_of`                                    | Map {n} of {total}                            |
+| `final`                                     | Final                                         |
+| `pause`                                     | Pause                                         |
+| `timeouts_left`                             | {count} timeout left \| {count} timeouts left |
+| `best_of`                                   | Best of {n}                                   |
+| `map_n`                                     | Map {n}                                       |
+| `series_tied`                               | Series tied {a}–{b}                           |
+| `series_leads`                              | {team} leads {a}–{b}                          |
+| `series_wins`                               | {team} wins the series {a}–{b}                |
+| `picked_by`                                 | Picked by                                     |
+| `decider_map`                               | Decider map                                   |
+| `live`                                      | Live                                          |
+| `finished`                                  | Finished                                      |
+| `decider`                                   | Decider                                       |
+| `presented_by`                              | Presented by                                  |
+| `timeout`                                   | Timeout                                       |
+| `left`                                      | {count} left                                  |
+| `technical_pause`                           | Technical pause                               |
+| `match_paused`                              | Match paused                                  |
+| `halftime`                                  | Halftime                                      |
+| `teams_switch`                              | Teams switch sides                            |
+| `warmup`                                    | Warmup                                        |
+| `starts_soon`                               | Match starts soon                             |
+| `planting`                                  | {player} is planting                          |
+| `bomb_planted`                              | Bomb planted                                  |
+| `defusing`                                  | {player} is defusing                          |
+| `defusing_kit`                              | {player} is defusing with a kit               |
+| `in_time`                                   | In time                                       |
+| `too_late`                                  | Too late                                      |
+| `wins_round`                                | {team} wins the round                         |
+| `team_eliminated`                           | Team eliminated                               |
+| `bomb_detonated`                            | Bomb detonated                                |
+| `bomb_defused`                              | Bomb defused                                  |
+| `time_ran_out`                              | Time ran out                                  |
+| `round_mvp`                                 | Round MVP                                     |
+| `defused_bomb`                              | Defused the bomb                              |
+| `planted_bomb`                              | Planted the bomb                              |
+| `kills`                                     | {count} kill \| {count} kills                 |
+| `damage`                                    | {count} damage                                |
+| `damage_title`                              | Damage                                        |
+| `kills_title`                               | Kills                                         |
+| `full_buy`                                  | Full buy                                      |
+| `force_buy`                                 | Force buy                                     |
+| `eco`                                       | Eco                                           |
+| `equipment`                                 | Equipment                                     |
+| `loss_bonus`                                | Loss bonus                                    |
+| `team_money`                                | Team money                                    |
+| `maps_won`                                  | Maps won                                      |
+| `round_history`                             | Round history                                 |
+| `k`, `d`, `a`, `adr`                        | K, D, A, ADR                                  |
+| `tournament.round_labels.round`             | Round {number}                                |
+| `tournament.round_labels.wb_round`          | WB Round {number}                             |
+| `tournament.round_labels.lb_round`          | LB Round {number}                             |
+| `tournament.round_labels.opening_round`     | Opening Round                                 |
+| `tournament.round_labels.wb_opening_round`  | WB Opening Round                              |
+| `tournament.round_labels.quarter_finals`    | Quarter Finals                                |
+| `tournament.round_labels.wb_quarter_finals` | WB Quarter Finals                             |
+| `tournament.round_labels.semi_finals`       | Semi Finals                                   |
+| `tournament.round_labels.wb_semi_finals`    | WB Semi Finals                                |
+| `tournament.round_labels.final`             | Final                                         |
+| `tournament.round_labels.wb_final`          | WB Final                                      |
+| `tournament.round_labels.grand_final`       | Grand Final                                   |
+| `tournament.round_labels.lb_final`          | LB Final                                      |
+
 :::
 
 A tournament stage has no words of its own to write: draw it in the HUD's language, with the English name where the language has none, with
@@ -364,37 +366,43 @@ A piece a variant doesn't draw is drawn by the streamer, in the first free spot.
 
 These are the names a HUD can read. The left and right teams are the teams on each side of the HUD; they stay put when the teams change sides, unless the operator presses **Swap sides**.
 
-| Name                                 | Fields                                                                                                                                                                                                                                                                                                                        |
-| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ready`                              | CS2 has sent its first update.                                                                                                                                                                                                                                                                                                |
-| `swapped`                            | The operator swapped the sides.                                                                                                                                                                                                                                                                                               |
-| `match`                              | The series: `id`, `event`, `stage` (of the tournament, in English), `stage_key` and `stage_params` (the same for `t()`), `best_of`, `wins_needed`, `number` (of the map being played), `map_count`, `leader` (`left`, `right` or empty), `leader_name`, `leader_wins`, `other_wins`, `decided`, `maps`                        |
-| `match.maps`                         | `name`, `label`, `number`, `state` (`finished`, `live`, `upcoming`), `current`, `decider`, `picked_by`, `picked_by_name`, `picked_by_logo`, `winner`, `winner_name`, `left_score`, `right_score`                                                                                                                              |
-| `map`                                | `name`, `label`, `mode`, `phase` (`warmup`, `live`, `intermission`, `gameover`), `overtime`                                                                                                                                                                                                                                   |
-| `round`                              | `number`, `max`, `phase` (`freezetime`, `live`, `over`), `since` (seconds in that phase; about 1000 when the HUD did not see the phase begin), `live`, `freezetime`, `over`, `pistol`, `last_of_half`, `frozen` (nobody can move), `halftime`                                                                                 |
-| `clock`                              | `text`, `seconds`, `phase`, `low` (ten seconds or less), `paused`, `shown`                                                                                                                                                                                                                                                    |
-| `left`, `right`, `ct_team`, `t_team` | A [team](#team)                                                                                                                                                                                                                                                                                                               |
-| `observed`                           | The [player](#player) being watched, or nothing                                                                                                                                                                                                                                                                               |
-| `bomb`                               | `state` (`carried`, `dropped`, `planting`, `planted`, `defusing`, `defused`, `exploded`), `player`, `player_name`, `planted`, `planting`, `defusing`, `defused`, `exploded`, `dropped`, `seconds`, `timer_known`, `total`, `left` (0 to 1), `low`, `action_seconds`, `action_total`, `action_done` (0 to 1), `kit`, `in_time` |
-| `rounds`                             | One per round of regulation, or of the overtime being played: `number`, `played`, `current`, `new_half`, `winner` (`left` or `right`), `side` (`CT` or `T`), `reason` (`elimination`, `bomb`, `defuse` or `time`)                                                                                                             |
-| `timeout`                            | `active`, `team`, `side`, `name`, `seconds`, `text`, `remaining`                                                                                                                                                                                                                                                              |
-| `pause`                              | `active`: a technical pause                                                                                                                                                                                                                                                                                                   |
-| `round_end`                          | `active` (while cs2 shows the round over; through the next freezetime the round stays here with `active` false, so its MVP can stay up), `winner`, `side`, `name`, `reason`, `star` (the round's MVP, a player), `star_why` (`defused`, `planted`, `kills` or `damage`)                                                       |
-| `match_end`                          | `active` (from 3 seconds after the last round, so its last kill is seen), `winner`, `side`, `name`, `series_over`, `left_wins`, `right_wins`, `draw`                                                                                                                                                                          |
-| `clutch`                             | `active`, `team`, `player`, `player_name`, `versus`, `star`                                                                                                                                                                                                                                                                   |
-| `radar`                              | What `<radar>` draws: `map`, `image`, `players`, `grenades`, `bomb`, and `blasting` while a bomb's blast plays                                                                                                                                                                                                                |
-| `camera`                             | `on`, `steamid`                                                                                                                                                                                                                                                                                                               |
-| `sponsor`                            | `on`, `image` (the one shown now), `images`                                                                                                                                                                                                                                                                                   |
+| Name                                 | Fields                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ready`                              | CS2 has sent its first update.                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| `swapped`                            | The operator swapped the sides.                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| `match`                              | The series: `id`, `event`, `event_logo` with `event_wordmark` (a wide one, which has the name in it) and `event_logo_width` (at a height of 44, or of 28 for a wordmark), `stage` (of the tournament, in English), `stage_key` and `stage_params` (the same for `t()`), `best_of`, `wins_needed`, `number` (of the map being played), `map_count`, `leader` (`left`, `right` or empty), `leader_name`, `leader_wins`, `other_wins`, `decided`, `maps` |
+| `match.maps`                         | `name`, `label`, `number`, `state` (`finished`, `live`, `upcoming`), `current`, `decider`, `picked_by`, `picked_by_name`, `picked_by_logo`, `winner`, `winner_name`, `left_score`, `right_score`                                                                                                                                                                                                                                                      |
+| `map`                                | `name`, `label`, `mode`, `phase` (`warmup`, `live`, `intermission`, `gameover`), `overtime`                                                                                                                                                                                                                                                                                                                                                           |
+| `round`                              | `number`, `max`, `phase` (`freezetime`, `live`, `over`), `since` (seconds in that phase; about 1000 when the HUD did not see the phase begin), `live`, `freezetime`, `over`, `pistol`, `last_of_half`, `frozen` (nobody can move), `halftime`                                                                                                                                                                                                         |
+| `clock`                              | `text`, `seconds`, `phase`, `low` (ten seconds or less), `paused`, `shown`                                                                                                                                                                                                                                                                                                                                                                            |
+| `left`, `right`, `ct_team`, `t_team` | A [team](#team)                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| `observed`                           | The [player](#player) being watched, or nothing                                                                                                                                                                                                                                                                                                                                                                                                       |
+| `bomb`                               | `state` (`carried`, `dropped`, `planting`, `planted`, `defusing`, `defused`, `exploded`), `player`, `player_name`, `planted`, `planting`, `defusing`, `defused`, `exploded`, `dropped`, `seconds`, `timer_known`, `total`, `left` (0 to 1), `low`, `action_seconds`, `action_total`, `action_done` (0 to 1), `kit`, `in_time`                                                                                                                         |
+| `rounds`                             | One per round of regulation, or of the overtime being played: `number`, `played`, `current`, `new_half`, `winner` (`left` or `right`), `side` (`CT` or `T`), `reason` (`elimination`, `bomb`, `defuse` or `time`)                                                                                                                                                                                                                                     |
+| `timeout`                            | `active`, `team`, `side`, `name`, `seconds`, `text`, `remaining`                                                                                                                                                                                                                                                                                                                                                                                      |
+| `pause`                              | `active`: a technical pause                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| `round_end`                          | `active` (while cs2 shows the round over; through the next freezetime the round stays here with `active` false, so its MVP can stay up), `winner`, `side`, `name`, `reason`, `star` (the round's MVP, a player), `star_why` (`defused`, `planted`, `kills` or `damage`)                                                                                                                                                                               |
+| `match_end`                          | `active` (from 3 seconds after the last round, so its last kill is seen), `winner`, `side`, `name`, `series_over`, `left_wins`, `right_wins`, `draw`                                                                                                                                                                                                                                                                                                  |
+| `clutch`                             | `active`, `team`, `player`, `player_name`, `versus`, `star`                                                                                                                                                                                                                                                                                                                                                                                           |
+| `radar`                              | What `<radar>` draws: `map`, `image`, `players`, `grenades`, `bomb`, and `blasting` while a bomb's blast plays                                                                                                                                                                                                                                                                                                                                        |
+| `camera`                             | `on`, `steamid`                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| `sponsor`                            | `on`, `image` (the one whose turn it is), `images`                                                                                                                                                                                                                                                                                                                                                                                                    |
+| `brand`                              | The stream's logo and sponsors where the 5Stack HUD has them, each a [mark](#mark): `spots` (under the radar, up to two), `alone` (there is one), `warmup`, `warmup_alone`, `row` with `row_standard` and `row_wording`, `corner` (the map's end and the round's MVP)                                                                                                                                                                                 |
+| `theme`                              | The corners of the stream's theme in pixels: `corner`, `inner`, `tab`, `small`, `chip`, `map`, `map_inner`; and `light`, for a light theme                                                                                                                                                                                                                                                                                                            |
 
 ### team
 
-`at` (`left` or `right`), `side` (`CT` or `T`), `is_ct`, `is_t`, `name`, `short_name`, `initials`, `logo`, `score`, `series_wins`, `series` (one true or false per map needed), `timeouts`, `losses`, `loss_bonus`, `money`, `equip_value`, `buy` (`full`, `force` or `eco`), `buy_label`, `utility` (`smokes`, `flashes`, `hes`, `fires`, `decoys`, `total`, `percent`), `alive`, `health`, `won_round`, `match_point`, `map_point`, `players`.
+`at` (`left` or `right`), `side` (`CT` or `T`), `is_ct`, `is_t`, `name`, `short_name`, `initials`, `logo`, `color` (its own, as `#rrggbb`, or empty when scores have the sides' colors), `score`, `series_wins`, `series` (one true or false per map needed), `timeouts`, `losses`, `loss_bonus`, `money`, `equip_value`, `buy` (`full`, `force` or `eco`), `buy_label`, `utility` (`smokes`, `flashes`, `hes`, `fires`, `decoys`, `total`, `percent`), `alive`, `health`, `won_round`, `match_point`, `map_point`, `players`.
 
 ### player
 
 `steamid`, `name`, `country`, `avatar`, `photo`, `photo_kind` (`roster`, a cut-out that stands on the bottom edge; `avatar`, a square; or `none`), `camera` (their camera's picture, when it is on), `initials`, `at`, `side`, `is_ct`, `is_t`, `key` (the observer key), `observed`, `alive`, `health`, `low`, `armor`, `helmet`, `kit`, `bomb`, `c4_health` (the health a planted bomb would leave them if it went off now), `flashed`, `smoked`, `burning`, `money`, `equip_value`, `round_kills`, `round_headshots`, `round_damage`, `kills`, `assists`, `deaths`, `kd`, `adr`, `mvps`, `score`, `weapon` (in hand), `primary`, `secondary`, `best` (the primary, else the pistol), `grenades`, `taser`.
 
 A weapon has `name`, `label`, `icon`, `slot` (`primary`, `secondary`, `knife`, `grenade`, `bomb` or `other`), `active`, `reloading`, `reload` (how far the reload is, 0 to 100), `seated` (the new magazine is in), `silent` (a reload slow enough to make no sound), `lost` (the rounds thrown away with the old magazine), `has_ammo`, `clip`, `clip_max`, `reserve`, `low` and `count` (grenades of a kind are one entry).
+
+### mark
+
+`id`, `name`, `image`, `aspect` (its width over its height), `wording` (the line over it, empty for none), `standard` (the line is `t('presented_by')`), `own` (it is the stream's logo, not a sponsor).
 
 ## Checking a HUD
 

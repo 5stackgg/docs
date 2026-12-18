@@ -149,6 +149,43 @@ the GPU itself, with no browser. Admins can add more:
 - **Make default** picks the HUD every new stream and demo playback starts
   with. Streamers can still switch per stream from the Control Room.
 
+### Themes, your logo and sponsors
+
+The 5Stack HUD and every [Studio](#control-room) scene share one look. Set the
+panel's under **Settings → Application → Broadcast HUDs**:
+
+- **Overlay themes**: six are built in (**5Stack**, **Classic**, **Graphite**,
+  **Paper**, **Arena** and **Ice**). **New Theme** makes your own: seven colors,
+  a font, how round the corners are and how see-through the panels are, with the
+  in-game HUD and the Studio scoreboard drawn beside it as you change them.
+  **Make default** picks the one the whole panel uses. A built-in theme stays as
+  it is: saving a changed one makes a new theme.
+- **Logo & sponsors**: your own logo, and up to 12 sponsors next to 5Stack. Each
+  has its own wording, such as "Presented by" or "Powered by", or none. Left
+  alone, the wording follows the HUD's language.
+
+Sponsors show in one of three layouts:
+
+| Layout           | What viewers see                                                                                                    |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------- |
+| **Main sponsor** | The first sponsor always shows. The others are partners: they take turns beside it, or stand side by side in a row. |
+| **Take turns**   | Your logo and every sponsor, one at a time.                                                                         |
+| **Side by side** | Your logo stays, with the sponsors beside it. Warmup and the Studio scenes show up to five in a row.                |
+
+**More options** has how long each one stays and which screens show sponsors.
+5Stack is a sponsor until you turn it off with the switch in its row.
+
+A tournament can have a look of its own under **Manage tournament → Broadcast
+look**: it starts from the panel's and can change the theme, the name on the
+HUD, the logo, the accent and the sponsors, and show the score in each team's
+color, taken from its logo. **Use Panel Default** goes back. Organizers set
+their own tournament's, admins any.
+
+Studio scenes change at once. A stream that is running takes a new look when the
+next round starts. An imported HUD keeps its own colors and font; a 5Stack HUD
+file can show the sponsors itself, see
+[Make a HUD](/advanced/game-streaming/make-a-hud#the-data).
+
 ### When a HUD can't draw
 
 - A 5Stack HUD file that leaves out a part, such as the scoreboard, the player

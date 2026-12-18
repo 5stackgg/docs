@@ -349,6 +349,7 @@ export default defineConfig({
               base: "/servers/dedicated-servers",
               link: "/",
               items: [
+                { text: "Plain Servers", link: "/plain-servers" },
                 { text: "Community Servers", link: "/community-servers" },
                 { text: "Player Management", link: "/player-management" },
                 { text: "Restricted Servers", link: "/access" },
