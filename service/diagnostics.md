@@ -27,4 +27,6 @@ In the panel, open **Settings → System → Diagnostics** and turn off
 5stack diagnostics off
 ```
 
-While it is off, nothing is sent, and requests for a debug bundle are refused.
+While it is off, no crash reports or logs are sent, and requests for a debug
+bundle are refused. Your server still checks in with 5Stack; see
+[What 5Stack Receives](/service/what-5stack-receives).

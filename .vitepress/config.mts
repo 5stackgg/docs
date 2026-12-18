@@ -251,6 +251,7 @@ export default defineConfig({
             { text: "The 5stack Command", link: "/command" },
             { text: "Command Reference", link: "/cli" },
             { text: "Diagnostics", link: "/diagnostics" },
+            { text: "What 5Stack Receives", link: "/what-5stack-receives" },
           ],
         },
         {
