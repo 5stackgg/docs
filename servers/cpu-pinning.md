@@ -8,7 +8,7 @@ Turn it on in **Settings → Application → Server settings**. The same page sh
 
 ## How many servers fit
 
-Each pinned server takes one full core and 3 GB of memory. One core and 1 GB stay with the system, and a [GPU node](/servers/gpu-nodes/) keeps another 8 GB free for streams. A node that also runs the panel fits a few less.
+Each pinned server takes one full core and 3 GB of memory, or whatever you [set](#memory). One core and 1 GB stay with the system, and a [GPU node](/servers/gpu-nodes/) keeps another 8 GB free for streams. A node that also runs the panel fits a few less.
 
 | CPU                  | Memory | Pinning off | Pinning on |
 | -------------------- | ------ | ----------- | ---------- |
@@ -17,9 +17,21 @@ Each pinned server takes one full core and 3 GB of memory. One core and 1 GB sta
 | 8 cores, 16 threads  | 64 GB  | 14          | 7          |
 | 16 cores, 32 threads | 64 GB  | 20          | 15         |
 
-If a server gets close to 3 GB, 5Stack raises its memory while it runs, up to 6 GB, as long as the node has some left. This needs Kubernetes 1.34 or newer on the node.
+The table uses 3 GB for each server.
 
 Dedicated servers take a core too. When every core is taken, the next match waits for a server to free up. A dedicated server still starts, but without a core of its own.
+
+## Memory
+
+Every game server starts with 3 GB of memory. Change it for match servers in **Settings → Application → Server settings**, and for a public server on its own settings page, for example a 32-player server with plugins. Leave the field empty to keep 3 GB. Only administrators can change it. A public server restarts when you save a new amount.
+
+With pinning on, that amount is also the server's limit. If a server gets close to it, 5Stack raises it 1 GB at a time while the server runs, up to double what it started with, as long as the node has memory left. This needs Kubernetes 1.34 or newer on the node. A server that's already running keeps the amount it started with until it restarts. With pinning off, servers have no memory limit, and the memory fields are hidden.
+
+The bell tells administrators when:
+
+- a server came close to its memory, so 5Stack raised it. Raise the amount it starts with so it doesn't happen again.
+- a server is close to its limit and can't be given more.
+- a server ran out of memory and was stopped.
 
 ## Why a full core
 
