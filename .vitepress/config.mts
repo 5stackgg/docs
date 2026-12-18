@@ -152,6 +152,7 @@ export default defineConfig({
             { text: "Notifications", link: "/notifications" },
             { text: "Getting Around", link: "/navigation" },
             { text: "Voice Chat", link: "/voice-chat" },
+            { text: "TeamSpeak on a LAN", link: "/teamspeak" },
             { text: "Steam Presence", link: "/steam-presence" },
             { text: "Moderation & Sanctions", link: "/moderation" },
             { text: "News", link: "/news" },
