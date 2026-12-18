@@ -14,9 +14,11 @@ addresses, email addresses, chat and player names.
 ## Debug bundles
 
 A full debug bundle, with the same kind of state the
-[debug script](/common-issues/debug-script) collects, is sent only when 5Stack
-support asks for one while helping you. Player data is removed from it the same
-way.
+[debug script](/common-issues/debug-script) collects, is sent when 5Stack
+support asks for one while helping you, or when you send one yourself: on a
+claimed panel, press **Make a Bundle** on the Logs page of the
+[browser console](/service/console#tools), then **Send to 5Stack**, at most 3 an
+hour. Player data is removed from it the same way.
 
 ## Turn it off
 
@@ -27,6 +29,6 @@ In the panel, open **Settings → System → Diagnostics** and turn off
 5stack diagnostics off
 ```
 
-While it is off, no crash reports or logs are sent, and requests for a debug
-bundle are refused. Your server still checks in with 5Stack; see
+While it is off, no crash reports or logs are sent, and no debug bundle goes
+out, whether support asks or you press **Send to 5Stack**. Your server still checks in with 5Stack; see
 [What 5Stack Receives](/service/what-5stack-receives).

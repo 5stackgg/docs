@@ -225,6 +225,8 @@ Manage where servers run:
 - Create, edit, and delete regions.
 - Per region: **Use Steam Relay** (hide your real server IP, see
   [Steam Datagram Relay](/servers/steam-relay)) and **LAN** mode.
+- A LAN region can run a [TeamSpeak server](/features/teamspeak) for its
+  matches.
 - See available vs. total servers per region at a glance.
 
 A dedicated server on a node follows its node's region and address when they
