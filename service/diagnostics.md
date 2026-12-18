@@ -14,9 +14,10 @@ addresses, email addresses, chat and player names.
 ## Debug bundles
 
 A full debug bundle, with the same kind of state the
-[debug script](/common-issues/debug-script) collects, is sent only when 5Stack
-support asks for one while helping you. Player data is removed from it the same
-way.
+[debug script](/common-issues/debug-script) collects, is sent when 5Stack
+support asks for one while helping you, or when you send one yourself with
+**Make a Bundle** in the [browser console](/service/console#tools), at most 3 an
+hour. Player data is removed from it the same way.
 
 ## Turn it off
 

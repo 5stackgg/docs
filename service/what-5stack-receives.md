@@ -22,13 +22,13 @@ These are sent whether or not crash reports are on.
 
 [Crash reports](/service/diagnostics) are on by default.
 
-| What                | Details                                                                                                                                                           |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Crash reports       | When a panel service crashes or restarts: which one, why, its recent events and up to 200 log lines from before the crash. Repeats are only counted.              |
-| Game node details   | When a node becomes unhealthy: the state of Tailscale and k3s, and the last 15 lines of its system log.                                                           |
-| Game server crashes | A list of the CS2 crash reports on your servers: when, why and how big.                                                                                           |
-| Debug bundles       | Only when 5Stack support asks while helping you: your nodes, the panel's pods and events, and recent logs from the api, hasura, web, game node connector and DNS. |
-| Crash dumps         | Only when 5Stack support asks for one game server crash: its files. The memory dump of the game server is sent as it is.                                          |
+| What                | Details                                                                                                                                                                                                                                                         |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Crash reports       | When a panel service crashes or restarts: which one, why, its recent events and up to 200 log lines from before the crash. Repeats are only counted.                                                                                                            |
+| Game node details   | When a node becomes unhealthy: the state of Tailscale and k3s, and the last 15 lines of its system log.                                                                                                                                                         |
+| Game server crashes | A list of the CS2 crash reports on your servers: when, why and how big.                                                                                                                                                                                         |
+| Debug bundles       | When 5Stack support asks while helping you, or when you send one from the [browser console](/service/console#tools): your nodes with their CPU and memory, the panel's pods and events, and recent logs from the api, hasura, web, game node connector and DNS. |
+| Crash dumps         | Only when 5Stack support asks for one game server crash: its files. The memory dump of the game server is sent as it is.                                                                                                                                        |
 
 Before a report leaves your server, secrets and player data are removed:
 passwords, keys and tokens, Steam IDs, player names from game logs, chat, email
