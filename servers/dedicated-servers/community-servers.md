@@ -26,21 +26,23 @@ shows depends on who is looking:
 - Anyone below **Moderator**, signed in or not, gets the public view: the
   server's address and a **Join** button, its stats and its leaderboard.
 - **Moderators** and above get the management view, with tabs.
+- The server's [managers](/features/admin/servers#server-managers) get every tab
+  of their own server, whatever their role.
 
 The header carries the server's status, region, type and address. The status
 reads **Connected**, **No RCON** or **Disconnected**. A Ranked server whose plugin
 is behind reads **Version Mismatch**, and one that is
 [hibernating](/servers/dedicated-servers/#hibernation) reads **Hibernating**.
-Administrators get the **Enabled** switch, and a **Files** button on a server that
-runs on a game server node.
+Administrators and the server's managers get the **Enabled** switch, and a
+**Files** button on a server that runs on a game server node.
 
-| Tab          | Who sees it                                  | What it holds                                                                         |
-| ------------ | -------------------------------------------- | ------------------------------------------------------------------------------------- |
-| **Overview** | Community servers only                       | The same stats and leaderboard the public sees. A community server opens on this tab. |
-| **Players**  | Moderator and above                          | The live roster with kick and sanction actions, then **Recent Players**               |
-| **Console**  | Moderator and above                          | An RCON console, the same one the match admin bar uses                                |
-| **Logs**     | Match organizer and above, node servers only | The server's live console output                                                      |
-| **Settings** | Administrator                                | Everything below                                                                      |
+| Tab          | Who sees it                                                             | What it holds                                                                         |
+| ------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| **Overview** | Community servers only                                                  | The same stats and leaderboard the public sees. A community server opens on this tab. |
+| **Players**  | Moderator and above, and the server's managers                          | The live roster with kick and sanction actions, then **Recent Players**               |
+| **Console**  | Moderator and above, and the server's managers                          | An RCON console, the same one the match admin bar uses                                |
+| **Logs**     | Match organizer and above, and the server's managers. Node servers only | The server's live console output                                                      |
+| **Settings** | Administrator, and the server's managers                                | Everything below                                                                      |
 
 ### Players
 
@@ -52,6 +54,9 @@ player's IP, and joins and leaves show up within seconds. Without it, the roster
 refreshes every 30 seconds and no history is recorded. An amber warning
 icon beside the refresh button says why when the plugin is not reporting.
 
+A manager gets the roster with the kick button only: no sanction button, no
+IPs, and no search by IP in **Recent Players**.
+
 **Recent Players** below it lists everyone who played in the last **24H** or
 **7D**, searchable by name, Steam ID or IP. An IP shared with another player is
 highlighted, and its tooltip names the other accounts seen on it now or in the
@@ -62,21 +67,25 @@ Sanctions from this tab go through the same flow as everywhere else. See
 
 ## Settings
 
-The **Settings** tab is administrator-only. Its sections are grouped down the
-left side (a dropdown on a phone):
+The **Settings** tab is for administrators and the server's managers. Its
+sections are grouped down the left side (a dropdown on a phone):
 
-| Group            | Section               | What it does                                                                                             |
-| ---------------- | --------------------- | -------------------------------------------------------------------------------------------------------- |
-| Server           | **General**           | The server form: where it runs, what it plays, its name, RCON password, connect password and max players |
-| Community Server | **Map Rotation**      | The maps it cycles through. [Map Rotation](./map-rotation)                                               |
-| Community Server | **Plugins**           | Switch game plugins on or off for this server only, and configure them. [Below](#plugins)                |
-| Community Server | **Access**            | Restrict who can join. [Restricted Servers](./access)                                                    |
-| Community Server | **Player Management** | Plugin status, and install steps on an external server. [Player Management](./player-management)         |
-|                  | **Delete Server**     | Removes it from 5Stack. A server on a game server node is shut down too                                  |
+| Group            | Section               | What it does                                                                                                 |
+| ---------------- | --------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Server           | **General**           | The server form: where it runs, what it plays, its name, RCON password, connect password and max players     |
+| Server           | **Managers**          | Players who run this server without a staff role. [Server managers](/features/admin/servers#server-managers) |
+| Community Server | **Map Rotation**      | The maps it cycles through. [Map Rotation](./map-rotation)                                                   |
+| Community Server | **Plugins**           | Switch game plugins on or off for this server only, and configure them. [Below](#plugins)                    |
+| Community Server | **Access**            | Restrict who can join. [Restricted Servers](./access)                                                        |
+| Community Server | **Player Management** | Plugin status, and install steps on an external server. [Player Management](./player-management)             |
+|                  | **Delete Server**     | Removes it from 5Stack. A server on a game server node is shut down too                                      |
 
 **Map Rotation** and **Plugins** only appear for a server on a
 [game server node](/servers/game-server-nodes/dedicated-servers). An external
 server gets **Access** and **Player Management**.
+
+A manager does not get **Player Management** or **Delete Server**, and their
+**General** leaves out where the server runs and its RCON password.
 
 ### Saving
 

@@ -53,6 +53,8 @@ Sections only list what's there for you:
   (administrators always see it).
 - **Public Servers** shows once a server is listed for players; moderators
   always see it.
+- **My Servers** joins **Practice** for players who
+  [manage a dedicated server](/features/admin/servers#server-managers).
 - **Scrim Finder** shows when it's enabled.
 - **Coach** shows once you're signed in.
 - On a [Community Edition](/community-edition) panel, **League**, **Scrim Finder**

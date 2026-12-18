@@ -17,6 +17,7 @@ A player gets in if any one of these lets them in:
 | Rule                     | Who it covers                                                                                                                        |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
 | **Moderators and above** | Always, so a restricted server can still be moderated                                                                                |
+| **Managers**             | Always, on the server they [manage](/features/admin/servers#server-managers)                                                         |
 | **Minimum Role**         | Everyone at or above the role you pick. **No role rule** turns it off                                                                |
 | **Players**              | Players you add by name. They can always join                                                                                        |
 | **Events**               | Members of the events you add, **only while the event is live**: from its start until its end, or indefinitely if it has no end date |
