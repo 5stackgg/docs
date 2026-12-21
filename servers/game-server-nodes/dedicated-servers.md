@@ -26,6 +26,10 @@ list shows each node's ports and capacity, and greys out the ones that cannot
 take a server, with the reason: disabled, offline, updating CS2, the game not
 installed, or no free server slots.
 
+A CS2 server on a node also gets **Runs with**: **5Stack plugin**, or
+**RCON only** for a Ranked Server with no plugin. See
+[Running Without the Plugin](./rcon-only).
+
 ### What It Plays
 
 Choose one of:

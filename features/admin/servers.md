@@ -133,6 +133,9 @@ game-server plugin, there's nothing to babysit. When you need stability instead:
   the node yet.
 - A failed update is marked **Update failed**, with its logs, and
   administrators are notified.
+- **RCON only**: when a CS2 update breaks the plugin, a node's Ranked matches
+  run without it, over RCON. Set it for every node, one node or one dedicated
+  server. See [Running Without the Plugin](/servers/game-server-nodes/rcon-only).
 
 Both pins are set in the **CS2** section of the node's inspector on the Game
 Server Nodes page, whose table shows each node's build in its **CS2** column.
@@ -195,13 +198,14 @@ Move them to another node first.
 Administrators are notified, in the panel and on the Discord support webhook,
 when:
 
-| Notification                           | When                                                                                                           |
-| -------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| **Game Server Node Offline**           | A node has not checked in for 90 seconds, and was enabled for matches, GPU work or an enabled dedicated server |
-| **Game Server Node Online**            | It comes back, with how long it was down. Only after an Offline alert                                          |
-| **Region Offline** / **Region Online** | Every node in a region is down, and when one comes back                                                        |
-| **Dedicated Server Offline**           | A dedicated server running the match or practice plugin stops checking in                                      |
-| **Dedicated Server RCON Error**        | A dedicated server's RCON can't be reached                                                                     |
+| Notification                           | When                                                                                                                                           |
+| -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Game Server Node Offline**           | A node has not checked in for 90 seconds, and was enabled for matches, GPU work or an enabled dedicated server                                 |
+| **Game Server Node Online**            | It comes back, with how long it was down. Only after an Offline alert                                                                          |
+| **Region Offline** / **Region Online** | Every node in a region is down, and when one comes back                                                                                        |
+| **Dedicated Server Offline**           | A dedicated server running the match or practice plugin stops checking in                                                                      |
+| **Dedicated Server RCON Error**        | A dedicated server's RCON can't be reached                                                                                                     |
+| **Dedicated Server Failed to Boot**    | A dedicated server switched to or from [RCON only](/servers/game-server-nodes/rcon-only) failed to boot 3 times in a row. Clears once it boots |
 
 Disabled servers are never reported, and a server that is restarting or being
 rebuilt gets 5 minutes before it counts as down.

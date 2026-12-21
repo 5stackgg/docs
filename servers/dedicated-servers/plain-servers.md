@@ -7,6 +7,10 @@ server's own log.
 Use one when you can't install plugins, such as on a rented server, or when you need CS:GO.
 If you can install the plugin, [do](./index.md#the-match-plugin): it does more.
 
+Servers on your game server nodes can run the same way, for example when a CS2 update
+breaks the plugin, and still record their demos. See
+[Running Without the Plugin](/servers/game-server-nodes/rcon-only).
+
 A plain server only plays 5Stack's matches, so it is always a **Ranked server**. Valve modes,
 Practice servers and custom presets need the plugin.
 
