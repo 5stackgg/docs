@@ -52,9 +52,10 @@ place of the 5Stack team call. It shows a seat for each player on your team,
 green once they're in. In a LAN [draft room](/features/draft-lobbies) the same
 card shows from check-in through the veto.
 
-- **Join TeamSpeak** opens TeamSpeak 6 straight into your team's channel. There
-  is no address or password to type. On TeamSpeak 3, press **Join with
-  TeamSpeak 3** under it instead.
+- **Join TeamSpeak** opens TeamSpeak straight into your team's channel. There
+  is no address or password to type. The **Opens in** switch under it picks
+  TeamSpeak 6 or TeamSpeak 3. It's TeamSpeak 6 until you switch it, and that PC
+  remembers your choice.
 - **Press it once per match.** When the match ends, TeamSpeak disconnects you
   ("Your match is over.") and no longer knows you as that player, so the next
   person at a shared PC isn't taken for you. For your next match, press **Join
@@ -63,16 +64,18 @@ card shows from check-in through the veto.
   TeamSpeak** again and you're moved straight back to your channel, without a
   new window.
 - **Not on this PC?** shows when your TeamSpeak is connected on another
-  computer. It opens TeamSpeak on the one you're at, and the other one is
-  disconnected once this one is in. When TeamSpeak is full, the other one is
-  disconnected straight away to make room.
+  computer. It opens TeamSpeak on the one you're at, in the app the
+  **Opens in** switch is on, and the other one is disconnected once this one
+  is in. When TeamSpeak is full, the other one is disconnected straight away
+  to make room.
 - **No TeamSpeak on this PC?** links to the
   [TeamSpeak 6 download](https://www.teamspeak.com/en/downloads/#dl-ts6).
 
 ### TeamSpeak 6 or TeamSpeak 3
 
 The server takes both the **TeamSpeak 6** and the **TeamSpeak 3** app, so the
-event PCs can have either one installed.
+event PCs can have either one installed. On a PC with only TeamSpeak 3, set
+**Opens in** to TeamSpeak 3.
 
 ### What players can do in TeamSpeak
 
