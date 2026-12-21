@@ -9,18 +9,7 @@ stat for their player card. Career is on by default; admins tune it under
 ## Earning XP
 
 Each rated match earns **XP per match** (default 160), plus **Extra XP for a
-win** (default 80), multiplied by the band of the rating the player brought
-into the match (**XP by rating**). A rating below every band earns ×1. A new
-install has no bands, so everyone earns ×1 until an admin adds some. 5stack.gg
-uses these:
-
-| Rating going in | XP multiplier |
-| --------------- | ------------- |
-| Below 5,000     | ×1            |
-| From 5,000      | ×1.5          |
-| From 5,500      | ×2            |
-| From 6,000      | ×3            |
-| From 6,500      | ×4            |
+win** (default 80). Every player earns the same, whatever their rating.
 
 Every **XP per level** (default 1,000) is a level, and every level pays
 **Stacks per level** (default 2,500). A match whose Elo was voided, or one the
@@ -29,8 +18,8 @@ player abandoned, earns nothing.
 Players who were already on the instance when Career arrived were counted from
 their match history, so nobody starts from zero.
 
-- A finished match's page has a **Match Rewards** panel with your lines:
-  **Played**, **Win**, **Rating band** and **XP earned**.
+- A finished match's page has a **Match Rewards** panel with your rating
+  change, the XP you earned (**Played** or **Played + win**) and any Stacks.
 - The top bar shows your level and your Stacks. Only you can see your balance.
 - **Career unlocks** notifies you when a level unlocks an item ("Level 100
   reached: you unlocked Centurion"), and **Career rewards** when an admin gives
@@ -127,10 +116,9 @@ CS2.
 
 - **Career Levels**: the on switch. Turned off, the Career page says "Career
   levels are turned off on this server."
-- **Formula**: **XP per match**, **Extra XP for a win**, **XP per level**,
-  **Stacks per level**, and the **XP by rating** bands (**Add Band**, each with
-  **From rating** and **Multiplier**). **Save Formula** recounts every player's
-  level from their history.
+- **Formula**: **XP per match**, **Extra XP for a win**, **XP per level** and
+  **Stacks per level**. Saving a change recounts every player's level from
+  their history.
 - **Who Sees Career**: the **Minimum role** that sees Career (default User).
   Players below it keep earning XP and Stacks; it's only hidden from them.
 - **Items cost Stacks**: off makes every shop item free and hides Stacks.
