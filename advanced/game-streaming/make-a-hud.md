@@ -134,7 +134,7 @@ A layout is a `<hud>` that holds `<style>`, `<def>` and `<piece>` elements. Comm
 | `text`       | Text, with `{{ }}` in it.                                                                                                                                                      | `roll`                                                                                                                      |
 | `img`        | A picture.                                                                                                                                                                     | `src` (required), `fit`, `pos`, `grayscale`, `fallback`, `crop`                                                             |
 | `icon`       | An SVG icon in the text color.                                                                                                                                                 | `name` (required)                                                                                                           |
-| `bar`        | A meter.                                                                                                                                                                       | `value` (required), `max`, `fill`, `fill-to`, `dir`, `segments`, `seg-gap`, `animate`, `ghost`, `ghost-time`                |
+| `bar`        | A meter.                                                                                                                                                                       | `value` (required), `max`, `solid`, `fill`, `fill-to`, `dir`, `segments`, `seg-gap`, `animate`, `ghost`, `ghost-time`       |
 | `radar`      | The radar, with players, grenades and the bomb.                                                                                                                                | `dot`, `ct`, `t`, `watched`, `ink`, `bomb`, `defused`, `smoke`, `fire`, `grid`, `smooth`, `labels`, `label-weight`, `blast` |
 | `camera`     | A place the camera of the player being watched shows through.                                                                                                                  |                                                                                                                             |
 
@@ -168,9 +168,10 @@ Every node can also have:
 #### bar
 
 - `value` and `max` (100 unless given) are expressions; the bar fills `value / max`.
+- `solid` is another expression on the same scale. The bar is filled up to it and drawn with its `hatch` from there to `value`, so part of a bar can read as at risk. The 5Stack HUD uses `value="p.health" solid="p.c4_health"` for what a planted bomb would take. Without `solid`, a bar's `hatch` stripes everything it fills, not the empty part.
 - `fill` is a color, `fill-to` a second color for a gradient. `dir`: `right` (the default), `left`, `up` or `down`.
 - `segments` splits it into that many blocks, `seg-gap` pixels apart (2 unless given).
-- `animate` moves it to a new value over a [time](#motion). `ghost` leaves a trail in that color when the value drops, which catches up over `ghost-time` (`600ms 250ms out` unless given).
+- `animate` moves it to a new value over a [time](#motion). `ghost` leaves a trail in that color past the value when it drops, which catches up over `ghost-time` (`600ms 250ms out` unless given).
 
 #### radar
 
