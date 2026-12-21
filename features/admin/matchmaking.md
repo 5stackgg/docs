@@ -21,6 +21,8 @@ Under **Settings → Application → Matchmaking**:
 - **Match types**: turn matchmaking on or off for **Competitive**, **Wingman**,
   **Duel**, and **Rush** individually. Only enabled types appear on the Play
   page.
+- **CS:GO 5v5**: matchmaking on CS:GO servers, with its own ladder and map pool.
+  Off until you turn it on. See [CS:GO](/servers/dedicated-servers/csgo).
 - **Minimum Role Allowed to Join Matchmaking**: from User up to Administrator.
 - **Maximum Acceptable Latency**: players above this ping to a server are
   filtered out when picking the best server for a match. It is also the top of
@@ -88,8 +90,8 @@ The same switch exists per plugin for
 ## Map pools
 
 **Settings → Application → Map Pools** has one pool per match type
-(**Competitive**, **Wingman**, **Duel**, and **Rush**). Edit a pool to choose
-its maps.
+(**Competitive**, **Wingman**, **Duel**, and **Rush**), and one for **CS:GO**.
+Edit a pool to choose its maps.
 
 - **Available Maps** lists every map with whether it is **Active Duty**, which
   modes it is available in, and its workshop ID. **Add New Map** adds an

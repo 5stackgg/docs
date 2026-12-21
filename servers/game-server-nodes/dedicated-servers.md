@@ -11,7 +11,8 @@ The form has five parts.
 
 ### Game
 
-Pick **CS2** or **CS:GO** first. CS:GO servers run Valve presets only.
+Pick **CS2** or **CS:GO** first. A CS:GO server is a Ranked Server, run over RCON, or
+plays a Valve preset. See [CS:GO](/servers/dedicated-servers/csgo).
 
 ### Name
 

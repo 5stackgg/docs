@@ -104,8 +104,8 @@ Its **⋮** menu also has:
   off **Accepting new servers**, or both **Matchmaking** and
   **Practice servers**, first. Enabled nodes install CS2 again when the next
   CS2 update comes out.
-- **Install CS:GO**, for legacy CS:GO servers. It starts right away, with no
-  confirm. Once CS:GO is installed, the inspector gets its own **CS:GO**
+- **Install CS:GO**, to run [CS:GO](/servers/dedicated-servers/csgo) matches and
+  servers. It starts right away, with no confirm. Once CS:GO is installed, the inspector gets its own **CS:GO**
   section with **Update CS:GO**, the **Update log** and **Remove CS:GO**.
 
 The **CS2 build** card at the top of the page shows the current CS2 version and
