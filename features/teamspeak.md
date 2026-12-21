@@ -2,8 +2,9 @@
 
 Teams at a LAN often talk in TeamSpeak. 5Stack can run a TeamSpeak 3 server on
 one of your game server nodes and give every match its own channel for each
-team. Players join from the match page with one button, coaches are muted
-outside tactical timeouts, and a team's channel can be recorded for the
+team. Players can use the TeamSpeak 6 or the TeamSpeak 3 app. They join from
+the match page with one button, coaches are muted outside tactical timeouts,
+and a team's channel can be recorded for the
 [2D and 3D replay](/features/match-replay), the same way as a
 [5Stack call](/features/voice-chat#recorded-team-calls).
 
@@ -51,8 +52,9 @@ place of the 5Stack team call. It shows a seat for each player on your team,
 green once they're in. In a LAN [draft room](/features/draft-lobbies) the same
 card shows from check-in through the veto.
 
-- **Join TeamSpeak** opens TeamSpeak 3 straight into your team's channel. There
-  is no address or password to type.
+- **Join TeamSpeak** opens TeamSpeak 6 straight into your team's channel. There
+  is no address or password to type. On TeamSpeak 3, press **Join with
+  TeamSpeak 3** under it instead.
 - **Press it once per match.** When the match ends, TeamSpeak disconnects you
   ("Your match is over.") and no longer knows you as that player, so the next
   person at a shared PC isn't taken for you. For your next match, press **Join
@@ -65,12 +67,12 @@ card shows from check-in through the veto.
   disconnected once this one is in. When TeamSpeak is full, the other one is
   disconnected straight away to make room.
 - **No TeamSpeak on this PC?** links to the
-  [TeamSpeak 3 download](https://www.teamspeak.com/en/downloads/#dl-ts3).
+  [TeamSpeak 6 download](https://www.teamspeak.com/en/downloads/#dl-ts6).
 
-### Only TeamSpeak 3
+### TeamSpeak 6 or TeamSpeak 3
 
-The server takes **TeamSpeak 3** only. TeamSpeak 5 and 6 apps are turned away,
-so make sure the event PCs have TeamSpeak 3 installed.
+The server takes both the **TeamSpeak 6** and the **TeamSpeak 3** app, so the
+event PCs can have either one installed.
 
 ### What players can do in TeamSpeak
 
