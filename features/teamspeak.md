@@ -2,8 +2,9 @@
 
 Teams at a LAN often talk in TeamSpeak. 5Stack can run a TeamSpeak 3 server on
 one of your game server nodes and give every match its own channel for each
-team. Players join from the match page with one button, coaches are muted
-outside tactical timeouts, and a team's channel can be recorded for the
+team. Players can use the TeamSpeak 6 or the TeamSpeak 3 app. They join from
+the match page with one button, coaches are muted outside tactical timeouts,
+and a team's channel can be recorded for the
 [2D and 3D replay](/features/match-replay), the same way as a
 [5Stack call](/features/voice-chat#recorded-team-calls).
 
@@ -51,8 +52,11 @@ place of the 5Stack team call. It shows a seat for each player on your team,
 green once they're in. In a LAN [draft room](/features/draft-lobbies) the same
 card shows from check-in through the veto.
 
-- **Join TeamSpeak** opens TeamSpeak 3 straight into your team's channel. There
-  is no address or password to type.
+- **Join TeamSpeak** opens TeamSpeak straight into your team's channel. There
+  is no address or password to type. The **Opens in** switch under it picks
+  TeamSpeak 6 or TeamSpeak 3. It's TeamSpeak 6 until you switch it, and this
+  browser remembers your choice. Another browser, or a PC that clears its
+  browser data, starts at TeamSpeak 6 again.
 - **Press it once per match.** When the match ends, TeamSpeak disconnects you
   ("Your match is over.") and no longer knows you as that player, so the next
   person at a shared PC isn't taken for you. For your next match, press **Join
@@ -61,16 +65,19 @@ card shows from check-in through the veto.
   TeamSpeak** again and you're moved straight back to your channel, without a
   new window.
 - **Not on this PC?** shows when your TeamSpeak is connected on another
-  computer. It opens TeamSpeak on the one you're at, and the other one is
-  disconnected once this one is in. When TeamSpeak is full, the other one is
-  disconnected straight away to make room.
+  computer. It opens TeamSpeak on the one you're at, in the app the
+  **Opens in** switch is on, and the other one is disconnected once this one
+  is in. If you're already in your channel, the switch sits under
+  **Not on this PC?**. When TeamSpeak is full, the other one is disconnected
+  straight away to make room.
 - **No TeamSpeak on this PC?** links to the
-  [TeamSpeak 3 download](https://www.teamspeak.com/en/downloads/#dl-ts3).
+  [TeamSpeak 6 download](https://www.teamspeak.com/en/downloads/#dl-ts6).
 
-### Only TeamSpeak 3
+### TeamSpeak 6 or TeamSpeak 3
 
-The server takes **TeamSpeak 3** only. TeamSpeak 5 and 6 apps are turned away,
-so make sure the event PCs have TeamSpeak 3 installed.
+The server takes both the **TeamSpeak 6** and the **TeamSpeak 3** app, so the
+event PCs can have either one installed. On a PC with only TeamSpeak 3, set
+**Opens in** to TeamSpeak 3.
 
 ### What players can do in TeamSpeak
 
