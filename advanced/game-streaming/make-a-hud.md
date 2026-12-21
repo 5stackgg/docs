@@ -134,7 +134,7 @@ A layout is a `<hud>` that holds `<style>`, `<def>` and `<piece>` elements. Comm
 | `text`       | Text, with `{{ }}` in it.                                                                                                                                                      | `roll`                                                                                                                      |
 | `img`        | A picture.                                                                                                                                                                     | `src` (required), `fit`, `pos`, `grayscale`, `fallback`, `crop`                                                             |
 | `icon`       | An SVG icon in the text color.                                                                                                                                                 | `name` (required)                                                                                                           |
-| `bar`        | A meter.                                                                                                                                                                       | `value` (required), `max`, `fill`, `fill-to`, `dir`, `segments`, `seg-gap`, `animate`, `ghost`, `ghost-time`                |
+| `bar`        | A meter.                                                                                                                                                                       | `value` (required), `max`, `solid`, `fill`, `fill-to`, `dir`, `segments`, `seg-gap`, `animate`, `ghost`, `ghost-time`       |
 | `radar`      | The radar, with players, grenades and the bomb.                                                                                                                                | `dot`, `ct`, `t`, `watched`, `ink`, `bomb`, `defused`, `smoke`, `fire`, `grid`, `smooth`, `labels`, `label-weight`, `blast` |
 | `camera`     | A place the camera of the player being watched shows through.                                                                                                                  |                                                                                                                             |
 
@@ -168,9 +168,11 @@ Every node can also have:
 #### bar
 
 - `value` and `max` (100 unless given) are expressions; the bar fills `value / max`.
+- `solid` is an expression on the same scale as `value`. The bar is filled up to `solid` and striped in its `hatch` color from there to `value`. Give it a `hatch`, or that part stays empty. A `solid` above `value` fills to `value`. The 5Stack HUD uses `value="p.health" solid="p.c4_health" hatch="…"`: the stripes are the health a planted bomb would take.
+- A bar's `hatch` stripes only what it fills, never the empty part.
 - `fill` is a color, `fill-to` a second color for a gradient. `dir`: `right` (the default), `left`, `up` or `down`.
 - `segments` splits it into that many blocks, `seg-gap` pixels apart (2 unless given).
-- `animate` moves it to a new value over a [time](#motion). `ghost` leaves a trail in that color when the value drops, which catches up over `ghost-time` (`600ms 250ms out` unless given).
+- `animate` moves it to a new value over a [time](#motion). `ghost` leaves a trail in that color past the value when it drops, which catches up over `ghost-time` (`600ms 250ms out` unless given).
 
 #### radar
 
@@ -207,7 +209,7 @@ A `<style>` takes any of the style attributes. A node's `class` applies them in 
 A time is written `280ms`, `280ms settle` (with an ease), or `600ms 250ms smooth` (start 250 ms later). The eases are `linear`, `out`, `in`, `in-out`, `ease`, `ease-in`, `ease-out`, `settle`, `smooth`, `fold` and `pop`, or your own as `bezier(x1,y1,x2,y2)`.
 
 - `enter` and `exit`: how a node comes and goes: `fade`, `slide-up`, `slide-down`, `slide-left`, `slide-right`, `fold` or `pop`, then a time. A slide can say how far (`slide-up 40 180ms settle`, 24 px unless given), a pop what size it starts from (`pop 1.4 240ms pop`, 0.6 unless given). They all fade too; `fold 240ms fold, fade 180ms 140ms ease` gives the fade its own time.
-- `transition`: opacity, fill, border, text color and scale change over this long.
+- `transition`: opacity, fill, border, hatch, text color and scale change over this long. A `bar` with no `transition` changes its fill and hatch colors over its `animate`.
 - `move`: a node that moves to a new place in its parent gets there over this long.
 - `resize`: a size or place set in pixels changes over this long.
 - `roll` on a `text` rolls each digit that changes straight to its new one (`roll="700ms settle"`, or `roll="true"`).
@@ -235,7 +237,7 @@ A `<def>` is a part you write once and use many times. `params` names what it ta
 
 `{{ }}` goes in text and in any attribute. Expressions are [Jinja](https://jinja.palletsprojects.com/en/stable/templates/#expressions) expressions: names and fields (`left.score`, `colors[p.side]`), numbers and text, `+ - * /`, `~` to join text (`*` multiplies numbers only, so `'x' * 3` is refused), comparisons, `and`, `or`, `not`, `x if y else z`, and slices such as `name[:2]`. There are no statements or loops; `each` and `if` do that.
 
-`if`, `key`, `each`'s `in` and `limit`, and `bar`'s `value`, `max`, `segments` and `seg-gap`, and `radar`'s `dot` and `label-weight` are expressions already, so `if="p.alive"` and `if="{{ p.alive }}"` are the same.
+`if`, `key`, `each`'s `in` and `limit`, and `bar`'s `value`, `max`, `solid`, `segments` and `seg-gap`, and `radar`'s `dot` and `label-weight` are expressions already, so `if="p.alive"` and `if="{{ p.alive }}"` are the same.
 
 The filters are these, and only these:
 
