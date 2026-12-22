@@ -20,6 +20,8 @@ A server on the relay is reached by its Steam ID, for example
 - A server that goes off the relay is reached by its host and port again.
 - A server on a node running [without the plugin](/servers/game-server-nodes/rcon-only)
   gets no relay address, so it is reached by its host and port.
+- A [CS:GO](/servers/dedicated-servers/csgo) server is never on the relay, as CS:GO doesn't
+  support it. Players are given its host and port, so its IP is not hidden.
 
 An external server you put on the relay yourself is handled the same way.
 
