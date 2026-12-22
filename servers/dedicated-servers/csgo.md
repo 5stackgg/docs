@@ -9,15 +9,16 @@ join button on a CS:GO match opens it instead of CS2.
 
 ## Get a server
 
-A CS:GO match can run on any of these:
+A CS:GO match can run on either of these:
 
-| Server                                           | How to set it up                                                                                                                                                                                                                          |
-| ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **On demand**, on one of your nodes              | On **Game Server Nodes**, open the node's **⋮** menu and choose **Install CS:GO**. The node then starts a server for each match, as it does for CS2. If the node is limited to certain match types, **Competitive** has to be one of them |
-| **A server that stays up**, on one of your nodes | Install CS:GO on the node, then create a [dedicated server](/servers/game-server-nodes/dedicated-servers) with **CS:GO** as its game and **Ranked server** as what it plays                                                               |
-| **An external server**                           | [Add it as a plain server](./plain-servers#adding-it) and pick **CS:GO** under **Game**                                                                                                                                                   |
+| Server                              | How to set it up                                                                                                                                                                                                                          |
+| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **On demand**, on one of your nodes | On **Game Server Nodes**, open the node's **⋮** menu and choose **Install CS:GO**. The node then starts a server for each match, as it does for CS2. If the node is limited to certain match types, **Competitive** has to be one of them |
+| **An external server**              | [Add it as a plain server](./plain-servers#adding-it) and pick **CS:GO** under **Game**                                                                                                                                                   |
 
-An external or dedicated server takes matches once its page shows **Connected**.
+An external server takes matches once its page shows **Connected**. A CS:GO
+[dedicated server](/servers/game-server-nodes/dedicated-servers) on one of your nodes runs
+Valve presets only, not matches.
 
 ## Let players join over the internet
 
