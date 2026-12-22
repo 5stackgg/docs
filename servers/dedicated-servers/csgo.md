@@ -57,4 +57,6 @@ mode, and once it has gone live it keeps its game.
 - CS:GO results only move the CS:GO ladder, never a player's CS2 ELO.
 - CS:GO demos aren't analyzed, so there are no highlights, replays or reviews, and the match
   page leaves out the stats that come from them.
+- CS:GO doesn't support [Steam Relay](/servers/steam-relay). In a region that has it on,
+  CS:GO matches still run on your nodes, and players join at the server's own IP.
 - Wingman, Duel, Rush, practice servers and custom game modes need CS2.
