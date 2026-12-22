@@ -16,9 +16,11 @@ updates, GPU rendering work, and the roadmap moving.
 
 ## Does Community Edition have matchmaking, leagues and the Scrim Finder?
 
-Matchmaking works on a LAN only: players can queue when they're on the same
-network as a game server in one of your LAN regions. Online matchmaking, leagues
-and the Scrim Finder aren't included. See
+Your players can queue with everyone on 5stack.gg from your Play page, through
+[the 5Stack queue](/community-edition#the-5stack-queue). Your own matchmaking
+works on a LAN only: players can queue when they're on the same network as a game
+server in one of your LAN regions. Your own online matchmaking, leagues and the
+Scrim Finder aren't included. See
 [Community Edition](/community-edition) for what to use instead.
 
 ## What license is 5Stack under?
