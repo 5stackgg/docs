@@ -154,6 +154,65 @@ while. 5Stack can **bake shaders** ahead of time from the GPU Nodes page so the
 first real render isn't slowed down by compilation. Bake progress and logs are
 shown inline per node.
 
+If the image a bake runs in can't be downloaded, the node's panel shows the
+registry's error while 5Stack tries again. The bake ends after three minutes of
+failures.
+
+### The game-streamer image
+
+Streams, demos, renders and shader bakes run in the game-streamer image, about
+1.2 GB. Turn on **Images kept on GPU nodes** on
+**Settings → Application → Beta features** and every GPU node downloads it ahead of time:
+
+- A new GPU node gets the image before its first job, and every node looks for a
+  new version each hour. The old copy is removed after an update.
+- Downloads wait while a match or a stream runs on the node, and stop while its
+  disk is 80% full or more.
+- A failed download is tried again, with waits growing from 1 to 30 minutes.
+- Jobs start from the copy on the node, so they still run when the registry
+  can't be reached.
+
+The node's panel on the GPU Nodes page shows the image's state under **GPU**,
+with the last download error.
+
+### Registry mirror
+
+If your nodes can't reach `ghcr.io` or `nvcr.io` well, enter your own registry
+under **Settings → Application → Server settings → Registry mirror**. It needs **Images kept on
+GPU nodes** turned on, and applies to every GPU node, including ones you add
+later. Nothing changes in k3s and nothing restarts.
+
+Nodes put the mirror's address in front of the image's path:
+
+| Image | Asked for on the mirror `mirror.example.com` |
+| --- | --- |
+| `ghcr.io/5stackgg/game-streamer:latest` | `mirror.example.com/5stackgg/game-streamer:latest` |
+| `nvcr.io/nvidia/k8s-device-plugin` | `mirror.example.com/nvidia/k8s-device-plugin` |
+
+- The mirror can have a path, such as `mirror.example.com/cache`.
+- It has to use HTTPS with a certificate the nodes trust, and allow downloads
+  without a login.
+- If the mirror fails, or doesn't have an image, the node uses the original
+  registry.
+
+**The licensed image** needs the login 5Stack made for your panel. That login is
+only sent to `images.5stack.gg`, so the licensed image always comes from there
+and never from the mirror.
+
+### Use another image
+
+Two settings on the panel server change which game-streamer image is used:
+
+| Setting | What it does |
+| --- | --- |
+| `GAME_STREAMER_IMAGE` | The full name of the image, `ghcr.io/5stackgg/game-streamer:latest` by default. With your own image, the licensed one is not used. |
+| `GAME_STREAMER_REGISTRY` | The registry the licensed image comes from, `images.5stack.gg` by default. 5Stack's login is for the default only, so another registry has to work without one. |
+
+```bash
+sudo 5stack config set GAME_STREAMER_IMAGE=registry.example.com/my-org/game-streamer:latest \
+  --force --file overlays/config/api-config.env
+```
+
 ## Utility lineup previews
 
 A lineup's [preview clip and stills](/features/utility-library#preview-clips-and-stills)
