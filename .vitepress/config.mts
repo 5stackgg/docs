@@ -353,6 +353,7 @@ export default defineConfig({
               link: "/",
               items: [
                 { text: "Plain Servers", link: "/plain-servers" },
+                { text: "CS:GO", link: "/csgo" },
                 { text: "Community Servers", link: "/community-servers" },
                 { text: "Player Management", link: "/player-management" },
                 { text: "Restricted Servers", link: "/access" },

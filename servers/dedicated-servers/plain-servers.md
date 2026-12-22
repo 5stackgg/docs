@@ -54,9 +54,10 @@ a minute.
 
 ### CS:GO
 
-Pick **CS:GO** under **Game**, at the top of the form. A CS:GO server only gets a match when an organizer
-picks it on the match page. It is never chosen automatically and matchmaking doesn't use it,
-because players would need the other game installed.
+Pick **CS:GO** under **Game**, at the top of the form. CS:GO matches use it by themselves,
+while a CS2 match only goes on it when an organizer picks it on the match page. See
+[CS:GO](./csgo) for matchmaking and for the Steam token it needs to take players over the
+internet.
 
 ## During a match
 

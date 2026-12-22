@@ -11,11 +11,11 @@ as a game server in one of its LAN regions. Online, they play through
 mode picker and a **Find Match** button, with everything else you can join
 underneath it:
 
-| Section               | What it holds                                                                                                        |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| **Matchmaking**       | The mode picker, where you'll play, your party, and **Find Match**.                                                  |
-| **Your Schedule**     | Your live and upcoming matches and the tournaments you're registered for.                                            |
-| **More ways to play** | Draft rooms, an open tournament, public servers, and a practice server. On 5stack.gg, league signups and scrims too. |
+| Section               | What it holds                                                                                                                                                  |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Matchmaking**       | The mode picker, where you'll play, your party, and **Find Match**.                                                                                            |
+| **Your Schedule**     | Your live and upcoming matches and the tournaments you're registered for.                                                                                      |
+| **More ways to play** | CS:GO 5v5 when an admin has turned it on, draft rooms, an open tournament, public servers, and a practice server. On 5stack.gg, league signups and scrims too. |
 
 A section with nothing to show is left out.
 
