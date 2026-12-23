@@ -84,8 +84,8 @@ the lists. **Admin** shows the admin pages in their groups (see
 [Admin navigation](/features/admin/#admin-navigation)), with a count of what
 needs attention ("{count} need attention"). Opening an admin page switches the
 nav to Admin, and any other page switches it back to Play. With fewer than
-three admin pages, such as a streamer who only has the Studio, they join the
-Play list as one **Administration** section instead.
+three admin pages, they join the Play list as one **Administration** section
+instead.
 
 In the Admin list, click a group's heading to fold it, and click it again to
 open it. What you fold stays that way in that browser. Going to a page inside a
