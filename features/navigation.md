@@ -19,6 +19,7 @@ a badge while matches are live. The other pages sit in sections, and
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
 | **Compete**  | [Tournaments](/features/tournaments), League, Events, Teams, Leaderboard                                                       |
 | **Practice** | [Utility](/features/utility-library), [Coach](/features/coach), Scrim Finder, Public Servers                                   |
+| **Streaming** | [Studio](/features/live-streaming#control-room), for streamers and staff                                                      |
 | **Info**     | [Help & FAQ](#help-faq), How Our Stats Work, [Changelog](/features/news#changelog), Terms of Service, Privacy Policy, Licenses |
 
 **Info** is in the list for signed-out visitors. Signed in, its pages are in

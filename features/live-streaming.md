@@ -93,7 +93,7 @@ broadcaster to set up.
 
 ## Control Room
 
-The **Control Room** is in **Studio** (admin navigation → **Media**). It's the
+The **Control Room** is in **Studio** (left navigation → **Streaming**). It's the
 broadcaster's control panel, for the **Streamer** role and above. It's laid out like a TV gallery:
 
 - **Program** is what's on air, with its on-air clock. **Preview** has a
