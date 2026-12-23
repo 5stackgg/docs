@@ -161,18 +161,23 @@ failures.
 ### The game-streamer image
 
 Streams, demos, renders and shader bakes run in the game-streamer image, about
-1.2 GB. Every GPU node downloads it ahead of time, and nodes without a GPU don't:
+1.2 GB. A GPU node downloads it ahead of time while the node is enabled and at
+least one of its GPU jobs is on:
 
-- A new GPU node gets the image before its first job, and every node looks for a
-  new version each hour. The old copy is removed after an update.
-- Downloads wait while a match or a stream runs on the node. Players on an
-  always-on server without a match hold them back for a day at most.
+- The image comes before the node's first job, and the node looks for a new
+  version each hour. The old copy is removed after an update.
+- Downloads wait until no match and no stream has run anywhere on your panel for
+  five minutes, since nodes in one place share an internet line. A match or a
+  stream that starts stops the download.
+- Players on an always-on server without a match hold downloads back for a day
+  at most.
 - A download has to leave the node's disk less than 80% full, with 8 GB counted
-  for the image. Without that room, each job downloads the image when it needs
-  it.
-- A failed download is tried again, with waits growing from 1 to 30 minutes.
+  for the image.
+- A failed download is tried again, with waits growing from 1 to 30 minutes, and
+  at most ten times a day.
 - Jobs start from the copy on the node, so they still run when the registry
-  can't be reached.
+  can't be reached. While an update is pending, they look for the new version
+  themselves.
 
 The node's panel on the GPU Nodes page shows the image's state under **GPU**,
 with the last download error.
