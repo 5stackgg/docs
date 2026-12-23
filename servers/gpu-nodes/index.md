@@ -161,13 +161,15 @@ failures.
 ### The game-streamer image
 
 Streams, demos, renders and shader bakes run in the game-streamer image, about
-1.2 GB. Turn on **Images kept on GPU nodes** on
-**Settings → Application → Beta features** and every GPU node downloads it ahead of time:
+1.2 GB. Every GPU node downloads it ahead of time, and nodes without a GPU don't:
 
 - A new GPU node gets the image before its first job, and every node looks for a
   new version each hour. The old copy is removed after an update.
-- Downloads wait while a match or a stream runs on the node, and stop while its
-  disk is 80% full or more.
+- Downloads wait while a match or a stream runs on the node. Players on an
+  always-on server without a match hold them back for a day at most.
+- A download has to leave the node's disk less than 80% full, with 8 GB counted
+  for the image. Without that room, each job downloads the image when it needs
+  it.
 - A failed download is tried again, with waits growing from 1 to 30 minutes.
 - Jobs start from the copy on the node, so they still run when the registry
   can't be reached.
@@ -178,9 +180,9 @@ with the last download error.
 ### Registry mirror
 
 If your nodes can't reach `ghcr.io` or `nvcr.io` well, enter your own registry
-under **Settings → Application → Server settings → Registry mirror**. It needs **Images kept on
-GPU nodes** turned on, and applies to every GPU node, including ones you add
-later. Nothing changes in k3s and nothing restarts.
+under **Settings → Application → Server settings → Registry mirror**. It applies to every GPU node, including ones you add later.
+Nothing changes in k3s and nothing restarts. Without a mirror, images come from
+their usual registry.
 
 Nodes put the mirror's address in front of the image's path:
 
