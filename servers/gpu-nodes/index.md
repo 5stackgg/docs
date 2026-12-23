@@ -185,7 +185,8 @@ with the last download error.
 ### Registry mirror
 
 If your nodes can't reach `ghcr.io` or `nvcr.io` well, enter your own registry
-under **Settings → Application → Server settings → Registry mirror**. It applies to every GPU node, including ones you add later.
+under **Settings → Application → Server settings → Registry mirror**. It applies to every
+enabled GPU node with a GPU job on, including ones you add later.
 Nothing changes in k3s and nothing restarts. Without a mirror, images come from
 their usual registry.
 
