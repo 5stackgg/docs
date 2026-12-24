@@ -119,6 +119,13 @@ broadcaster's control panel, for the **Streamer** role and above. It's laid out 
   [Player Cameras](/features/player-cameras).
 - **Capacity**: free GPUs and active streams, so you know what you can start.
 
+### Instant replays for a live audience
+
+For a show in front of a crowd, keep the match's **TV Delay** at 1 second or
+more. At 0 the replay camera doesn't start. Replays play between rounds, so a
+longer [**Freeze Time**](/features/matches#match-rules) leaves more room for
+them.
+
 ## Broadcast HUDs
 
 Live streams and [demo playback](/features/demo-playback) draw the same
