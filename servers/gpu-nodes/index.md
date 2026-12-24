@@ -156,7 +156,8 @@ shown inline per node.
 
 If the image a bake runs in can't be downloaded, the node's panel shows the
 registry's error while 5Stack tries again. The bake ends after three minutes of
-failures.
+failures. If the node is still downloading the image by itself, the bake waits
+for it, up to 30 minutes after it was started.
 
 ### The game-streamer image
 
@@ -164,11 +165,12 @@ Streams, demos, renders and shader bakes run in the game-streamer image, about
 1.2 GB. A GPU node downloads it ahead of time while the node is enabled and at
 least one of its GPU jobs is on:
 
-- The image comes before the node's first job, and the node looks for a new
-  version each hour. The old copy is removed after an update.
+- The node looks for a new version each hour. After an update, the old copy is
+  removed once nothing uses it.
 - Downloads wait until no match and no stream has run anywhere on your panel for
   five minutes, since nodes in one place share an internet line. A match or a
-  stream that starts stops the download.
+  stream that starts stops the download. A job that needs the image doesn't
+  wait for this: if the node has no copy yet, the download starts right away.
 - Players on an always-on server without a match hold downloads back for a day
   at most.
 - A download has to leave the node's disk less than 80% full, with 8 GB counted
@@ -176,36 +178,24 @@ least one of its GPU jobs is on:
 - A failed download is tried again, with waits growing from 1 to 30 minutes, and
   at most ten times a day.
 - Each job checks for the newest version when it starts, and downloads only what
-  is missing. When no registry can be reached, it starts from the copy on the
-  node.
+  is missing.
+
+If a node can't connect to the image's registry, its jobs start from the copy on
+the node:
+
+- The node checks the connection every ten minutes, and right away when a job
+  waits for the image. Two failed checks in a row, 30 seconds apart, count as
+  down. A job that starts before that can fail.
+- While the registry is down, the node checks every 30 seconds. Jobs ask for the
+  newest version again from the first check that gets an answer.
+- Only a refused or impossible connection, or a server error from the registry,
+  counts as down. A timeout or a slow line doesn't, and neither does a refusal,
+  such as too many requests or a wrong login. Jobs then ask the registry as
+  usual, and can fail.
 
 The node's panel on the GPU Nodes page shows the image's state under **GPU**,
-with the last download error.
-
-### Registry mirror
-
-If your nodes can't reach `ghcr.io` or `nvcr.io` well, enter your own registry
-under **Settings → Application → Server settings → Registry mirror**. It applies to every
-enabled GPU node with a GPU job on, including ones you add later.
-Nothing changes in k3s and nothing restarts. Without a mirror, images come from
-their usual registry.
-
-Nodes put the mirror's address in front of the image's path:
-
-| Image | Asked for on the mirror `mirror.example.com` |
-| --- | --- |
-| `ghcr.io/5stackgg/game-streamer:latest` | `mirror.example.com/5stackgg/game-streamer:latest` |
-| `nvcr.io/nvidia/k8s-device-plugin` | `mirror.example.com/nvidia/k8s-device-plugin` |
-
-- The mirror can have a path, such as `mirror.example.com/cache`.
-- It has to use HTTPS with a certificate the nodes trust, and allow downloads
-  without a login.
-- If the mirror fails, or doesn't have an image, the node uses the original
-  registry.
-
-**The licensed image** needs the login 5Stack made for your panel. That login is
-only sent to `images.5stack.gg`, so the licensed image always comes from there
-and never from the mirror.
+with the last download error. A node that is disabled or has no GPU jobs on
+shows nothing there.
 
 ### Use another image
 
