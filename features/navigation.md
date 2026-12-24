@@ -19,6 +19,7 @@ a badge while matches are live. The other pages sit in sections, and
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
 | **Compete**  | [Tournaments](/features/tournaments), League, Events, Teams, Leaderboard                                                       |
 | **Practice** | [Utility](/features/utility-library), [Coach](/features/coach), Scrim Finder, Public Servers                                   |
+| **Streaming** | [Studio](/features/live-streaming#control-room), for streamers and staff                                                      |
 | **Info**     | [Help & FAQ](#help-faq), How Our Stats Work, [Changelog](/features/news#changelog), Terms of Service, Privacy Policy, Licenses |
 
 **Info** is in the list for signed-out visitors. Signed in, its pages are in
@@ -83,8 +84,8 @@ the lists. **Admin** shows the admin pages in their groups (see
 [Admin navigation](/features/admin/#admin-navigation)), with a count of what
 needs attention ("{count} need attention"). Opening an admin page switches the
 nav to Admin, and any other page switches it back to Play. With fewer than
-three admin pages, such as a streamer who only has the Studio, they join the
-Play list as one **Administration** section instead.
+three admin pages, they join the Play list as one **Administration** section
+instead.
 
 In the Admin list, click a group's heading to fold it, and click it again to
 open it. What you fold stays that way in that browser. Going to a page inside a

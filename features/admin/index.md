@@ -55,7 +55,7 @@ groups the admin pages. Each shows only to the roles that can open it.
 | **Moderation** | **Matches**, **Players**, **[Bans](/features/moderation#recently-banned)**, **[Reports](/features/moderation#the-moderation-page)**, **Support Tickets** (all for moderators) |
 | **Competition** | **Awards** (whoever can manage or grant awards), **[Seasons](/features/seasons)** (when seasons are on) |
 | **Servers** | **Game Server Nodes**, **Dedicated Servers**, **[Practice Servers](/features/practice-servers#running-practice-servers)** (match organizers), **GPU Nodes**, **Regions** |
-| **Media** | **[Studio](/features/live-streaming#control-room)** (streamers), **Media Server**, **Render Queue** |
+| **Media** | **Media Server**, **Render Queue** |
 | **Monitoring** | **Metrics**, **Logs**, **Audit Log**, **Database** |
 | **Site** | **Alerts**, **Plugin Directory** (when game plugins are on), **App Settings** |
 
