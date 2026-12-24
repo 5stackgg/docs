@@ -338,8 +338,9 @@ schedule matches straight from the bracket.
 Organizers can open a scheduled bracket match, or one in check-in, and edit its
 **Match Settings**. They're marked **Rules locked**: every match in a stage
 plays the same format, maps, rounds, overtime, timeouts and substitutes, while
-its region, TV delay, check-in and timers can still change. An empty bracket
-slot can be set up the same way before its teams are known, or left on **Use
+its region, TV delay, check-in and timers can still change. A match's **Freeze
+Time** and **Round Restart Delay** can change too, even
+[while it's live](/features/matches#match-rules). An empty bracket slot can be set up the same way before its teams are known, or left on **Use
 stage settings**.
 
 If a match went wrong, organizers can **Reset winner**. The reset shows a
