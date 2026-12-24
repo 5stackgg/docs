@@ -175,9 +175,9 @@ least one of its GPU jobs is on:
   for the image.
 - A failed download is tried again, with waits growing from 1 to 30 minutes, and
   at most ten times a day.
-- Jobs start from the copy on the node, so they still run when the registry
-  can't be reached. While an update is pending, they look for the new version
-  themselves.
+- Each job checks for the newest version when it starts, and downloads only what
+  is missing. When no registry can be reached, it starts from the copy on the
+  node.
 
 The node's panel on the GPU Nodes page shows the image's state under **GPU**,
 with the last download error.
