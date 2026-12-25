@@ -1,5 +1,7 @@
 import { defineConfig } from "vitepress";
+import { writeRedirects } from "./redirects";
 import { writeSearchIndex } from "./search-index";
+import { withFullLinks } from "./sidebar";
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -10,7 +12,15 @@ export default defineConfig({
   appearance: "dark",
   cleanUrls: true,
 
-  buildEnd: writeSearchIndex,
+  sitemap: {
+    hostname: "https://docs.5stack.gg",
+    transformItems: (items) => items.filter(({ url }) => url !== "README"),
+  },
+
+  async buildEnd(siteConfig) {
+    await writeSearchIndex(siteConfig);
+    await writeRedirects(siteConfig);
+  },
 
   // Default Shiki theme leans on bright purples that fight the amber/neutral
   // palette. Vitesse is low-saturation and warm, so code blocks sit inside the
@@ -44,8 +54,15 @@ export default defineConfig({
     ["meta", { property: "og:url", content: "https://docs.5stack.gg" }],
   ],
 
-  transformHead: ({ title }) => [
+  transformHead: ({ title, page }) => [
     ["meta", { property: "og:title", content: title }],
+    [
+      "link",
+      {
+        rel: "canonical",
+        href: `https://docs.5stack.gg/${page.replace(/(^|\/)index\.md$|\.md$/, "$1")}`,
+      },
+    ],
   ],
 
   themeConfig: {
@@ -90,7 +107,7 @@ export default defineConfig({
     sidebar: {
       // Flat groups: the whole area is Features, so a top-level "Features"
       // wrapper would just be a redundant heading above everything.
-      "/features/": [
+      "/features/": withFullLinks([
         {
           text: "Play",
           base: "/features",
@@ -183,9 +200,9 @@ export default defineConfig({
             { text: "Coach (Rokkan)", link: "/coach" },
           ],
         },
-      ],
+      ]),
 
-      "/": [
+      "/": withFullLinks([
         {
           text: "Getting Started",
           items: [
@@ -472,7 +489,7 @@ export default defineConfig({
             },
           ],
         },
-      ],
+      ]),
     },
 
     search: {

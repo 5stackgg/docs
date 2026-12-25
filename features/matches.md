@@ -130,6 +130,11 @@ Tune the match to the occasion: **knife round, overtime** (rounds and bomb timer
 **Pause at Halftime** (both teams type `.r` at halftime and before each
 overtime), **Ready Settings**, **coaches**, default player models, and more.
 
+**Freeze Time** and **Round Restart Delay**, under **Advanced Settings**, set how
+many seconds players are frozen before a round and how long the pause after a
+round lasts. Leave either blank for the server default. Both can be changed
+while the match is live, tournament matches included, without restarting it.
+
 A **Game Mode** loads a custom mode's plugins and console variables on the
 server. Matches with a custom game mode never count toward ELO or the
 leaderboards. See [Game Modes](/features/admin/game-modes).
