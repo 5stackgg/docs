@@ -4,8 +4,32 @@
 On a [Community Edition](/community-edition#matchmaking-on-a-lan) panel,
 matchmaking is for LANs only: players can queue when they're on the same network
 as a game server in one of its LAN regions. Online, they play through
+[the 5Stack queue](#the-5stack-queue-on-other-panels) or
 [draft rooms](/features/draft-lobbies).
 :::
+
+## The 5Stack queue on other panels
+
+On a panel that isn't 5stack.gg, the Play page can have a **5Stack** tab: the
+5stack.gg queue, with everyone who plays there. A panel with its own queue has a
+second tab for it.
+
+1. Press **Sign in with 5Stack**. A small 5stack.gg window opens. Sign in through
+   Steam if it asks, then press **Continue**. The panel never gets your sign-in.
+2. Pick a mode and press **Find Match**. You can open the panel's other pages
+   while it searches.
+3. Accept the ready check. The match opens on 5stack.gg.
+
+**In a party?** The leader presses **Bring your party**. Everyone else opens the
+Play page, signs in, and presses **Join**. The leader sees who is still missing.
+
+You're in one search at a time, so starting a 5Stack search ends one in the
+panel's own queue.
+
+If the browser blocks the window, allow pop-ups for the panel, or play on
+[5stack.gg](https://5stack.gg/play).
+
+## The Play page
 
 **Play** is the one page for getting into a game. It is built around a single
 mode picker and a **Find Match** button, with everything else you can join
