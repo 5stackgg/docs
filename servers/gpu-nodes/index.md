@@ -154,6 +154,63 @@ while. 5Stack can **bake shaders** ahead of time from the GPU Nodes page so the
 first real render isn't slowed down by compilation. Bake progress and logs are
 shown inline per node.
 
+If the image a bake runs in can't be downloaded, the node's panel shows the
+registry's error while 5Stack tries again. The bake ends after three minutes of
+failures. If the node is still downloading the image by itself, the bake waits
+for it, up to 30 minutes after it was started.
+
+### The game-streamer image
+
+Streams, demos, renders and shader bakes run in the game-streamer image, about
+1.2 GB. A GPU node downloads it ahead of time while the node is enabled and at
+least one of its GPU jobs is on:
+
+- The node looks for a new version each hour. After an update, the old copy is
+  removed once nothing uses it.
+- Downloads wait until no match and no stream has run anywhere on your panel for
+  five minutes, since nodes in one place share an internet line. A match or a
+  stream that starts stops the download. A job that needs the image doesn't
+  wait for this: if the node has no copy yet, the download starts right away.
+- Players on an always-on server without a match hold downloads back for a day
+  at most.
+- A download has to leave the node's disk less than 80% full, with 8 GB counted
+  for the image.
+- A failed download is tried again, with waits growing from 1 to 30 minutes, and
+  at most ten times a day.
+- Each job checks for the newest version when it starts, and downloads only what
+  is missing.
+
+If a node can't connect to the image's registry, its jobs start from the copy on
+the node:
+
+- The node checks the connection every ten minutes, and right away when a job
+  waits for the image. Two failed checks in a row, 30 seconds apart, count as
+  down. A job that starts before that can fail.
+- While the registry is down, the node checks every 30 seconds. Jobs ask for the
+  newest version again from the first check that gets an answer.
+- Only a refused or impossible connection, or a server error from the registry,
+  counts as down. A timeout or a slow line doesn't, and neither does a refusal,
+  such as too many requests or a wrong login. Jobs then ask the registry as
+  usual, and can fail.
+
+The node's panel on the GPU Nodes page shows the image's state under **GPU**,
+with the last download error. A node that is disabled or has no GPU jobs on
+shows nothing there.
+
+### Use another image
+
+Two settings on the panel server change which game-streamer image is used:
+
+| Setting | What it does |
+| --- | --- |
+| `GAME_STREAMER_IMAGE` | The full name of the image, `ghcr.io/5stackgg/game-streamer:latest` by default. With your own image, the licensed one is not used. |
+| `GAME_STREAMER_REGISTRY` | The registry the licensed image comes from, `images.5stack.gg` by default. 5Stack's login is for the default only, so another registry has to work without one. |
+
+```bash
+sudo 5stack config set GAME_STREAMER_IMAGE=registry.example.com/my-org/game-streamer:latest \
+  --force --file overlays/config/api-config.env
+```
+
 ## Utility lineup previews
 
 A lineup's [preview clip and stills](/features/utility-library#preview-clips-and-stills)
