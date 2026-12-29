@@ -1,11 +1,9 @@
 # Inventory & Sticker Crafts
 
-The [5Stack Inventory](https://github.com/lukepolo/5stack-inventory-plugin) is
-a [panel plugin](/plugins/): a CS2 inventory and loadout simulator that runs
-inside your panel. Players craft and equip skins, knives, gloves, agents,
-stickers and charms, and see them in game on your servers. Once installed it
-shows as **Inventory** in the navigation; see the plugin's README for
-installing it and putting skins on your game servers.
+The inventory is a CS2 inventory and loadout simulator built into your panel.
+Players craft and equip skins, knives, gloves, agents, stickers and charms, and
+see them in game on your servers. Turn on **Inventory** under **Settings ›
+Application › Beta features**; it then shows in the navigation.
 
 ## Sticker Crafts
 

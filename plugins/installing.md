@@ -273,4 +273,5 @@ host-path mounts that pin it to one node.
 | "ships no install block" | The manifest has no `install` — the plugin isn't meant for cluster install. |
 | "couldn't download" | Private repo, or a default branch that isn't `main`/`master`. Use `--ref`. |
 | Certificate stuck `Ready: False` | DNS for the host isn't live yet, or port 80 isn't reachable for the HTTP-01 challenge. |
+| **421 Misdirected Request** on the plugin's address | Your reverse proxy forwards to port 443 without naming the address. Add `proxy_ssl_server_name on;` and `proxy_ssl_name $host;`, see [Reverse Proxy](/install/reverse-proxy#forward-to-https-on-443). |
 | Pods `Pending` after install | Node-bound plugin, and the labeled node can't fit it — or you moved the label. |
