@@ -2,8 +2,12 @@
 
 The inventory is a CS2 inventory and loadout simulator built into your panel.
 Players craft and equip skins, knives, gloves, agents, stickers and charms, and
-see them in game on your servers. Turn on **Inventory** under **Settings ›
-Application › Beta features**; it then shows in the navigation.
+see them in game on your servers. Turn on **Loadout** under **Settings ›
+Application › Your community › Rewards and skins**; it then shows in the
+navigation.
+
+A panel that still runs the older Inventory plugin keeps it until an
+administrator switches to the built-in inventory. The two can't run at once.
 
 ## Sticker Crafts
 
