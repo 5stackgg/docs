@@ -39,9 +39,10 @@ Replace `localhost` with the node's local Tailscale IP address. These values can
 8. Find your tunnel and click **⋯ → Configure**.
 9. In the **Published application routes** section, click **⋯ → Edit** on each route.
 10. Scroll to **Origin request and connection settings → TLS** and enable **No TLS verify**.
+11. In the same section, set **Origin Server Name** to that route's own domain, such as `api.yourdomain.com`. A plugin's address can answer **421 Misdirected Request** without it.
 
 ::: warning
-This step must be completed for **every** published application route in the list.
+These steps must be completed for **every** published application route in the list.
 :::
 
 Your 5Stack installation is now accessible through Cloudflare Tunnel.

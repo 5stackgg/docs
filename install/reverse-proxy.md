@@ -27,6 +27,8 @@ When you answer **Yes**, the setup page shows the settings for your proxy, with 
 
 ```nginx
 # forward to https://<this server's LAN IP>:443 with websockets on
+proxy_ssl_server_name on;
+proxy_ssl_name $host;
 proxy_read_timeout 7d;
 proxy_send_timeout 7d;
 client_max_body_size 5G;
@@ -41,6 +43,8 @@ Add a proxy host with all 8 addresses as its domain names, or one per address, w
 ## Forward to HTTPS on 443
 
 Point your proxy at the panel server over HTTPS on port 443 (or your `HTTPS_PORT`), not plain HTTP on 80. Through port 80 nobody can stay signed in. The panel answers with a self-signed certificate of its own, so turn off certificate verification for this upstream if your proxy does it (Nginx doesn't by default).
+
+Your proxy also has to say which address it wants when it opens the HTTPS connection (SNI). Nginx doesn't unless `proxy_ssl_server_name` is on, and some plugins then answer **421 Misdirected Request**.
 
 ## Cloudflare
 
@@ -80,6 +84,8 @@ server {
         proxy_set_header Connection "upgrade";
 
         # Settings for your proxy, from the setup page
+        proxy_ssl_server_name on;
+        proxy_ssl_name $host;
         proxy_read_timeout 7d;
         proxy_send_timeout 7d;
         client_max_body_size 5G;
