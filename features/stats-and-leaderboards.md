@@ -62,6 +62,21 @@ The headline numbers, in more detail:
 For the per-map, per-weapon, and per-duel breakdowns behind these numbers, see
 [Match Analysis](/features/match-analysis).
 
+## Where new players start
+
+Everyone starts at 5,000. With **Fairer Starting ELO** on for everyone, under
+**Settings → Application → Beta features**:
+
+- New Competitive players start near their Premier rating, or their FACEIT ELO
+  without one. With neither, they start at 5,000.
+- Their first 10 Competitive matches count double.
+- They see **Placement 1/3** instead of a rating until they have played enough
+  matches. Matchmaking and team balancing use the real number all along.
+- Players who already have a rating keep it.
+
+Set how many matches it takes under **Settings → Application → Players →
+Leaderboards → Minimum matches**. The leaderboards use the same number.
+
 ## Matchmaking and LAN Elo
 
 Once a rated match has been played in a region marked **LAN**, players have two

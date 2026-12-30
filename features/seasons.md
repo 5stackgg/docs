@@ -39,24 +39,29 @@ set once for **Matchmaking ELO** and once for **LAN ELO**.
 | Choice             | What happens                                                              |
 | ------------------ | ------------------------------------------------------------------------- |
 | **Reset to 5,000** | Everyone starts level                                                     |
+| **Soft reset**     | Players keep three quarters of their distance from 5,000                  |
 | **Start of tier**  | Players drop to the bottom of the tier they finished in, never under 5000 |
 | **Keep ELO**       | Players carry on from the exact number they finished on                   |
 
 For example:
 
-| Finished last season at | Reset | Start of tier | Keep   |
-| ----------------------- | ----- | ------------- | ------ |
-| 4,700                   | 5,000 | 5,000         | 4,700  |
-| 5,900                   | 5,000 | 5,000         | 5,900  |
-| 6,800                   | 5,000 | 6,000         | 6,800  |
-| 10,400                  | 5,000 | 10,000        | 10,400 |
-| 18,000                  | 5,000 | 17,000        | 18,000 |
+| Finished last season at | Reset | Soft reset | Start of tier | Keep   |
+| ----------------------- | ----- | ---------- | ------------- | ------ |
+| 4,700                   | 5,000 | 4,775      | 5,000         | 4,700  |
+| 5,900                   | 5,000 | 5,675      | 5,000         | 5,900  |
+| 6,800                   | 5,000 | 6,350      | 6,000         | 6,800  |
+| 10,400                  | 5,000 | 9,050      | 10,000        | 10,400 |
+| 18,000                  | 5,000 | 14,750     | 17,000        | 18,000 |
 
 Tiers begin at 5000, 6000, 7500, 10000, 13000, 17000 and 22000.
 
 **Start of tier** is the default for Matchmaking ELO: it stops a returning
 10,000 player from starting level with real 5,000 players. **Reset** is the
 default for LAN ELO. A new season copies the choices of the one before it.
+
+**Soft reset** is there once **Fairer Starting ELO** is on for everyone, under
+**Settings → Application → Beta features**. New seasons then start with it, unless the season
+before kept ratings.
 
 You can change the choice on a season that is already running. That rates every
 match of the season again from the new start. Seasons that have ended keep the
