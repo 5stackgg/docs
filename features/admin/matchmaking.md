@@ -8,11 +8,27 @@ players see, see [Play & Matchmaking](/features/quick-play).
 
 ::: warning LAN only in Community Edition
 On a [Community Edition](/community-edition#matchmaking-on-a-lan) panel,
-matchmaking is for LANs only. Until a LAN region has a game server, the
+your own matchmaking is for LANs only. Until a LAN region has a game server, the
 **Matchmaking** switch is greyed out and the settings under it are hidden.
 [Match timing](#match-timing) and the other sections on this page work either
 way.
 :::
+
+### 5Stack Queue
+
+On any panel but 5stack.gg itself, **Settings → Application → Matchmaking**
+starts with a **5Stack Queue** switch. It lets your players queue with everyone
+on 5stack.gg from your Play page. 5Stack runs the servers.
+
+| Your panel                                          | The switch starts |
+| --------------------------------------------------- | ----------------- |
+| Linked, claimed and reachable from the internet     | On                |
+| Private, on a LAN, or 5stack.gg can't tell for sure | Off               |
+
+Once you set it yourself, it stays that way. It doesn't change your panel's own
+matchmaking below.
+
+### Your own queue
 
 Under **Settings → Application → Matchmaking**:
 
